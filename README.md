@@ -3,7 +3,8 @@
 浏览器里的 3D 水族馆，简体中文复刻版，支持三种语言。
 
 - 原作：[なちゃっと水族館 / Nachat's Aquarium](https://cda-social.github.io/aquarium/)（模型、贴图、动作代码都是 **CC0 1.0** 公有领域）
-- 线上：<https://penfex.github.io/aquarium/> ｜ 仓库：<https://github.com/penfex/aquarium>
+- 线上：**<https://aquarium.penfex.top/>**（自建服务器，Caddy）｜ <https://penfex.github.io/aquarium/>（GitHub Pages）
+- 仓库：<https://github.com/penfex/aquarium>
 - 本站：把原站整站资源搬到本地，重做了**多语言（i18n）**与**可维护的工程结构**，代码可读、可二次修改
 
 > 授权提示：原站素材是 CC0，可自由复制、修改、再分发、商用，**不要求署名**。本站仍保留原作链接与 CC0 说明（见页脚 / 模型画廊）。
@@ -119,7 +120,11 @@ node tools/verify.mjs http://127.0.0.1:8813   # 7. 逐页体检（默认按中�
 1. **GitHub Pages + Actions（已配好，线上就是这套）**：`.github/workflows/pages.yml` 每次 push 到 `main`
    都会「用仓库里的素材 → 整理运行时 → 校对词表 → 构建 → 发布」，全程不依赖外网。
    线上地址：`https://<用户名>.github.io/<仓库>/`（Settings → Pages → Source = GitHub Actions）。
-2. **自己的服务器 / 对象存储**：`node tools/build.mjs` 之后把 `dist/` 整个丢上去。
+2. **自建服务器（已配好，线上主站走这套）**：`tools/deploy-remote.sh`
+   在服务器上 git pull → 构建 → `sudo rsync` 到站点目录 → 校验 HTTPS。
+   默认目标 `dskj@34.97.142.145:22222`，源码 `/opt/aquarium`，站点 `/var/www/subdomains/aquarium`，
+   线上 <https://aquarium.penfex.top/>（Caddy 通配子域 + 按需证书，无需改 Caddyfile/DNS）。
+   可覆盖：`DEPLOY_HOST / DEPLOY_PORT / DEPLOY_USER / DEPLOY_KEY / DEPLOY_PATH / SRC_DIR`。
 3. **本地存档**：`npm run build && npm run serve` → http://127.0.0.1:8813/ 。
 
 ## 许可
