@@ -645,6 +645,7 @@
  "ui.tap.button": "Tap the glass",
  "ui.tap.note": "<p>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</p><p class=\"warn\">⚠ Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</p>",
  "vr.file": "File",
+ "vr.load-failed": "Failed to load ({name}).",
  "vr.low-quality": "Showing in low quality (switch with “Low quality” below)",
  "vr.preparing": "Preparing…",
  "vr.reload": "Reload",

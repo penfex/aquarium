@@ -98,5 +98,10 @@
   "ja": "{name}には、glb・FBX のモデルがありません。",
   "zh": "{name}没有 glb・FBX 模型。用 three.js 的话，模型包里的代码可以直接跑；换到别的引擎或项目里，就让 AI 代理帮你把代码移植过去。",
   "en": "There are no glb / FBX models for {name}. With three.js, the kit’s code runs as-is. For other engines and projects, have an AI agent port the code."
+ },
+ "vr.load-failed": {
+  "ja": "読み込めませんでした（{name}）。",
+  "zh": "加载失败（{name}）。",
+  "en": "Failed to load ({name})."
  }
 }

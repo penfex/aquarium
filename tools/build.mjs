@@ -81,6 +81,8 @@ const patchedFiles = new Set();
 for (const [key, info] of Object.entries(sources)) {
   for (const site of info.sites || []) {
     const file = path.join(DIST, "assets", site.file);
+    // 原站的 site.js 已被 src/js/site-chrome.js 取代，它的词条由我们自己的代码直接用
+    if (!fs.existsSync(file)) continue;
     let src = fs.readFileSync(file, "utf8");
     const needle = site.raw;
     if (!src.includes(needle)) {
@@ -100,6 +102,42 @@ const PATCHES = [
     find: "document.title = e === `ja` ? `${n.ja}｜${n.en}` : `${n.en} | ${n.ja}`",
     replace: 'document.title = __t("page.index.title")',
     why: "首页标题改成按当前语言取词",
+  },
+  {
+    file: "vr-entry.js",
+    find: "k[O === `ja` ? 0 : 1] + `…`",
+    replace: "k[0] + `…`",
+    why: "加载进度文案：原站 ja/en 二选一，改成只取译文",
+  },
+  {
+    file: "vr-entry.js",
+    find: "`${O === `ja` ? __t(\"vr.file\") : `Files`} ${_.size} / ${t}",
+    replace: "`${__t(\"vr.file\")} ${_.size} / ${t}",
+    why: "同上：Files 计数器",
+  },
+  {
+    file: "vr-entry.js",
+    find: "a.textContent = t[e === `ja` ? 0 : 1]",
+    replace: "a.textContent = t[0]",
+    why: "加载画面里的水槽名",
+  },
+  {
+    file: "vr-entry.js",
+    find: /e === `ja`\s*\? __t\("vr\.low-quality"\)\s*: `Low quality mode \(toggle “Low quality” at the bottom\)`/,
+    replace: '__t("vr.low-quality")',
+    why: "低画质提示",
+  },
+  {
+    file: "vr-entry.js",
+    find: /e === `ja`\s*\? __t\("vr\.reload"\)\s*: `Reload`/,
+    replace: '__t("vr.reload")',
+    why: "重新加载按钮",
+  },
+  {
+    file: "vr-entry.js",
+    find: /\(O === `ja`[\s\S]{0,120}?Failed to load \(\$\{k\[1\]\}\)\.\s*`\)/,
+    replace: '__t("vr.load-failed", { name: k[0] })',
+    why: "加载失败提示",
   },
   {
     file: "entry-gallery.js",
@@ -142,8 +180,9 @@ const PATCHES = [
 for (const p of PATCHES) {
   const file = path.join(DIST, "assets", p.file);
   let src = fs.readFileSync(file, "utf8");
-  if (!src.includes(p.find)) {
-    problems.push(`补丁未命中 ${p.file}: ${p.find.slice(0, 60)}`);
+  const hit = p.find instanceof RegExp ? p.find.test(src) : src.includes(p.find);
+  if (!hit) {
+    problems.push(`补丁未命中 ${p.file}: ${String(p.find).slice(0, 60)}`);
     continue;
   }
   fs.writeFileSync(file, src.replace(p.find, p.replace));

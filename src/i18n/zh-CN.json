@@ -645,6 +645,7 @@
  "ui.tap.button": "敲玻璃",
  "ui.tap.note": "<p>点一下水槽（手机用轻点）就能敲那里的玻璃，附近的鱼会吓跑。<small>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</small></p><p class=\"warn\">⚠ 真实的水缸里绝对不要敲玻璃。鱼会非常受惊，撞伤或者变虚弱。<small>Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</small></p>",
  "vr.file": "文件",
+ "vr.load-failed": "加载失败（{name}）。",
  "vr.low-quality": "以低画质显示（可用下面的「低画质」切换）",
  "vr.preparing": "正在准备…",
  "vr.reload": "重新加载",
