@@ -1,2726 +1,682 @@
-{
- "check-gallery.html": {
-  "len": 4702,
-  "type": "Document"
- },
- "assets/modulepreload-polyfill-P2Xu9kJm.js": {
-  "len": 751,
-  "type": "Script"
- },
- "assets/three.core-CNMQb0cp.js": {
-  "len": 72993,
-  "type": "Script"
- },
- "assets/three.module-DNR_swuI.js": {
-  "len": 84852,
-  "type": "Script"
- },
- "assets/RoomEnvironment-DNbf0tVp.js": {
-  "len": 5685,
-  "type": "Script"
- },
- "assets/quality-CLzVfoMz.js": {
-  "len": 1007,
-  "type": "Script"
- },
- "assets/pect-shader-BgglQzb8.js": {
-  "len": 2306,
-  "type": "Script"
- },
- "assets/BufferGeometryUtils-rHtXEACi.js": {
-  "len": 2278,
-  "type": "Script"
- },
- "assets/GLTFLoader-C2LkNheZ.js": {
-  "len": 13695,
-  "type": "Script"
- },
- "assets/tetra-D_OiR-Mk.js": {
-  "len": 21222,
-  "type": "Script"
- },
- "assets/oikawa-Q82EjjEl.js": {
-  "len": 18970,
-  "type": "Script"
- },
- "assets/swim-style-Ch3m3idl.js": {
-  "len": 316833,
-  "type": "Script"
- },
- "assets/merge-B2pjIyLP.js": {
-  "len": 32627,
-  "type": "Script"
- },
- "assets/look-BhzAG61e.js": {
-  "len": 16790,
-  "type": "Script"
- },
- "assets/rocks-Bhf3r5GD.js": {
-  "len": 4488,
-  "type": "Script"
- },
- "assets/shape-T1wz9PAI.js": {
-  "len": 10415,
-  "type": "Script"
- },
- "assets/sword-B8znKexR.js": {
-  "len": 15885,
-  "type": "Script"
- },
- "assets/site-BOLqZVQX.js": {
-  "len": 2074,
-  "type": "Script"
- },
- "assets/preload-helper-DclECHGd.js": {
-  "len": 1185,
-  "type": "Script"
- },
- "assets/gallery-j2rPaGHr.js": {
-  "len": 60237,
-  "type": "Script"
- },
- "assets/pect-motions-bLZ3Z-iW.js": {
-  "len": 1855,
-  "type": "Script"
- },
- "fish/suzuki.glb": {
-  "len": 212142,
-  "type": "Fetch"
- },
- "fish/suzuki_lo.glb": {
-  "len": 167512,
-  "type": "Fetch"
- },
- "fish/suzuki_head.webp": {
-  "len": 57372,
-  "type": "Image"
- },
- "fish/suzuki_cover.webp": {
-  "len": 11506,
-  "type": "Image"
- },
- "fish/v2/aji.glb": {
-  "len": 323796,
-  "type": "Fetch"
- },
- "fish/v2/aji_lo.glb": {
-  "len": 278001,
-  "type": "Fetch"
- },
- "fish/v2/aji_head.webp": {
-  "len": 43045,
-  "type": "Image"
- },
- "fish/v2/aji_cover.webp": {
-  "len": 10951,
-  "type": "Image"
- },
- "fish/mebaru.glb": {
-  "len": 224442,
-  "type": "Fetch"
- },
- "fish/mebaru_lo.glb": {
-  "len": 177371,
-  "type": "Fetch"
- },
- "fish/mebaru_head.webp": {
-  "len": 61062,
-  "type": "Image"
- },
- "fish/mebaru_cover.webp": {
-  "len": 25778,
-  "type": "Image"
- },
- "fish/kasago.glb": {
-  "len": 218444,
-  "type": "Fetch"
- },
- "fish/kasago_lo.glb": {
-  "len": 170430,
-  "type": "Fetch"
- },
- "fish/kasago_head.webp": {
-  "len": 77658,
-  "type": "Image"
- },
- "fish/kasago_cover.webp": {
-  "len": 34740,
-  "type": "Image"
- },
- "fish/saba.glb": {
-  "len": 164061,
-  "type": "Fetch"
- },
- "fish/saba_lo.glb": {
-  "len": 120333,
-  "type": "Fetch"
- },
- "fish/saba_head.webp": {
-  "len": 35602,
-  "type": "Image"
- },
- "fish/saba_cover.webp": {
-  "len": 10486,
-  "type": "Image"
- },
- "fish/tachiuo.glb": {
-  "len": 134562,
-  "type": "Fetch"
- },
- "fish/tachiuo_lo.glb": {
-  "len": 91643,
-  "type": "Fetch"
- },
- "fish/tachiuo_head.webp": {
-  "len": 10970,
-  "type": "Image"
- },
- "fish/tachiuo_cover.webp": {
-  "len": 3788,
-  "type": "Image"
- },
- "fish/sawara.glb": {
-  "len": 154125,
-  "type": "Fetch"
- },
- "fish/sawara_lo.glb": {
-  "len": 110200,
-  "type": "Fetch"
- },
- "fish/sawara_head.webp": {
-  "len": 23392,
-  "type": "Image"
- },
- "fish/sawara_cover.webp": {
-  "len": 9522,
-  "type": "Image"
- },
- "fish/kamasu.glb": {
-  "len": 151975,
-  "type": "Fetch"
- },
- "fish/kamasu_lo.glb": {
-  "len": 108515,
-  "type": "Fetch"
- },
- "fish/kamasu_head.webp": {
-  "len": 23575,
-  "type": "Image"
- },
- "fish/kamasu_cover.webp": {
-  "len": 7566,
-  "type": "Image"
- },
- "fish/buri.glb": {
-  "len": 170329,
-  "type": "Fetch"
- },
- "fish/buri_lo.glb": {
-  "len": 125800,
-  "type": "Fetch"
- },
- "fish/buri_head.webp": {
-  "len": 46081,
-  "type": "Image"
- },
- "fish/buri_cover.webp": {
-  "len": 12916,
-  "type": "Image"
- },
- "fish/hiramasa.glb": {
-  "len": 166512,
-  "type": "Fetch"
- },
- "fish/hiramasa_lo.glb": {
-  "len": 121822,
-  "type": "Fetch"
- },
- "fish/hiramasa_head.webp": {
-  "len": 43247,
-  "type": "Image"
- },
- "fish/hiramasa_cover.webp": {
-  "len": 13515,
-  "type": "Image"
- },
- "fish/kihada.glb": {
-  "len": 155967,
-  "type": "Fetch"
- },
- "fish/kihada_lo.glb": {
-  "len": 110336,
-  "type": "Fetch"
- },
- "fish/kihada_head.webp": {
-  "len": 41006,
-  "type": "Image"
- },
- "fish/kihada_cover.webp": {
-  "len": 13947,
-  "type": "Image"
- },
- "fish/magochi.glb": {
-  "len": 184450,
-  "type": "Fetch"
- },
- "fish/magochi_lo.glb": {
-  "len": 138373,
-  "type": "Fetch"
- },
- "fish/magochi_head.webp": {
-  "len": 44867,
-  "type": "Image"
- },
- "fish/magochi_cover.webp": {
-  "len": 16943,
-  "type": "Image"
- },
- "fish/kurodai.glb": {
-  "len": 228363,
-  "type": "Fetch"
- },
- "fish/kurodai_lo.glb": {
-  "len": 181083,
-  "type": "Fetch"
- },
- "fish/kurodai_head.webp": {
-  "len": 59799,
-  "type": "Image"
- },
- "fish/kurodai_cover.webp": {
-  "len": 23769,
-  "type": "Image"
- },
- "fish/madai.glb": {
-  "len": 217312,
-  "type": "Fetch"
- },
- "fish/madai_lo.glb": {
-  "len": 171231,
-  "type": "Fetch"
- },
- "fish/madai_head.webp": {
-  "len": 78767,
-  "type": "Image"
- },
- "fish/madai_cover.webp": {
-  "len": 25594,
-  "type": "Image"
- },
- "fish/v2/katakuchi.glb": {
-  "len": 265508,
-  "type": "Fetch"
- },
- "fish/v2/katakuchi_lo.glb": {
-  "len": 221494,
-  "type": "Fetch"
- },
- "fish/v2/katakuchi_head.webp": {
-  "len": 25684,
-  "type": "Image"
- },
- "fish/v2/katakuchi_cover.webp": {
-  "len": 9964,
-  "type": "Image"
- },
- "fish/isaki.glb": {
-  "len": 195420,
-  "type": "Fetch"
- },
- "fish/isaki_lo.glb": {
-  "len": 149427,
-  "type": "Fetch"
- },
- "fish/isaki_head.webp": {
-  "len": 46475,
-  "type": "Image"
- },
- "fish/isaki_cover.webp": {
-  "len": 16206,
-  "type": "Image"
- },
- "fish/isaki_young.glb": {
-  "len": 207134,
-  "type": "Fetch"
- },
- "fish/isaki_young_lo.glb": {
-  "len": 161233,
-  "type": "Fetch"
- },
- "fish/isaki_young_head.webp": {
-  "len": 46987,
-  "type": "Image"
- },
- "fish/isaki_young_cover.webp": {
-  "len": 15815,
-  "type": "Image"
- },
- "fish/onagagure.glb": {
-  "len": 162399,
-  "type": "Fetch"
- },
- "fish/onagagure_lo.glb": {
-  "len": 115222,
-  "type": "Fetch"
- },
- "fish/onagagure_head.webp": {
-  "len": 38935,
-  "type": "Image"
- },
- "fish/onagagure_cover.webp": {
-  "len": 12117,
-  "type": "Image"
- },
- "fish/kuchibuto.glb": {
-  "len": 198898,
-  "type": "Fetch"
- },
- "fish/kuchibuto_lo.glb": {
-  "len": 152450,
-  "type": "Fetch"
- },
- "fish/kuchibuto_head.webp": {
-  "len": 45181,
-  "type": "Image"
- },
- "fish/kuchibuto_cover.webp": {
-  "len": 15632,
-  "type": "Image"
- },
- "fish/shibudai.glb": {
-  "len": 193681,
-  "type": "Fetch"
- },
- "fish/shibudai_lo.glb": {
-  "len": 147429,
-  "type": "Fetch"
- },
- "fish/shibudai_head.webp": {
-  "len": 61007,
-  "type": "Image"
- },
- "fish/shibudai_cover.webp": {
-  "len": 21754,
-  "type": "Image"
- },
- "fish/v2/kakurekumanomi.glb": {
-  "len": 264753,
-  "type": "Fetch"
- },
- "fish/v2/kakurekumanomi_lo.glb": {
-  "len": 216818,
-  "type": "Fetch"
- },
- "fish/v2/kakurekumanomi_head.webp": {
-  "len": 37517,
-  "type": "Image"
- },
- "fish/v2/kakurekumanomi_cover.webp": {
-  "len": 12698,
-  "type": "Image"
- },
- "fish/v2/gamingchinanago.glb": {
-  "len": 271765,
-  "type": "Fetch"
- },
- "fish/v2/gamingchinanago_lo.glb": {
-  "len": 168007,
-  "type": "Fetch"
- },
- "fish/v2/gamingchinanago_head.webp": {
-  "len": 6085,
-  "type": "Image"
- },
- "fish/v2/gamingchinanago_cover.webp": {
-  "len": 4155,
-  "type": "Image"
- },
- "fish/v2/nishikianago.glb": {
-  "len": 202434,
-  "type": "Fetch"
- },
- "fish/v2/nishikianago_lo.glb": {
-  "len": 98638,
-  "type": "Fetch"
- },
- "fish/v2/nishikianago_head.webp": {
-  "len": 4424,
-  "type": "Image"
- },
- "fish/v2/nishikianago_cover.webp": {
-  "len": 4189,
-  "type": "Image"
- },
- "fish/v2/chinanago.glb": {
-  "len": 259597,
-  "type": "Fetch"
- },
- "fish/v2/oikawa_male.glb": {
-  "len": 361886,
-  "type": "Fetch"
- },
- "fish/v2/amago.glb": {
-  "len": 350380,
-  "type": "Fetch"
- },
- "fish/v2/chinanago_lo.glb": {
-  "len": 155843,
-  "type": "Fetch"
- },
- "fish/v2/oikawa_male_lo.glb": {
-  "len": 315785,
-  "type": "Fetch"
- },
- "fish/v2/amago_lo.glb": {
-  "len": 305363,
-  "type": "Fetch"
- },
- "fish/v2/chinanago_head.webp": {
-  "len": 5988,
-  "type": "Image"
- },
- "fish/v2/chinanago_cover.webp": {
-  "len": 4235,
-  "type": "Image"
- },
- "fish/v2/oikawa_male_head.webp": {
-  "len": 36612,
-  "type": "Image"
- },
- "fish/v2/oikawa_male_cover.webp": {
-  "len": 13975,
-  "type": "Image"
- },
- "fish/v2/amago_head.webp": {
-  "len": 35176,
-  "type": "Image"
- },
- "fish/v2/amago_cover.webp": {
-  "len": 9620,
-  "type": "Image"
- },
- "fish/v2/utsubo.glb": {
-  "len": 288510,
-  "type": "Fetch"
- },
- "fish/v2/youkihi.glb": {
-  "len": 261424,
-  "type": "Fetch"
- },
- "fish/v2/utsubo_lo.glb": {
-  "len": 213945,
-  "type": "Fetch"
- },
- "fish/v2/youkihi_lo.glb": {
-  "len": 215394,
-  "type": "Fetch"
- },
- "fish/v2/utsubo_head.webp": {
-  "len": 18092,
-  "type": "Image"
- },
- "fish/v2/utsubo_cover.webp": {
-  "len": 8002,
-  "type": "Image"
- },
- "fish/v2/youkihi_head.webp": {
-  "len": 25997,
-  "type": "Image"
- },
- "fish/v2/youkihi_cover.webp": {
-  "len": 10134,
-  "type": "Image"
- },
- "fish/v2/tsubameuo.glb": {
-  "len": 357297,
-  "type": "Fetch"
- },
- "fish/v2/koi_ogon.glb": {
-  "len": 302383,
-  "type": "Fetch"
- },
- "fish/v2/tsubameuo_lo.glb": {
-  "len": 302650,
-  "type": "Fetch"
- },
- "fish/v2/koi_ogon_lo.glb": {
-  "len": 256279,
-  "type": "Fetch"
- },
- "fish/v2/tsubameuo_head.webp": {
-  "len": 28352,
-  "type": "Image"
- },
- "fish/v2/tsubameuo_cover.webp": {
-  "len": 9572,
-  "type": "Image"
- },
- "fish/v2/koi_ogon_head.webp": {
-  "len": 34092,
-  "type": "Image"
- },
- "fish/v2/koi_ogon_cover.webp": {
-  "len": 9967,
-  "type": "Image"
- },
- "fish/v2/mandarin.glb": {
-  "len": 372447,
-  "type": "Fetch"
- },
- "fish/v2/koi_showa.glb": {
-  "len": 268610,
-  "type": "Fetch"
- },
- "fish/v2/mandarin_lo.glb": {
-  "len": 323989,
-  "type": "Fetch"
- },
- "fish/v2/cardinal.glb": {
-  "len": 301751,
-  "type": "Fetch"
- },
- "fish/v2/sumatra.glb": {
-  "len": 346060,
-  "type": "Fetch"
- },
- "fish/v2/koi_showa_lo.glb": {
-  "len": 222723,
-  "type": "Fetch"
- },
- "fish/v2/mandarin_head.webp": {
-  "len": 47761,
-  "type": "Image"
- },
- "fish/v2/mandarin_cover.webp": {
-  "len": 18233,
-  "type": "Image"
- },
- "fish/v2/cardinal_lo.glb": {
-  "len": 256177,
-  "type": "Fetch"
- },
- "fish/v2/harisenbon.glb": {
-  "len": 341077,
-  "type": "Fetch"
- },
- "fish/v2/sumatra_lo.glb": {
-  "len": 299192,
-  "type": "Fetch"
- },
- "fish/v2/koi_showa_head.webp": {
-  "len": 30777,
-  "type": "Image"
- },
- "fish/v2/koi_showa_cover.webp": {
-  "len": 8781,
-  "type": "Image"
- },
- "fish/v2/cardinal_head.webp": {
-  "len": 32529,
-  "type": "Image"
- },
- "fish/v2/cardinal_cover.webp": {
-  "len": 10729,
-  "type": "Image"
- },
- "fish/v2/wakasagi.glb": {
-  "len": 239925,
-  "type": "Fetch"
- },
- "fish/v2/plush_tetra.glb": {
-  "len": 306582,
-  "type": "Fetch"
- },
- "fish/v2/harisenbon_lo.glb": {
-  "len": 294699,
-  "type": "Fetch"
- },
- "fish/v2/wakasagi_lo.glb": {
-  "len": 195567,
-  "type": "Fetch"
- },
- "fish/v2/sumatra_head.webp": {
-  "len": 43105,
-  "type": "Image"
- },
- "fish/v2/sumatra_cover.webp": {
-  "len": 14598,
-  "type": "Image"
- },
- "fish/v2/plush_tetra_lo.glb": {
-  "len": 260867,
-  "type": "Fetch"
- },
- "fish/v2/wakasagi_head.webp": {
-  "len": 17947,
-  "type": "Image"
- },
- "fish/v2/wakasagi_cover.webp": {
-  "len": 7883,
-  "type": "Image"
- },
- "fish/v2/zebradanio.glb": {
-  "len": 347340,
-  "type": "Fetch"
- },
- "fish/v2/harisenbon_head.webp": {
-  "len": 62906,
-  "type": "Image"
- },
- "fish/v2/harisenbon_cover.webp": {
-  "len": 18629,
-  "type": "Image"
- },
- "fish/v2/oyanirami.glb": {
-  "len": 414422,
-  "type": "Fetch"
- },
- "fish/v2/plush_tetra_head.webp": {
-  "len": 51138,
-  "type": "Image"
- },
- "fish/v2/plush_tetra_cover.webp": {
-  "len": 20374,
-  "type": "Image"
- },
- "fish/v2/minokasago.glb": {
-  "len": 419536,
-  "type": "Fetch"
- },
- "fish/v2/zebradanio_lo.glb": {
-  "len": 301521,
-  "type": "Fetch"
- },
- "fish/v2/plush_turq.glb": {
-  "len": 372107,
-  "type": "Fetch"
- },
- "fish/v2/oyanirami_lo.glb": {
-  "len": 367212,
-  "type": "Fetch"
- },
- "fish/v2/zebradanio_head.webp": {
-  "len": 27446,
-  "type": "Image"
- },
- "fish/v2/zebradanio_cover.webp": {
-  "len": 9413,
-  "type": "Image"
- },
- "fish/v2/minokasago_lo.glb": {
-  "len": 363359,
-  "type": "Fetch"
- },
- "fish/v2/plush_turq_lo.glb": {
-  "len": 322883,
-  "type": "Fetch"
- },
- "fish/v2/oyanirami_head.webp": {
-  "len": 61618,
-  "type": "Image"
- },
- "fish/v2/oyanirami_cover.webp": {
-  "len": 20513,
-  "type": "Image"
- },
- "fish/v2/espei.glb": {
-  "len": 356309,
-  "type": "Fetch"
- },
- "fish/v2/minokasago_head.webp": {
-  "len": 46687,
-  "type": "Image"
- },
- "fish/v2/minokasago_cover.webp": {
-  "len": 15750,
-  "type": "Image"
- },
- "fish/v2/iwana.glb": {
-  "len": 299988,
-  "type": "Fetch"
- },
- "fish/v2/plush_turq_head.webp": {
-  "len": 41435,
-  "type": "Image"
- },
- "fish/v2/plush_turq_cover.webp": {
-  "len": 13042,
-  "type": "Image"
- },
- "fish/v2/espei_lo.glb": {
-  "len": 310004,
-  "type": "Fetch"
- },
- "fish/v2/akanehanagoi.glb": {
-  "len": 302933,
-  "type": "Fetch"
- },
- "fish/v2/iwana_lo.glb": {
-  "len": 255115,
-  "type": "Fetch"
- },
- "fish/v2/espei_head.webp": {
-  "len": 45055,
-  "type": "Image"
- },
- "fish/v2/espei_cover.webp": {
-  "len": 16734,
-  "type": "Image"
- },
- "fish/v2/plush_blue.glb": {
-  "len": 375879,
-  "type": "Fetch"
- },
- "fish/v2/akanehanagoi_lo.glb": {
-  "len": 254928,
-  "type": "Fetch"
- },
- "fish/v2/iwana_head.webp": {
-  "len": 31244,
-  "type": "Image"
- },
- "fish/v2/iwana_cover.webp": {
-  "len": 10342,
-  "type": "Image"
- },
- "fish/v2/dwarfgourami.glb": {
-  "len": 435410,
-  "type": "Fetch"
- },
- "fish/v2/plush_blue_lo.glb": {
-  "len": 326675,
-  "type": "Fetch"
- },
- "fish/v2/akanehanagoi_head.webp": {
-  "len": 35572,
-  "type": "Image"
- },
- "fish/v2/akanehanagoi_cover.webp": {
-  "len": 12008,
-  "type": "Image"
- },
- "fish/v2/koi_kohaku.glb": {
-  "len": 198750,
-  "type": "Fetch"
- },
- "fish/v2/dwarfgourami_lo.glb": {
-  "len": 387101,
-  "type": "Fetch"
- },
- "fish/v2/royalgramma.glb": {
-  "len": 316859,
-  "type": "Fetch"
- },
- "fish/v2/plush_blue_head.webp": {
-  "len": 48784,
-  "type": "Image"
- },
- "fish/v2/plush_blue_cover.webp": {
-  "len": 13858,
-  "type": "Image"
- },
- "fish/v2/koi_kohaku_lo.glb": {
-  "len": 152672,
-  "type": "Fetch"
- },
- "fish/v2/dwarfgourami_head.webp": {
-  "len": 45751,
-  "type": "Image"
- },
- "fish/v2/dwarfgourami_cover.webp": {
-  "len": 17249,
-  "type": "Image"
- },
- "fish/v2/royalgramma_lo.glb": {
-  "len": 269752,
-  "type": "Fetch"
- },
- "fish/v2/koi_kohaku_head.webp": {
-  "len": 24927,
-  "type": "Image"
- },
- "fish/v2/koi_kohaku_cover.webp": {
-  "len": 6639,
-  "type": "Image"
- },
- "squid/aori.json": {
-  "len": 1917,
-  "type": "Fetch"
- },
- "squid/kouika.json": {
-  "len": 1985,
-  "type": "Fetch"
- },
- "egi/egi.json": {
-  "len": 1269,
-  "type": "Fetch"
- },
- "fish/v2/blackmolly.glb": {
-  "len": 191421,
-  "type": "Fetch"
- },
- "fish/v2/royalgramma_head.webp": {
-  "len": 41685,
-  "type": "Image"
- },
- "fish/v2/royalgramma_cover.webp": {
-  "len": 10320,
-  "type": "Image"
- },
- "fish/v2/nijimasu.glb": {
-  "len": 355033,
-  "type": "Fetch"
- },
- "squid/kouika_dorsal.webp": {
-  "len": 388482,
-  "type": "Image"
- },
- "squid/kouika_ventral.webp": {
-  "len": 317527,
-  "type": "Image"
- },
- "squid/kouika_side.webp": {
-  "len": 242933,
-  "type": "Image"
- },
- "egi/egi_side.webp": {
-  "len": 172819,
-  "type": "Image"
- },
- "egi/egi_full.webp": {
-  "len": 205563,
-  "type": "Image"
- },
- "egi/egi_top.webp": {
-  "len": 172913,
-  "type": "Image"
- },
- "egi/egi_topfull.webp": {
-  "len": 221907,
-  "type": "Image"
- },
- "squid/aori_dorsal.webp": {
-  "len": 303343,
-  "type": "Image"
- },
- "squid/aori_ventral.webp": {
-  "len": 199321,
-  "type": "Image"
- },
- "squid/aori_side.webp": {
-  "len": 175198,
-  "type": "Image"
- },
- "fish/v2/blackmolly_lo.glb": {
-  "len": 145440,
-  "type": "Fetch"
- },
- "fish/v2/honsomewake.glb": {
-  "len": 276052,
-  "type": "Fetch"
- },
- "fish/v2/nijimasu_lo.glb": {
-  "len": 310432,
-  "type": "Fetch"
- },
- "fish/v2/blackmolly_head.webp": {
-  "len": 21753,
-  "type": "Image"
- },
- "fish/v2/blackmolly_cover.webp": {
-  "len": 7574,
-  "type": "Image"
- },
- "fish/v2/honsomewake_lo.glb": {
-  "len": 230692,
-  "type": "Fetch"
- },
- "fish/v2/nijimasu_head.webp": {
-  "len": 37586,
-  "type": "Image"
- },
- "fish/v2/nijimasu_cover.webp": {
-  "len": 13271,
-  "type": "Image"
- },
- "fish/v2/glowlight.glb": {
-  "len": 292207,
-  "type": "Fetch"
- },
- "fish/v2/oikawa_female.glb": {
-  "len": 264582,
-  "type": "Fetch"
- },
- "fish/v2/honsomewake_head.webp": {
-  "len": 28196,
-  "type": "Image"
- },
- "fish/v2/honsomewake_cover.webp": {
-  "len": 9324,
-  "type": "Image"
- },
- "fish/v2/somewake.glb": {
-  "len": 328086,
-  "type": "Fetch"
- },
- "fish/v2/glowlight_lo.glb": {
-  "len": 246370,
-  "type": "Fetch"
- },
- "fish/v2/oikawa_female_lo.glb": {
-  "len": 219146,
-  "type": "Fetch"
- },
- "fish/v2/somewake_lo.glb": {
-  "len": 280345,
-  "type": "Fetch"
- },
- "fish/v2/glowlight_head.webp": {
-  "len": 30593,
-  "type": "Image"
- },
- "fish/v2/glowlight_cover.webp": {
-  "len": 8995,
-  "type": "Image"
- },
- "fish/v2/oikawa_female_head.webp": {
-  "len": 22398,
-  "type": "Image"
- },
- "fish/v2/oikawa_female_cover.webp": {
-  "len": 8120,
-  "type": "Image"
- },
- "fish/v2/somewake_head.webp": {
-  "len": 32093,
-  "type": "Image"
- },
- "fish/v2/somewake_cover.webp": {
-  "len": 8304,
-  "type": "Image"
- },
- "fish/v2/piranha.glb": {
-  "len": 369827,
-  "type": "Fetch"
- },
- "fish/v2/ayu.glb": {
-  "len": 314604,
-  "type": "Fetch"
- },
- "fish/v2/napoleon.glb": {
-  "len": 358006,
-  "type": "Fetch"
- },
- "aquarium/rock_r0_top.webp": {
-  "len": 105583,
-  "type": "Image"
- },
- "aquarium/rock_r0_front.webp": {
-  "len": 129329,
-  "type": "Image"
- },
- "aquarium/rock_r0_back.webp": {
-  "len": 139266,
-  "type": "Image"
- },
- "aquarium/rock_r0_right.webp": {
-  "len": 72138,
-  "type": "Image"
- },
- "aquarium/rock_r0_left.webp": {
-  "len": 75522,
-  "type": "Image"
- },
- "aquarium/rock_r0_top_n.webp": {
-  "len": 23149,
-  "type": "Image"
- },
- "aquarium/rock_r0_front_n.webp": {
-  "len": 31940,
-  "type": "Image"
- },
- "aquarium/rock_r0_back_n.webp": {
-  "len": 30987,
-  "type": "Image"
- },
- "aquarium/rock_r0_right_n.webp": {
-  "len": 17840,
-  "type": "Image"
- },
- "aquarium/rock_r0_left_n.webp": {
-  "len": 17992,
-  "type": "Image"
- },
- "aquarium/rock_r0_top_h.webp": {
-  "len": 111035,
-  "type": "Image"
- },
- "aquarium/rock_r0_front_h.webp": {
-  "len": 116951,
-  "type": "Image"
- },
- "aquarium/rock_r0_back_h.webp": {
-  "len": 126324,
-  "type": "Image"
- },
- "aquarium/rock_r0_right_h.webp": {
-  "len": 72269,
-  "type": "Image"
- },
- "aquarium/rock_r0_left_h.webp": {
-  "len": 72005,
-  "type": "Image"
- },
- "fish/v2/piranha_lo.glb": {
-  "len": 323332,
-  "type": "Fetch"
- },
- "fish/v2/ayu_lo.glb": {
-  "len": 269439,
-  "type": "Fetch"
- },
- "fish/v2/napoleon_lo.glb": {
-  "len": 310630,
-  "type": "Fetch"
- },
- "aquarium/sand_top.webp": {
-  "len": 772819,
-  "type": "Image"
- },
- "aquarium/sand_top_nrm.avif": {
-  "len": 1228184,
-  "type": "Image"
- },
- "aquarium/sand_side.webp": {
-  "len": 630548,
-  "type": "Image"
- },
- "fish/v2/piranha_head.webp": {
-  "len": 58599,
-  "type": "Image"
- },
- "fish/v2/piranha_cover.webp": {
-  "len": 17336,
-  "type": "Image"
- },
- "fish/v2/ayu_head.webp": {
-  "len": 26326,
-  "type": "Image"
- },
- "fish/v2/ayu_cover.webp": {
-  "len": 7924,
-  "type": "Image"
- },
- "fish/v2/napoleon_head.webp": {
-  "len": 63585,
-  "type": "Image"
- },
- "fish/v2/napoleon_cover.webp": {
-  "len": 13846,
-  "type": "Image"
- },
- "fish/v2/discus_blue.glb": {
-  "len": 366895,
-  "type": "Fetch"
- },
- "fish/v2/nishikigoi.glb": {
-  "len": 220070,
-  "type": "Fetch"
- },
- "fish/v2/mongara.glb": {
-  "len": 355648,
-  "type": "Fetch"
- },
- "fish/v2/discus_blue_lo.glb": {
-  "len": 317396,
-  "type": "Fetch"
- },
- "fish/v2/nishikigoi_lo.glb": {
-  "len": 174018,
-  "type": "Fetch"
- },
- "fish/v2/mongara_lo.glb": {
-  "len": 310715,
-  "type": "Fetch"
- },
- "fish/v2/discus_blue_head.webp": {
-  "len": 31406,
-  "type": "Image"
- },
- "fish/v2/discus_blue_cover.webp": {
-  "len": 8487,
-  "type": "Image"
- },
- "fish/v2/nishikigoi_head.webp": {
-  "len": 29790,
-  "type": "Image"
- },
- "fish/v2/nishikigoi_cover.webp": {
-  "len": 8887,
-  "type": "Image"
- },
- "fish/v2/mongara_head.webp": {
-  "len": 72163,
-  "type": "Image"
- },
- "fish/v2/mongara_cover.webp": {
-  "len": 22964,
-  "type": "Image"
- },
- "fish/v2/discus_red.glb": {
-  "len": 225554,
-  "type": "Fetch"
- },
- "fish/v2/medaka.glb": {
-  "len": 274477,
-  "type": "Fetch"
- },
- "fish/v2/hatatate.glb": {
-  "len": 229540,
-  "type": "Fetch"
- },
- "fish/v2/discus_red_lo.glb": {
-  "len": 175005,
-  "type": "Fetch"
- },
- "fish/v2/medaka_lo.glb": {
-  "len": 228470,
-  "type": "Fetch"
- },
- "fish/v2/hatatate_lo.glb": {
-  "len": 183226,
-  "type": "Fetch"
- },
- "fish/v2/discus_red_head.webp": {
-  "len": 21024,
-  "type": "Image"
- },
- "fish/v2/discus_red_cover.webp": {
-  "len": 5900,
-  "type": "Image"
- },
- "fish/v2/medaka_head.webp": {
-  "len": 26734,
-  "type": "Image"
- },
- "fish/v2/medaka_cover.webp": {
-  "len": 10106,
-  "type": "Image"
- },
- "fish/v2/discus_turq.glb": {
-  "len": 417995,
-  "type": "Fetch"
- },
- "fish/v2/hatatate_head.webp": {
-  "len": 20681,
-  "type": "Image"
- },
- "fish/v2/hatatate_cover.webp": {
-  "len": 5472,
-  "type": "Image"
- },
- "fish/v2/motsugo.glb": {
-  "len": 308327,
-  "type": "Fetch"
- },
- "fish/v2/debasuzume.glb": {
-  "len": 338207,
-  "type": "Fetch"
- },
- "fish/v2/discus_turq_lo.glb": {
-  "len": 368718,
-  "type": "Fetch"
- },
- "fish/v2/motsugo_lo.glb": {
-  "len": 263056,
-  "type": "Fetch"
- },
- "fish/v2/discus_turq_head.webp": {
-  "len": 38250,
-  "type": "Image"
- },
- "fish/v2/discus_turq_cover.webp": {
-  "len": 11692,
-  "type": "Image"
- },
- "fish/v2/debasuzume_lo.glb": {
-  "len": 290236,
-  "type": "Fetch"
- },
- "fish/v2/neontetra.glb": {
-  "len": 340528,
-  "type": "Fetch"
- },
- "fish/v2/motsugo_head.webp": {
-  "len": 30283,
-  "type": "Image"
- },
- "fish/v2/motsugo_cover.webp": {
-  "len": 9822,
-  "type": "Image"
- },
- "fish/v2/debasuzume_head.webp": {
-  "len": 40365,
-  "type": "Image"
- },
- "fish/v2/debasuzume_cover.webp": {
-  "len": 11374,
-  "type": "Image"
- },
- "fish/v2/yaritanago.glb": {
-  "len": 312112,
-  "type": "Fetch"
- },
- "fish/v2/neontetra_lo.glb": {
-  "len": 294306,
-  "type": "Fetch"
- },
- "fish/v2/fueyakko.glb": {
-  "len": 242851,
-  "type": "Fetch"
- },
- "fish/v2/neontetra_head.webp": {
-  "len": 34123,
-  "type": "Image"
- },
- "fish/v2/neontetra_cover.webp": {
-  "len": 12013,
-  "type": "Image"
- },
- "fish/v2/fueyakko_lo.glb": {
-  "len": 196357,
-  "type": "Fetch"
- },
- "fish/v2/yaritanago_lo.glb": {
-  "len": 266822,
-  "type": "Fetch"
- },
- "fish/v2/ramynose.glb": {
-  "len": 320381,
-  "type": "Fetch"
- },
- "fish/v2/fueyakko_head.webp": {
-  "len": 38270,
-  "type": "Image"
- },
- "fish/v2/fueyakko_cover.webp": {
-  "len": 9748,
-  "type": "Image"
- },
- "fish/v2/yaritanago_head.webp": {
-  "len": 33691,
-  "type": "Image"
- },
- "fish/v2/yaritanago_cover.webp": {
-  "len": 10919,
-  "type": "Image"
- },
- "fish/v2/togecho.glb": {
-  "len": 320581,
-  "type": "Fetch"
- },
- "fish/v2/yoshinobori.glb": {
-  "len": 341023,
-  "type": "Fetch"
- },
- "fish/v2/ramynose_lo.glb": {
-  "len": 274649,
-  "type": "Fetch"
- },
- "fish/v2/ramynose_head.webp": {
-  "len": 31462,
-  "type": "Image"
- },
- "fish/v2/ramynose_cover.webp": {
-  "len": 10884,
-  "type": "Image"
- },
- "fish/v2/yoshinobori_lo.glb": {
-  "len": 295060,
-  "type": "Fetch"
- },
- "fish/v2/togecho_lo.glb": {
-  "len": 271676,
-  "type": "Fetch"
- },
- "fish/v2/platy.glb": {
-  "len": 282127,
-  "type": "Fetch"
- },
- "fish/v2/yoshinobori_head.webp": {
-  "len": 34059,
-  "type": "Image"
- },
- "fish/v2/yoshinobori_cover.webp": {
-  "len": 9908,
-  "type": "Image"
- },
- "fish/v2/togecho_head.webp": {
-  "len": 33392,
-  "type": "Image"
- },
- "fish/v2/togecho_cover.webp": {
-  "len": 11969,
-  "type": "Image"
- },
- "fish/v2/platy_lo.glb": {
-  "len": 229507,
-  "type": "Fetch"
- },
- "fish/v2/ginbuna.glb": {
-  "len": 329067,
-  "type": "Fetch"
- },
- "fish/v2/rurisuzume.glb": {
-  "len": 452448,
-  "type": "Fetch"
- },
- "fish/v2/platy_head.webp": {
-  "len": 30429,
-  "type": "Image"
- },
- "fish/v2/platy_cover.webp": {
-  "len": 8746,
-  "type": "Image"
- },
- "oikawa-tank.html": {
-  "len": 2063,
-  "type": "Document"
- },
- "assets/oikawaTank-raLf3MQY.js": {
-  "len": 9277,
-  "type": "Script"
- },
- "assets/Pass-DUkuvmmA.js": {
-  "len": 735,
-  "type": "Script"
- },
- "assets/OutputPass-D3WID-hp.js": {
-  "len": 4539,
-  "type": "Script"
- },
- "assets/fish-shadow-BeRHfayQ.js": {
-  "len": 11605,
-  "type": "Script"
- },
- "assets/space-BxoL1GT8.js": {
-  "len": 4168,
-  "type": "Script"
- },
- "assets/shaft-CvCdFvUn.js": {
-  "len": 1127,
-  "type": "Script"
- },
- "assets/vr-entry-BrrjUW-U.js": {
-  "len": 7787,
-  "type": "Script"
- },
- "assets/tank-ui-CSVQmSwZ.js": {
-  "len": 5445,
-  "type": "Script"
- },
- "assets/food-BtonXUjU.js": {
-  "len": 3161,
-  "type": "Script"
- },
- "assets/tank-HQXjZHmR.js": {
-  "len": 19113,
-  "type": "Script"
- },
- "assets/drift-NaJcgI2A.js": {
-  "len": 61049,
-  "type": "Script"
- },
- "assets/layout-file-BADNMB7-.js": {
-  "len": 596,
-  "type": "Script"
- },
- "assets/page-zi8x1eeH.js": {
-  "len": 762,
-  "type": "Script"
- },
- "layouts/oikawa.json": {
-  "len": 535,
-  "type": "Fetch"
- },
- "aquarium/river_sand_top.webp": {
-  "len": 502163,
-  "type": "Image"
- },
- "aquarium/river_sand_top_nrm.avif": {
-  "len": 766522,
-  "type": "Image"
- },
- "aquarium/river_sand_side.webp": {
-  "len": 465425,
-  "type": "Image"
- },
- "stones/lite/k1.stq": {
-  "len": 270617,
-  "type": "Fetch"
- },
- "stones/lite/k2.stq": {
-  "len": 203761,
-  "type": "Fetch"
- },
- "stones/lite/k3.stq": {
-  "len": 164378,
-  "type": "Fetch"
- },
- "stones/lite/k4.stq": {
-  "len": 129530,
-  "type": "Fetch"
- },
- "stones/lite/k4_top.avif": {
-  "len": 115317,
-  "type": "Fetch"
- },
- "stones/lite/k4_f.avif": {
-  "len": 165505,
-  "type": "Fetch"
- },
- "stones/lite/k4_fr.avif": {
-  "len": 140002,
-  "type": "Fetch"
- },
- "stones/lite/k4_r.avif": {
-  "len": 155011,
-  "type": "Fetch"
- },
- "stones/lite/k4_br.avif": {
-  "len": 147279,
-  "type": "Fetch"
- },
- "stones/lite/k4_b.avif": {
-  "len": 128049,
-  "type": "Fetch"
- },
- "stones/lite/k4_bl.avif": {
-  "len": 116494,
-  "type": "Fetch"
- },
- "stones/lite/k4_l.avif": {
-  "len": 123143,
-  "type": "Fetch"
- },
- "stones/lite/k4_fl.avif": {
-  "len": 126846,
-  "type": "Fetch"
- },
- "stones/lite/k4_top_n.avif": {
-  "len": 38040,
-  "type": "Fetch"
- },
- "stones/lite/k4_f_n.avif": {
-  "len": 59214,
-  "type": "Fetch"
- },
- "stones/lite/k4_fr_n.avif": {
-  "len": 53844,
-  "type": "Fetch"
- },
- "stones/lite/k4_r_n.avif": {
-  "len": 54202,
-  "type": "Fetch"
- },
- "stones/lite/k4_br_n.avif": {
-  "len": 56725,
-  "type": "Fetch"
- },
- "stones/lite/k4_b_n.avif": {
-  "len": 45393,
-  "type": "Fetch"
- },
- "stones/lite/k4_bl_n.avif": {
-  "len": 39877,
-  "type": "Fetch"
- },
- "stones/lite/k4_l_n.avif": {
-  "len": 41994,
-  "type": "Fetch"
- },
- "stones/lite/k4_fl_n.avif": {
-  "len": 45737,
-  "type": "Fetch"
- },
- "stones/lite/k4_top_h.avif": {
-  "len": 15169,
-  "type": "Fetch"
- },
- "stones/lite/k4_f_h.avif": {
-  "len": 21682,
-  "type": "Fetch"
- },
- "stones/lite/k4_fr_h.avif": {
-  "len": 21802,
-  "type": "Fetch"
- },
- "stones/lite/k4_r_h.avif": {
-  "len": 20505,
-  "type": "Fetch"
- },
- "stones/lite/k4_br_h.avif": {
-  "len": 20107,
-  "type": "Fetch"
- },
- "stones/lite/k4_b_h.avif": {
-  "len": 17188,
-  "type": "Fetch"
- },
- "stones/lite/k4_bl_h.avif": {
-  "len": 16171,
-  "type": "Fetch"
- },
- "stones/lite/k4_l_h.avif": {
-  "len": 16699,
-  "type": "Fetch"
- },
- "stones/lite/k4_fl_h.avif": {
-  "len": 18715,
-  "type": "Fetch"
- },
- "stones/lite/k3_top.avif": {
-  "len": 86112,
-  "type": "Fetch"
- },
- "stones/lite/k3_f.avif": {
-  "len": 126679,
-  "type": "Fetch"
- },
- "stones/lite/k3_fr.avif": {
-  "len": 110362,
-  "type": "Fetch"
- },
- "stones/lite/k3_r.avif": {
-  "len": 106287,
-  "type": "Fetch"
- },
- "stones/lite/k3_br.avif": {
-  "len": 138516,
-  "type": "Fetch"
- },
- "stones/lite/k3_b.avif": {
-  "len": 125774,
-  "type": "Fetch"
- },
- "stones/lite/k3_bl.avif": {
-  "len": 122984,
-  "type": "Fetch"
- },
- "stones/lite/k3_l.avif": {
-  "len": 138136,
-  "type": "Fetch"
- },
- "stones/lite/k3_fl.avif": {
-  "len": 115328,
-  "type": "Fetch"
- },
- "stones/lite/k3_top_n.avif": {
-  "len": 28111,
-  "type": "Fetch"
- },
- "stones/lite/k3_f_n.avif": {
-  "len": 45383,
-  "type": "Fetch"
- },
- "stones/lite/k3_fr_n.avif": {
-  "len": 38444,
-  "type": "Fetch"
- },
- "stones/lite/k3_r_n.avif": {
-  "len": 37231,
-  "type": "Fetch"
- },
- "stones/lite/k3_br_n.avif": {
-  "len": 49532,
-  "type": "Fetch"
- },
- "stones/lite/k3_b_n.avif": {
-  "len": 42919,
-  "type": "Fetch"
- },
- "stones/lite/k3_bl_n.avif": {
-  "len": 45774,
-  "type": "Fetch"
- },
- "stones/lite/k3_l_n.avif": {
-  "len": 50683,
-  "type": "Fetch"
- },
- "stones/lite/k3_fl_n.avif": {
-  "len": 41540,
-  "type": "Fetch"
- },
- "stones/lite/k3_top_h.avif": {
-  "len": 13375,
-  "type": "Fetch"
- },
- "stones/lite/k3_f_h.avif": {
-  "len": 17748,
-  "type": "Fetch"
- },
- "stones/lite/k3_fr_h.avif": {
-  "len": 15597,
-  "type": "Fetch"
- },
- "stones/lite/k3_r_h.avif": {
-  "len": 16250,
-  "type": "Fetch"
- },
- "stones/lite/k3_br_h.avif": {
-  "len": 19296,
-  "type": "Fetch"
- },
- "stones/lite/k3_b_h.avif": {
-  "len": 17465,
-  "type": "Fetch"
- },
- "stones/lite/k3_bl_h.avif": {
-  "len": 18178,
-  "type": "Fetch"
- },
- "stones/lite/k3_l_h.avif": {
-  "len": 19039,
-  "type": "Fetch"
- },
- "stones/lite/k3_fl_h.avif": {
-  "len": 17067,
-  "type": "Fetch"
- },
- "stones/lite/k2_top.avif": {
-  "len": 83989,
-  "type": "Fetch"
- },
- "stones/lite/k2_f.avif": {
-  "len": 127039,
-  "type": "Fetch"
- },
- "stones/lite/k2_fr.avif": {
-  "len": 131650,
-  "type": "Fetch"
- },
- "stones/lite/k2_r.avif": {
-  "len": 142248,
-  "type": "Fetch"
- },
- "stones/lite/k2_br.avif": {
-  "len": 149392,
-  "type": "Fetch"
- },
- "stones/lite/k2_b.avif": {
-  "len": 146974,
-  "type": "Fetch"
- },
- "stones/lite/k2_bl.avif": {
-  "len": 103984,
-  "type": "Fetch"
- },
- "stones/lite/k2_l.avif": {
-  "len": 134729,
-  "type": "Fetch"
- },
- "stones/lite/k2_fl.avif": {
-  "len": 145635,
-  "type": "Fetch"
- },
- "stones/lite/k2_top_n.avif": {
-  "len": 27414,
-  "type": "Fetch"
- },
- "stones/lite/k2_f_n.avif": {
-  "len": 44166,
-  "type": "Fetch"
- },
- "stones/lite/k2_fr_n.avif": {
-  "len": 44211,
-  "type": "Fetch"
- },
- "stones/lite/k2_r_n.avif": {
-  "len": 51313,
-  "type": "Fetch"
- },
- "stones/lite/k2_br_n.avif": {
-  "len": 55020,
-  "type": "Fetch"
- },
- "stones/lite/k2_b_n.avif": {
-  "len": 53876,
-  "type": "Fetch"
- },
- "stones/lite/k2_bl_n.avif": {
-  "len": 36402,
-  "type": "Fetch"
- },
- "stones/lite/k2_l_n.avif": {
-  "len": 46855,
-  "type": "Fetch"
- },
- "stones/lite/k2_fl_n.avif": {
-  "len": 53435,
-  "type": "Fetch"
- },
- "stones/lite/k2_top_h.avif": {
-  "len": 12975,
-  "type": "Fetch"
- },
- "stones/lite/k2_f_h.avif": {
-  "len": 17641,
-  "type": "Fetch"
- },
- "stones/lite/k2_fr_h.avif": {
-  "len": 16884,
-  "type": "Fetch"
- },
- "stones/lite/k2_r_h.avif": {
-  "len": 19948,
-  "type": "Fetch"
- },
- "stones/lite/k2_br_h.avif": {
-  "len": 20897,
-  "type": "Fetch"
- },
- "stones/lite/k2_b_h.avif": {
-  "len": 19830,
-  "type": "Fetch"
- },
- "stones/lite/k2_bl_h.avif": {
-  "len": 15625,
-  "type": "Fetch"
- },
- "stones/lite/k2_l_h.avif": {
-  "len": 18471,
-  "type": "Fetch"
- },
- "stones/lite/k2_fl_h.avif": {
-  "len": 20839,
-  "type": "Fetch"
- },
- "stones/lite/k1_top.avif": {
-  "len": 94444,
-  "type": "Fetch"
- },
- "stones/lite/k1_f.avif": {
-  "len": 145303,
-  "type": "Fetch"
- },
- "stones/lite/k1_fr.avif": {
-  "len": 131926,
-  "type": "Fetch"
- },
- "stones/lite/k1_r.avif": {
-  "len": 114322,
-  "type": "Fetch"
- },
- "stones/lite/k1_br.avif": {
-  "len": 116575,
-  "type": "Fetch"
- },
- "stones/lite/k1_b.avif": {
-  "len": 125098,
-  "type": "Fetch"
- },
- "stones/lite/k1_bl.avif": {
-  "len": 111175,
-  "type": "Fetch"
- },
- "stones/lite/k1_l.avif": {
-  "len": 117189,
-  "type": "Fetch"
- },
- "stones/lite/k1_fl.avif": {
-  "len": 132791,
-  "type": "Fetch"
- },
- "stones/lite/k1_top_n.avif": {
-  "len": 32848,
-  "type": "Fetch"
- },
- "stones/lite/k1_f_n.avif": {
-  "len": 53424,
-  "type": "Fetch"
- },
- "stones/lite/k1_fr_n.avif": {
-  "len": 45169,
-  "type": "Fetch"
- },
- "stones/lite/k1_r_n.avif": {
-  "len": 39457,
-  "type": "Fetch"
- },
- "stones/lite/k1_br_n.avif": {
-  "len": 38246,
-  "type": "Fetch"
- },
- "stones/lite/k1_b_n.avif": {
-  "len": 44273,
-  "type": "Fetch"
- },
- "stones/lite/k1_bl_n.avif": {
-  "len": 40673,
-  "type": "Fetch"
- },
- "stones/lite/k1_l_n.avif": {
-  "len": 41490,
-  "type": "Fetch"
- },
- "stones/lite/k1_fl_n.avif": {
-  "len": 47572,
-  "type": "Fetch"
- },
- "stones/lite/k1_top_h.avif": {
-  "len": 15569,
-  "type": "Fetch"
- },
- "stones/lite/k1_f_h.avif": {
-  "len": 19744,
-  "type": "Fetch"
- },
- "stones/lite/k1_fr_h.avif": {
-  "len": 17231,
-  "type": "Fetch"
- },
- "stones/lite/k1_r_h.avif": {
-  "len": 16050,
-  "type": "Fetch"
- },
- "stones/lite/k1_br_h.avif": {
-  "len": 15400,
-  "type": "Fetch"
- },
- "stones/lite/k1_b_h.avif": {
-  "len": 17821,
-  "type": "Fetch"
- },
- "stones/lite/k1_bl_h.avif": {
-  "len": 16898,
-  "type": "Fetch"
- },
- "stones/lite/k1_l_h.avif": {
-  "len": 17317,
-  "type": "Fetch"
- },
- "stones/lite/k1_fl_h.avif": {
-  "len": 18348,
-  "type": "Fetch"
- },
- "fish/oikawa_male_body.webp": {
-  "len": 140659,
-  "type": "Image"
- },
- "fish/oikawa_male_mask.webp": {
-  "len": 28747,
-  "type": "Image"
- },
- "fish/oikawa_male_bump.webp": {
-  "len": 31340,
-  "type": "Image"
- },
- "fish/oikawa_male_eye.webp": {
-  "len": 9844,
-  "type": "Image"
- },
- "fish/oikawa_male_fins.webp": {
-  "len": 301649,
-  "type": "Image"
- },
- "fish/oikawa_male_pect.webp": {
-  "len": 198752,
-  "type": "Image"
- },
- "fish/oikawa_female_body.webp": {
-  "len": 140247,
-  "type": "Image"
- },
- "fish/oikawa_female_mask.webp": {
-  "len": 29276,
-  "type": "Image"
- },
- "fish/oikawa_female_bump.webp": {
-  "len": 30976,
-  "type": "Image"
- },
- "fish/oikawa_female_eye.webp": {
-  "len": 10063,
-  "type": "Image"
- },
- "fish/oikawa_female_fins.webp": {
-  "len": 309789,
-  "type": "Image"
- },
- "tenaga/body_oblique.webp": {
-  "len": 42596,
-  "type": "Image"
- },
- "tenaga/body_top.webp": {
-  "len": 71903,
-  "type": "Image"
- },
- "chinanago-tank.html": {
-  "len": 1677,
-  "type": "Document"
- },
- "assets/chinanagoTank-DUmGeX4F.js": {
-  "len": 1276,
-  "type": "Script"
- },
- "assets/main-AirXjUpO.js": {
-  "len": 16704,
-  "type": "Script"
- },
- "assets/follow-count-D5QWUgoh.js": {
-  "len": 49292,
-  "type": "Script"
- },
- "assets/squid-6AgLKRiu.js": {
-  "len": 19224,
-  "type": "Script"
- },
- "assets/skin-DxIiLLta.js": {
-  "len": 6722,
-  "type": "Script"
- },
- "assets/school-Bi0ge5H8.js": {
-  "len": 32979,
-  "type": "Script"
- },
- "assets/plants-DKX7xeRl.js": {
-  "len": 3079,
-  "type": "Script"
- },
- "assets/lite-common-CeB4Mn1C.js": {
-  "len": 3011,
-  "type": "Script"
- },
- "assets/swimmers-Y-AmCJt3.js": {
-  "len": 14589,
-  "type": "Script"
- },
- "assets/particles-Cpdmzwm7.js": {
-  "len": 2107,
-  "type": "Script"
- },
- "assets/director-CwQC3zAf.js": {
-  "len": 3653,
-  "type": "Script"
- },
- "fish/v2/rurisuzume_lo.glb": {
-  "len": 404571,
-  "type": "Fetch"
- },
- "fish/v2/rurisuzume_head.webp": {
-  "len": 49527,
-  "type": "Image"
- },
- "fish/v2/rurisuzume_cover.webp": {
-  "len": 14338,
-  "type": "Image"
- },
- "ikesu/glass_scratch.webp": {
-  "len": 51135,
-  "type": "Image"
- },
- "ikesu/glass_mist.webp": {
-  "len": 107038,
-  "type": "Image"
- },
- "audio/gaming-chinanago.mp3": {
-  "len": 3026562,
-  "type": "Media"
- },
- "plush-tank.html": {
-  "len": 1947,
-  "type": "Document"
- },
- "assets/plushTank-DM8aSC-N.js": {
-  "len": 9863,
-  "type": "Script"
- },
- "plush/manifest.json": {
-  "len": 358,
-  "type": "Fetch"
- },
- "plush/discus_blue_anal_col.webp": {
-  "len": 6305,
-  "type": "Image"
- },
- "plush/discus_blue_anal_dat.webp": {
-  "len": 6382,
-  "type": "Image"
- },
- "plush/discus_blue_body_col.webp": {
-  "len": 101206,
-  "type": "Image"
- },
- "plush/discus_blue_body_dat.webp": {
-  "len": 151102,
-  "type": "Image"
- },
- "plush/discus_blue_caudal_col.webp": {
-  "len": 8803,
-  "type": "Image"
- },
- "plush/discus_blue_caudal_dat.webp": {
-  "len": 9559,
-  "type": "Image"
- },
- "plush/discus_blue_dorsal_col.webp": {
-  "len": 6827,
-  "type": "Image"
- },
- "plush/discus_blue_dorsal_dat.webp": {
-  "len": 6991,
-  "type": "Image"
- },
- "plush/discus_blue_pect_col.webp": {
-  "len": 6169,
-  "type": "Image"
- },
- "plush/discus_blue_pect_dat.webp": {
-  "len": 4379,
-  "type": "Image"
- },
- "plush/discus_blue_pelvic_col.webp": {
-  "len": 4812,
-  "type": "Image"
- },
- "plush/discus_blue_pelvic_dat.webp": {
-  "len": 4410,
-  "type": "Image"
- },
- "plush/discus_turq_anal_col.webp": {
-  "len": 15238,
-  "type": "Image"
- },
- "plush/discus_turq_anal_dat.webp": {
-  "len": 18073,
-  "type": "Image"
- },
- "plush/discus_turq_body_col.webp": {
-  "len": 224676,
-  "type": "Image"
- },
- "plush/discus_turq_body_dat.webp": {
-  "len": 344724,
-  "type": "Image"
- },
- "plush/discus_turq_caudal_col.webp": {
-  "len": 17440,
-  "type": "Image"
- },
- "plush/discus_turq_caudal_dat.webp": {
-  "len": 19679,
-  "type": "Image"
- },
- "plush/discus_turq_dorsal_col.webp": {
-  "len": 18343,
-  "type": "Image"
- },
- "plush/discus_turq_dorsal_dat.webp": {
-  "len": 20904,
-  "type": "Image"
- },
- "plush/discus_turq_pect_col.webp": {
-  "len": 5949,
-  "type": "Image"
- },
- "plush/discus_turq_pect_dat.webp": {
-  "len": 4380,
-  "type": "Image"
- },
- "plush/discus_turq_pelvic_col.webp": {
-  "len": 10329,
-  "type": "Image"
- },
- "plush/discus_turq_pelvic_dat.webp": {
-  "len": 11613,
-  "type": "Image"
- },
- "plush/sand_col.webp": {
-  "len": 40725,
-  "type": "Image"
- },
- "plush/sand_dat.webp": {
-  "len": 64962,
-  "type": "Image"
- },
- "plush/stone_r0_col.webp": {
-  "len": 29985,
-  "type": "Image"
- },
- "plush/stone_r0_dat.webp": {
-  "len": 23698,
-  "type": "Image"
- },
- "plush/stone_r1_col.webp": {
-  "len": 11853,
-  "type": "Image"
- },
- "plush/stone_r1_dat.webp": {
-  "len": 11564,
-  "type": "Image"
- },
- "plush/stone_r2_col.webp": {
-  "len": 12419,
-  "type": "Image"
- },
- "plush/stone_r2_dat.webp": {
-  "len": 11265,
-  "type": "Image"
- },
- "plush/stone_r3_col.webp": {
-  "len": 11272,
-  "type": "Image"
- },
- "plush/stone_r3_dat.webp": {
-  "len": 12223,
-  "type": "Image"
- },
- "plush/tetra_adipose_col.webp": {
-  "len": 5352,
-  "type": "Image"
- },
- "plush/tetra_adipose_dat.webp": {
-  "len": 2720,
-  "type": "Image"
- },
- "plush/tetra_anal_col.webp": {
-  "len": 6835,
-  "type": "Image"
- },
- "plush/tetra_anal_dat.webp": {
-  "len": 5651,
-  "type": "Image"
- },
- "plush/tetra_body_col.webp": {
-  "len": 74212,
-  "type": "Image"
- },
- "plush/tetra_body_dat.webp": {
-  "len": 91068,
-  "type": "Image"
- },
- "plush/tetra_caudal_col.webp": {
-  "len": 10239,
-  "type": "Image"
- },
- "plush/tetra_caudal_dat.webp": {
-  "len": 10882,
-  "type": "Image"
- },
- "plush/tetra_dorsal_col.webp": {
-  "len": 6405,
-  "type": "Image"
- },
- "plush/tetra_dorsal_dat.webp": {
-  "len": 5121,
-  "type": "Image"
- },
- "plush/tetra_pect_col.webp": {
-  "len": 6534,
-  "type": "Image"
- },
- "plush/tetra_pect_dat.webp": {
-  "len": 4590,
-  "type": "Image"
- },
- "plush/tetra_pelvic_col.webp": {
-  "len": 6014,
-  "type": "Image"
- },
- "plush/tetra_pelvic_dat.webp": {
-  "len": 4007,
-  "type": "Image"
- },
- "aquarium/rock_r1_top_h.webp": {
-  "len": 85776,
-  "type": "Image"
- },
- "aquarium/rock_r1_front_h.webp": {
-  "len": 37708,
-  "type": "Image"
- },
- "aquarium/rock_r1_back_h.webp": {
-  "len": 36355,
-  "type": "Image"
- },
- "aquarium/rock_r1_right_h.webp": {
-  "len": 26809,
-  "type": "Image"
- },
- "aquarium/rock_r1_left_h.webp": {
-  "len": 27352,
-  "type": "Image"
- },
- "aquarium/rock_r2_top_h.webp": {
-  "len": 60067,
-  "type": "Image"
- },
- "aquarium/rock_r2_front_h.webp": {
-  "len": 54476,
-  "type": "Image"
- },
- "aquarium/rock_r2_back_h.webp": {
-  "len": 53475,
-  "type": "Image"
- },
- "aquarium/rock_r2_right_h.webp": {
-  "len": 43655,
-  "type": "Image"
- },
- "aquarium/rock_r2_left_h.webp": {
-  "len": 44182,
-  "type": "Image"
- },
- "aquarium/rock_r3_top_h.webp": {
-  "len": 42950,
-  "type": "Image"
- },
- "aquarium/rock_r3_front_h.webp": {
-  "len": 40543,
-  "type": "Image"
- },
- "aquarium/rock_r3_back_h.webp": {
-  "len": 38520,
-  "type": "Image"
- },
- "aquarium/rock_r3_right_h.webp": {
-  "len": 35602,
-  "type": "Image"
- },
- "aquarium/rock_r3_left_h.webp": {
-  "len": 34766,
-  "type": "Image"
- },
- "squid-adult-tank.html": {
-  "len": 2135,
-  "type": "Document"
- },
- "assets/main-CF0Yrk3q.js": {
-  "len": 9972,
-  "type": "Script"
- },
- "aquarium/rock_r1_top.webp": {
-  "len": 205138,
-  "type": "Image"
- },
- "aquarium/rock_r1_front.webp": {
-  "len": 73281,
-  "type": "Image"
- },
- "aquarium/rock_r1_back.webp": {
-  "len": 80443,
-  "type": "Image"
- },
- "aquarium/rock_r1_right.webp": {
-  "len": 48483,
-  "type": "Image"
- },
- "aquarium/rock_r1_left.webp": {
-  "len": 47984,
-  "type": "Image"
- },
- "aquarium/rock_r2_top.webp": {
-  "len": 154621,
-  "type": "Image"
- },
- "aquarium/rock_r2_front.webp": {
-  "len": 132013,
-  "type": "Image"
- },
- "aquarium/rock_r2_back.webp": {
-  "len": 128182,
-  "type": "Image"
- },
- "aquarium/rock_r2_right.webp": {
-  "len": 105398,
-  "type": "Image"
- },
- "aquarium/rock_r2_left.webp": {
-  "len": 103336,
-  "type": "Image"
- },
- "aquarium/rock_r3_top.webp": {
-  "len": 96640,
-  "type": "Image"
- },
- "aquarium/rock_r3_front.webp": {
-  "len": 86372,
-  "type": "Image"
- },
- "aquarium/rock_r3_back.webp": {
-  "len": 92302,
-  "type": "Image"
- },
- "aquarium/rock_r3_right.webp": {
-  "len": 79040,
-  "type": "Image"
- },
- "aquarium/rock_r3_left.webp": {
-  "len": 78264,
-  "type": "Image"
- },
- "aquarium/rock_r1_top_n.webp": {
-  "len": 64470,
-  "type": "Image"
- },
- "aquarium/rock_r1_front_n.webp": {
-  "len": 24575,
-  "type": "Image"
- },
- "aquarium/rock_r1_back_n.webp": {
-  "len": 23596,
-  "type": "Image"
- },
- "aquarium/rock_r1_right_n.webp": {
-  "len": 15716,
-  "type": "Image"
- },
- "aquarium/rock_r1_left_n.webp": {
-  "len": 16394,
-  "type": "Image"
- },
- "aquarium/rock_r2_top_n.webp": {
-  "len": 38125,
-  "type": "Image"
- },
- "aquarium/rock_r2_front_n.webp": {
-  "len": 40126,
-  "type": "Image"
- },
- "aquarium/rock_r2_back_n.webp": {
-  "len": 37035,
-  "type": "Image"
- },
- "aquarium/rock_r2_right_n.webp": {
-  "len": 30246,
-  "type": "Image"
- },
- "aquarium/rock_r2_left_n.webp": {
-  "len": 29035,
-  "type": "Image"
- },
- "aquarium/rock_r3_top_n.webp": {
-  "len": 28107,
-  "type": "Image"
- },
- "aquarium/rock_r3_front_n.webp": {
-  "len": 28234,
-  "type": "Image"
- },
- "aquarium/rock_r3_back_n.webp": {
-  "len": 27336,
-  "type": "Image"
- },
- "aquarium/rock_r3_right_n.webp": {
-  "len": 24019,
-  "type": "Image"
- },
- "aquarium/rock_r3_left_n.webp": {
-  "len": 23267,
-  "type": "Image"
- },
- "fish/aji.glb": {
-  "len": 170031,
-  "type": "Fetch"
- },
- "fish/aji_lo.glb": {
-  "len": 124420,
-  "type": "Fetch"
- },
- "fish/aji_head.webp": {
-  "len": 41703,
-  "type": "Image"
- },
- "fish/aji_cover.webp": {
-  "len": 15674,
-  "type": "Image"
- },
- "models-gallery.html": {
-  "len": 4905,
-  "type": "Document"
- },
- "kit/manifest.json": {
-  "len": 16461,
-  "type": "Fetch"
- },
- "fish/v2/pandacory.glb": {
-  "len": 253447,
-  "type": "Fetch"
- },
- "fish/v2/pandacory_lo.glb": {
-  "len": 206630,
-  "type": "Fetch"
- },
- "fish/v2/ginbuna_lo.glb": {
-  "len": 283043,
-  "type": "Fetch"
- },
- "fish/v2/pandacory_head.webp": {
-  "len": 46118,
-  "type": "Image"
- },
- "fish/v2/pandacory_cover.webp": {
-  "len": 16319,
-  "type": "Image"
- },
- "fish/v2/ginbuna_head.webp": {
-  "len": 44303,
-  "type": "Image"
- },
- "fish/v2/ginbuna_cover.webp": {
-  "len": 16779,
-  "type": "Image"
- },
- "fish/v2/wakin.glb": {
-  "len": 263745,
-  "type": "Fetch"
- },
- "fish/v2/wakin_lo.glb": {
-  "len": 217185,
-  "type": "Fetch"
- },
- "fish/v2/wakin_head.webp": {
-  "len": 27692,
-  "type": "Image"
- },
- "fish/v2/wakin_cover.webp": {
-  "len": 8944,
-  "type": "Image"
- },
- "fish/v2/yamame.glb": {
-  "len": 0,
-  "type": "Fetch"
- },
- "tetra-tank.html": {
-  "len": 2112,
-  "type": "Document"
- },
- "assets/tetraTank-B1-NTmK1.js": {
-  "len": 18832,
-  "type": "Script"
- },
- "assets/hairgrass-D1qBsq6k.js": {
-  "len": 7625,
-  "type": "Script"
- },
- "layouts/tetra.json": {
-  "len": 5528,
-  "type": "Fetch"
- },
- "plants/sword_leaf.webp": {
-  "len": 426941,
-  "type": "Image"
- },
- "plants/sword_leaf_n.webp": {
-  "len": 657150,
-  "type": "Image"
- },
- "plants/skin_sword_petiole.webp": {
-  "len": 196841,
-  "type": "Image"
- },
- "plants/skin_sword_petiole_n.webp": {
-  "len": 227262,
-  "type": "Image"
- },
- "fish/cardinal_body.webp": {
-  "len": 254255,
-  "type": "Image"
- },
- "fish/cardinal_mask.webp": {
-  "len": 68286,
-  "type": "Image"
- },
- "fish/cardinal_bump.webp": {
-  "len": 375871,
-  "type": "Image"
- },
- "fish/cardinal_eye.webp": {
-  "len": 17677,
-  "type": "Image"
- },
- "fish/cardinal_fins.webp": {
-  "len": 213638,
-  "type": "Image"
- },
- "fish/discus_blue_body.webp": {
-  "len": 697991,
-  "type": "Image"
- },
- "fish/discus_blue_mask.webp": {
-  "len": 42555,
-  "type": "Image"
- },
- "fish/discus_blue_bump.webp": {
-  "len": 215371,
-  "type": "Image"
- },
- "fish/discus_blue_eye.webp": {
-  "len": 7771,
-  "type": "Image"
- },
- "fish/discus_blue_pect.webp": {
-  "len": 484574,
-  "type": "Image"
- },
- "fish/discus_red_body.webp": {
-  "len": 563371,
-  "type": "Image"
- },
- "fish/discus_red_mask.webp": {
-  "len": 15499,
-  "type": "Image"
- },
- "fish/discus_red_bump.webp": {
-  "len": 163275,
-  "type": "Image"
- },
- "fish/discus_red_eye.webp": {
-  "len": 7680,
-  "type": "Image"
- },
- "fish/discus_red_pect.webp": {
-  "len": 479049,
-  "type": "Image"
- },
- "fish/discus_turq_body.webp": {
-  "len": 822030,
-  "type": "Image"
- },
- "fish/discus_turq_mask.webp": {
-  "len": 117974,
-  "type": "Image"
- },
- "fish/discus_turq_bump.webp": {
-  "len": 195468,
-  "type": "Image"
- },
- "fish/discus_turq_eye.webp": {
-  "len": 7999,
-  "type": "Image"
- },
- "fish/discus_turq_pect.webp": {
-  "len": 477521,
-  "type": "Image"
- },
- "shrimp/body_side.webp": {
-  "len": 94257,
-  "type": "Image"
- },
- "shrimp/body_top.webp": {
-  "len": 81355,
-  "type": "Image"
- },
- "ikesu-tank.html": {
-  "len": 1684,
-  "type": "Document"
- },
- "assets/ikesuTank-Dn4M5JiV.js": {
-  "len": 1317,
-  "type": "Script"
- },
- "fish/katakuchi_body.webp": {
-  "len": 102328,
-  "type": "Image"
- },
- "fish/katakuchi_mask.webp": {
-  "len": 26404,
-  "type": "Image"
- },
- "fish/katakuchi_bump.webp": {
-  "len": 22349,
-  "type": "Image"
- },
- "fish/katakuchi_eye.webp": {
-  "len": 9230,
-  "type": "Image"
- },
- "fish/katakuchi_fins.webp": {
-  "len": 234906,
-  "type": "Image"
- },
- "squid-baby-tank.html": {
-  "len": 1966,
-  "type": "Document"
- },
- "": {
-  "len": 7989,
-  "type": "Document"
- },
- "assets/main-pkZdBL8_.js": {
-  "len": 949,
-  "type": "Script"
- },
- "home/stickers/madai.webp": {
-  "len": 22938,
-  "type": "Image"
- },
- "home/stickers/discus_blue.webp": {
-  "len": 38317,
-  "type": "Image"
- },
- "home/stickers/cardinal.webp": {
-  "len": 10875,
-  "type": "Image"
- },
- "home/stickers/kasago.webp": {
-  "len": 20842,
-  "type": "Image"
- },
- "home/stickers/aori.webp": {
-  "len": 4755,
-  "type": "Image"
- },
- "home/stickers/kihada.webp": {
-  "len": 14852,
-  "type": "Image"
- },
- "home/stickers/discus_red.webp": {
-  "len": 26032,
-  "type": "Image"
- },
- "home/stickers/isaki_young.webp": {
-  "len": 15873,
-  "type": "Image"
- },
- "home/stickers/kouika.webp": {
-  "len": 5847,
-  "type": "Image"
- },
- "home/stickers/saba.webp": {
-  "len": 12254,
-  "type": "Image"
- },
- "home/tetra-card.webp": {
-  "len": 47576,
-  "type": "Image"
- },
- "home/oikawa-card.webp": {
-  "len": 48676,
-  "type": "Image"
- },
- "home/ikesu-card.webp": {
-  "len": 41446,
-  "type": "Image"
- },
- "home/chinanago-card.webp": {
-  "len": 43596,
-  "type": "Image"
- },
- "home/squid.webp": {
-  "len": 19707,
-  "type": "Image"
- },
- "home/squid-adults.webp": {
-  "len": 85132,
-  "type": "Image"
- },
- "home/plush-card.webp": {
-  "len": 57206,
-  "type": "Image"
- },
- "home/models.webp": {
-  "len": 15486,
-  "type": "Image"
- }
-}
+[
+ "index.html",
+ "check-gallery.html",
+ "assets/modulepreload-polyfill-P2Xu9kJm.js",
+ "assets/three.core-CNMQb0cp.js",
+ "assets/three.module-DNR_swuI.js",
+ "assets/RoomEnvironment-DNbf0tVp.js",
+ "assets/quality-CLzVfoMz.js",
+ "assets/pect-shader-BgglQzb8.js",
+ "assets/BufferGeometryUtils-rHtXEACi.js",
+ "assets/GLTFLoader-C2LkNheZ.js",
+ "assets/tetra-D_OiR-Mk.js",
+ "assets/oikawa-Q82EjjEl.js",
+ "assets/swim-style-Ch3m3idl.js",
+ "assets/merge-B2pjIyLP.js",
+ "assets/look-BhzAG61e.js",
+ "assets/rocks-Bhf3r5GD.js",
+ "assets/shape-T1wz9PAI.js",
+ "assets/sword-B8znKexR.js",
+ "assets/site-BOLqZVQX.js",
+ "assets/preload-helper-DclECHGd.js",
+ "assets/gallery-j2rPaGHr.js",
+ "assets/pect-motions-bLZ3Z-iW.js",
+ "fish/suzuki.glb",
+ "fish/suzuki_lo.glb",
+ "fish/suzuki_head.webp",
+ "fish/suzuki_cover.webp",
+ "fish/v2/aji.glb",
+ "fish/v2/aji_lo.glb",
+ "fish/v2/aji_head.webp",
+ "fish/v2/aji_cover.webp",
+ "fish/mebaru.glb",
+ "fish/mebaru_lo.glb",
+ "fish/mebaru_head.webp",
+ "fish/mebaru_cover.webp",
+ "fish/kasago.glb",
+ "fish/kasago_lo.glb",
+ "fish/kasago_head.webp",
+ "fish/kasago_cover.webp",
+ "fish/saba.glb",
+ "fish/saba_lo.glb",
+ "fish/saba_head.webp",
+ "fish/saba_cover.webp",
+ "fish/tachiuo.glb",
+ "fish/tachiuo_lo.glb",
+ "fish/tachiuo_head.webp",
+ "fish/tachiuo_cover.webp",
+ "fish/sawara.glb",
+ "fish/sawara_lo.glb",
+ "fish/sawara_head.webp",
+ "fish/sawara_cover.webp",
+ "fish/kamasu.glb",
+ "fish/kamasu_lo.glb",
+ "fish/kamasu_head.webp",
+ "fish/kamasu_cover.webp",
+ "fish/buri.glb",
+ "fish/buri_lo.glb",
+ "fish/buri_head.webp",
+ "fish/buri_cover.webp",
+ "fish/hiramasa.glb",
+ "fish/hiramasa_lo.glb",
+ "fish/hiramasa_head.webp",
+ "fish/hiramasa_cover.webp",
+ "fish/kihada.glb",
+ "fish/kihada_lo.glb",
+ "fish/kihada_head.webp",
+ "fish/kihada_cover.webp",
+ "fish/magochi.glb",
+ "fish/magochi_lo.glb",
+ "fish/magochi_head.webp",
+ "fish/magochi_cover.webp",
+ "fish/kurodai.glb",
+ "fish/kurodai_lo.glb",
+ "fish/kurodai_head.webp",
+ "fish/kurodai_cover.webp",
+ "fish/madai.glb",
+ "fish/madai_lo.glb",
+ "fish/madai_head.webp",
+ "fish/madai_cover.webp",
+ "fish/v2/katakuchi.glb",
+ "fish/v2/katakuchi_lo.glb",
+ "fish/v2/katakuchi_head.webp",
+ "fish/v2/katakuchi_cover.webp",
+ "fish/isaki.glb",
+ "fish/isaki_lo.glb",
+ "fish/isaki_head.webp",
+ "fish/isaki_cover.webp",
+ "fish/isaki_young.glb",
+ "fish/isaki_young_lo.glb",
+ "fish/isaki_young_head.webp",
+ "fish/isaki_young_cover.webp",
+ "fish/onagagure.glb",
+ "fish/onagagure_lo.glb",
+ "fish/onagagure_head.webp",
+ "fish/onagagure_cover.webp",
+ "fish/kuchibuto.glb",
+ "fish/kuchibuto_lo.glb",
+ "fish/kuchibuto_head.webp",
+ "fish/kuchibuto_cover.webp",
+ "fish/shibudai.glb",
+ "fish/shibudai_lo.glb",
+ "fish/shibudai_head.webp",
+ "fish/shibudai_cover.webp",
+ "fish/v2/kakurekumanomi.glb",
+ "fish/v2/kakurekumanomi_lo.glb",
+ "fish/v2/kakurekumanomi_head.webp",
+ "fish/v2/kakurekumanomi_cover.webp",
+ "fish/v2/gamingchinanago.glb",
+ "fish/v2/gamingchinanago_lo.glb",
+ "fish/v2/gamingchinanago_head.webp",
+ "fish/v2/gamingchinanago_cover.webp",
+ "fish/v2/nishikianago.glb",
+ "fish/v2/nishikianago_lo.glb",
+ "fish/v2/nishikianago_head.webp",
+ "fish/v2/nishikianago_cover.webp",
+ "fish/v2/chinanago.glb",
+ "fish/v2/oikawa_male.glb",
+ "fish/v2/amago.glb",
+ "fish/v2/chinanago_lo.glb",
+ "fish/v2/oikawa_male_lo.glb",
+ "fish/v2/amago_lo.glb",
+ "fish/v2/chinanago_head.webp",
+ "fish/v2/chinanago_cover.webp",
+ "fish/v2/oikawa_male_head.webp",
+ "fish/v2/oikawa_male_cover.webp",
+ "fish/v2/amago_head.webp",
+ "fish/v2/amago_cover.webp",
+ "fish/v2/utsubo.glb",
+ "fish/v2/youkihi.glb",
+ "fish/v2/utsubo_lo.glb",
+ "fish/v2/youkihi_lo.glb",
+ "fish/v2/utsubo_head.webp",
+ "fish/v2/utsubo_cover.webp",
+ "fish/v2/youkihi_head.webp",
+ "fish/v2/youkihi_cover.webp",
+ "fish/v2/tsubameuo.glb",
+ "fish/v2/koi_ogon.glb",
+ "fish/v2/tsubameuo_lo.glb",
+ "fish/v2/koi_ogon_lo.glb",
+ "fish/v2/tsubameuo_head.webp",
+ "fish/v2/tsubameuo_cover.webp",
+ "fish/v2/koi_ogon_head.webp",
+ "fish/v2/koi_ogon_cover.webp",
+ "fish/v2/mandarin.glb",
+ "fish/v2/koi_showa.glb",
+ "fish/v2/mandarin_lo.glb",
+ "fish/v2/cardinal.glb",
+ "fish/v2/sumatra.glb",
+ "fish/v2/koi_showa_lo.glb",
+ "fish/v2/mandarin_head.webp",
+ "fish/v2/mandarin_cover.webp",
+ "fish/v2/cardinal_lo.glb",
+ "fish/v2/harisenbon.glb",
+ "fish/v2/sumatra_lo.glb",
+ "fish/v2/koi_showa_head.webp",
+ "fish/v2/koi_showa_cover.webp",
+ "fish/v2/cardinal_head.webp",
+ "fish/v2/cardinal_cover.webp",
+ "fish/v2/wakasagi.glb",
+ "fish/v2/plush_tetra.glb",
+ "fish/v2/harisenbon_lo.glb",
+ "fish/v2/wakasagi_lo.glb",
+ "fish/v2/sumatra_head.webp",
+ "fish/v2/sumatra_cover.webp",
+ "fish/v2/plush_tetra_lo.glb",
+ "fish/v2/wakasagi_head.webp",
+ "fish/v2/wakasagi_cover.webp",
+ "fish/v2/zebradanio.glb",
+ "fish/v2/harisenbon_head.webp",
+ "fish/v2/harisenbon_cover.webp",
+ "fish/v2/oyanirami.glb",
+ "fish/v2/plush_tetra_head.webp",
+ "fish/v2/plush_tetra_cover.webp",
+ "fish/v2/minokasago.glb",
+ "fish/v2/zebradanio_lo.glb",
+ "fish/v2/plush_turq.glb",
+ "fish/v2/oyanirami_lo.glb",
+ "fish/v2/zebradanio_head.webp",
+ "fish/v2/zebradanio_cover.webp",
+ "fish/v2/minokasago_lo.glb",
+ "fish/v2/plush_turq_lo.glb",
+ "fish/v2/oyanirami_head.webp",
+ "fish/v2/oyanirami_cover.webp",
+ "fish/v2/espei.glb",
+ "fish/v2/minokasago_head.webp",
+ "fish/v2/minokasago_cover.webp",
+ "fish/v2/iwana.glb",
+ "fish/v2/plush_turq_head.webp",
+ "fish/v2/plush_turq_cover.webp",
+ "fish/v2/espei_lo.glb",
+ "fish/v2/akanehanagoi.glb",
+ "fish/v2/iwana_lo.glb",
+ "fish/v2/espei_head.webp",
+ "fish/v2/espei_cover.webp",
+ "fish/v2/plush_blue.glb",
+ "fish/v2/akanehanagoi_lo.glb",
+ "fish/v2/iwana_head.webp",
+ "fish/v2/iwana_cover.webp",
+ "fish/v2/dwarfgourami.glb",
+ "fish/v2/plush_blue_lo.glb",
+ "fish/v2/akanehanagoi_head.webp",
+ "fish/v2/akanehanagoi_cover.webp",
+ "fish/v2/koi_kohaku.glb",
+ "fish/v2/dwarfgourami_lo.glb",
+ "fish/v2/royalgramma.glb",
+ "fish/v2/plush_blue_head.webp",
+ "fish/v2/plush_blue_cover.webp",
+ "fish/v2/koi_kohaku_lo.glb",
+ "fish/v2/dwarfgourami_head.webp",
+ "fish/v2/dwarfgourami_cover.webp",
+ "fish/v2/royalgramma_lo.glb",
+ "fish/v2/koi_kohaku_head.webp",
+ "fish/v2/koi_kohaku_cover.webp",
+ "squid/aori.json",
+ "squid/kouika.json",
+ "egi/egi.json",
+ "fish/v2/blackmolly.glb",
+ "fish/v2/royalgramma_head.webp",
+ "fish/v2/royalgramma_cover.webp",
+ "fish/v2/nijimasu.glb",
+ "squid/kouika_dorsal.webp",
+ "squid/kouika_ventral.webp",
+ "squid/kouika_side.webp",
+ "egi/egi_side.webp",
+ "egi/egi_full.webp",
+ "egi/egi_top.webp",
+ "egi/egi_topfull.webp",
+ "squid/aori_dorsal.webp",
+ "squid/aori_ventral.webp",
+ "squid/aori_side.webp",
+ "fish/v2/blackmolly_lo.glb",
+ "fish/v2/honsomewake.glb",
+ "fish/v2/nijimasu_lo.glb",
+ "fish/v2/blackmolly_head.webp",
+ "fish/v2/blackmolly_cover.webp",
+ "fish/v2/honsomewake_lo.glb",
+ "fish/v2/nijimasu_head.webp",
+ "fish/v2/nijimasu_cover.webp",
+ "fish/v2/glowlight.glb",
+ "fish/v2/oikawa_female.glb",
+ "fish/v2/honsomewake_head.webp",
+ "fish/v2/honsomewake_cover.webp",
+ "fish/v2/somewake.glb",
+ "fish/v2/glowlight_lo.glb",
+ "fish/v2/oikawa_female_lo.glb",
+ "fish/v2/somewake_lo.glb",
+ "fish/v2/glowlight_head.webp",
+ "fish/v2/glowlight_cover.webp",
+ "fish/v2/oikawa_female_head.webp",
+ "fish/v2/oikawa_female_cover.webp",
+ "fish/v2/somewake_head.webp",
+ "fish/v2/somewake_cover.webp",
+ "fish/v2/piranha.glb",
+ "fish/v2/ayu.glb",
+ "fish/v2/napoleon.glb",
+ "aquarium/rock_r0_top.webp",
+ "aquarium/rock_r0_front.webp",
+ "aquarium/rock_r0_back.webp",
+ "aquarium/rock_r0_right.webp",
+ "aquarium/rock_r0_left.webp",
+ "aquarium/rock_r0_top_n.webp",
+ "aquarium/rock_r0_front_n.webp",
+ "aquarium/rock_r0_back_n.webp",
+ "aquarium/rock_r0_right_n.webp",
+ "aquarium/rock_r0_left_n.webp",
+ "aquarium/rock_r0_top_h.webp",
+ "aquarium/rock_r0_front_h.webp",
+ "aquarium/rock_r0_back_h.webp",
+ "aquarium/rock_r0_right_h.webp",
+ "aquarium/rock_r0_left_h.webp",
+ "fish/v2/piranha_lo.glb",
+ "fish/v2/ayu_lo.glb",
+ "fish/v2/napoleon_lo.glb",
+ "aquarium/sand_top.webp",
+ "aquarium/sand_top_nrm.avif",
+ "aquarium/sand_side.webp",
+ "fish/v2/piranha_head.webp",
+ "fish/v2/piranha_cover.webp",
+ "fish/v2/ayu_head.webp",
+ "fish/v2/ayu_cover.webp",
+ "fish/v2/napoleon_head.webp",
+ "fish/v2/napoleon_cover.webp",
+ "fish/v2/discus_blue.glb",
+ "fish/v2/nishikigoi.glb",
+ "fish/v2/mongara.glb",
+ "fish/v2/discus_blue_lo.glb",
+ "fish/v2/nishikigoi_lo.glb",
+ "fish/v2/mongara_lo.glb",
+ "fish/v2/discus_blue_head.webp",
+ "fish/v2/discus_blue_cover.webp",
+ "fish/v2/nishikigoi_head.webp",
+ "fish/v2/nishikigoi_cover.webp",
+ "fish/v2/mongara_head.webp",
+ "fish/v2/mongara_cover.webp",
+ "fish/v2/discus_red.glb",
+ "fish/v2/medaka.glb",
+ "fish/v2/hatatate.glb",
+ "fish/v2/discus_red_lo.glb",
+ "fish/v2/medaka_lo.glb",
+ "fish/v2/hatatate_lo.glb",
+ "fish/v2/discus_red_head.webp",
+ "fish/v2/discus_red_cover.webp",
+ "fish/v2/medaka_head.webp",
+ "fish/v2/medaka_cover.webp",
+ "fish/v2/discus_turq.glb",
+ "fish/v2/hatatate_head.webp",
+ "fish/v2/hatatate_cover.webp",
+ "fish/v2/motsugo.glb",
+ "fish/v2/debasuzume.glb",
+ "fish/v2/discus_turq_lo.glb",
+ "fish/v2/motsugo_lo.glb",
+ "fish/v2/discus_turq_head.webp",
+ "fish/v2/discus_turq_cover.webp",
+ "fish/v2/debasuzume_lo.glb",
+ "fish/v2/neontetra.glb",
+ "fish/v2/motsugo_head.webp",
+ "fish/v2/motsugo_cover.webp",
+ "fish/v2/debasuzume_head.webp",
+ "fish/v2/debasuzume_cover.webp",
+ "fish/v2/yaritanago.glb",
+ "fish/v2/neontetra_lo.glb",
+ "fish/v2/fueyakko.glb",
+ "fish/v2/neontetra_head.webp",
+ "fish/v2/neontetra_cover.webp",
+ "fish/v2/fueyakko_lo.glb",
+ "fish/v2/yaritanago_lo.glb",
+ "fish/v2/ramynose.glb",
+ "fish/v2/fueyakko_head.webp",
+ "fish/v2/fueyakko_cover.webp",
+ "fish/v2/yaritanago_head.webp",
+ "fish/v2/yaritanago_cover.webp",
+ "fish/v2/togecho.glb",
+ "fish/v2/yoshinobori.glb",
+ "fish/v2/ramynose_lo.glb",
+ "fish/v2/ramynose_head.webp",
+ "fish/v2/ramynose_cover.webp",
+ "fish/v2/yoshinobori_lo.glb",
+ "fish/v2/togecho_lo.glb",
+ "fish/v2/platy.glb",
+ "fish/v2/yoshinobori_head.webp",
+ "fish/v2/yoshinobori_cover.webp",
+ "fish/v2/togecho_head.webp",
+ "fish/v2/togecho_cover.webp",
+ "fish/v2/platy_lo.glb",
+ "fish/v2/ginbuna.glb",
+ "fish/v2/rurisuzume.glb",
+ "fish/v2/platy_head.webp",
+ "fish/v2/platy_cover.webp",
+ "oikawa-tank.html",
+ "assets/oikawaTank-raLf3MQY.js",
+ "assets/Pass-DUkuvmmA.js",
+ "assets/OutputPass-D3WID-hp.js",
+ "assets/fish-shadow-BeRHfayQ.js",
+ "assets/space-BxoL1GT8.js",
+ "assets/shaft-CvCdFvUn.js",
+ "assets/vr-entry-BrrjUW-U.js",
+ "assets/tank-ui-CSVQmSwZ.js",
+ "assets/food-BtonXUjU.js",
+ "assets/tank-HQXjZHmR.js",
+ "assets/drift-NaJcgI2A.js",
+ "assets/layout-file-BADNMB7-.js",
+ "assets/page-zi8x1eeH.js",
+ "layouts/oikawa.json",
+ "aquarium/river_sand_top.webp",
+ "aquarium/river_sand_top_nrm.avif",
+ "aquarium/river_sand_side.webp",
+ "stones/lite/k1.stq",
+ "stones/lite/k2.stq",
+ "stones/lite/k3.stq",
+ "stones/lite/k4.stq",
+ "stones/lite/k4_top.avif",
+ "stones/lite/k4_f.avif",
+ "stones/lite/k4_fr.avif",
+ "stones/lite/k4_r.avif",
+ "stones/lite/k4_br.avif",
+ "stones/lite/k4_b.avif",
+ "stones/lite/k4_bl.avif",
+ "stones/lite/k4_l.avif",
+ "stones/lite/k4_fl.avif",
+ "stones/lite/k4_top_n.avif",
+ "stones/lite/k4_f_n.avif",
+ "stones/lite/k4_fr_n.avif",
+ "stones/lite/k4_r_n.avif",
+ "stones/lite/k4_br_n.avif",
+ "stones/lite/k4_b_n.avif",
+ "stones/lite/k4_bl_n.avif",
+ "stones/lite/k4_l_n.avif",
+ "stones/lite/k4_fl_n.avif",
+ "stones/lite/k4_top_h.avif",
+ "stones/lite/k4_f_h.avif",
+ "stones/lite/k4_fr_h.avif",
+ "stones/lite/k4_r_h.avif",
+ "stones/lite/k4_br_h.avif",
+ "stones/lite/k4_b_h.avif",
+ "stones/lite/k4_bl_h.avif",
+ "stones/lite/k4_l_h.avif",
+ "stones/lite/k4_fl_h.avif",
+ "stones/lite/k3_top.avif",
+ "stones/lite/k3_f.avif",
+ "stones/lite/k3_fr.avif",
+ "stones/lite/k3_r.avif",
+ "stones/lite/k3_br.avif",
+ "stones/lite/k3_b.avif",
+ "stones/lite/k3_bl.avif",
+ "stones/lite/k3_l.avif",
+ "stones/lite/k3_fl.avif",
+ "stones/lite/k3_top_n.avif",
+ "stones/lite/k3_f_n.avif",
+ "stones/lite/k3_fr_n.avif",
+ "stones/lite/k3_r_n.avif",
+ "stones/lite/k3_br_n.avif",
+ "stones/lite/k3_b_n.avif",
+ "stones/lite/k3_bl_n.avif",
+ "stones/lite/k3_l_n.avif",
+ "stones/lite/k3_fl_n.avif",
+ "stones/lite/k3_top_h.avif",
+ "stones/lite/k3_f_h.avif",
+ "stones/lite/k3_fr_h.avif",
+ "stones/lite/k3_r_h.avif",
+ "stones/lite/k3_br_h.avif",
+ "stones/lite/k3_b_h.avif",
+ "stones/lite/k3_bl_h.avif",
+ "stones/lite/k3_l_h.avif",
+ "stones/lite/k3_fl_h.avif",
+ "stones/lite/k2_top.avif",
+ "stones/lite/k2_f.avif",
+ "stones/lite/k2_fr.avif",
+ "stones/lite/k2_r.avif",
+ "stones/lite/k2_br.avif",
+ "stones/lite/k2_b.avif",
+ "stones/lite/k2_bl.avif",
+ "stones/lite/k2_l.avif",
+ "stones/lite/k2_fl.avif",
+ "stones/lite/k2_top_n.avif",
+ "stones/lite/k2_f_n.avif",
+ "stones/lite/k2_fr_n.avif",
+ "stones/lite/k2_r_n.avif",
+ "stones/lite/k2_br_n.avif",
+ "stones/lite/k2_b_n.avif",
+ "stones/lite/k2_bl_n.avif",
+ "stones/lite/k2_l_n.avif",
+ "stones/lite/k2_fl_n.avif",
+ "stones/lite/k2_top_h.avif",
+ "stones/lite/k2_f_h.avif",
+ "stones/lite/k2_fr_h.avif",
+ "stones/lite/k2_r_h.avif",
+ "stones/lite/k2_br_h.avif",
+ "stones/lite/k2_b_h.avif",
+ "stones/lite/k2_bl_h.avif",
+ "stones/lite/k2_l_h.avif",
+ "stones/lite/k2_fl_h.avif",
+ "stones/lite/k1_top.avif",
+ "stones/lite/k1_f.avif",
+ "stones/lite/k1_fr.avif",
+ "stones/lite/k1_r.avif",
+ "stones/lite/k1_br.avif",
+ "stones/lite/k1_b.avif",
+ "stones/lite/k1_bl.avif",
+ "stones/lite/k1_l.avif",
+ "stones/lite/k1_fl.avif",
+ "stones/lite/k1_top_n.avif",
+ "stones/lite/k1_f_n.avif",
+ "stones/lite/k1_fr_n.avif",
+ "stones/lite/k1_r_n.avif",
+ "stones/lite/k1_br_n.avif",
+ "stones/lite/k1_b_n.avif",
+ "stones/lite/k1_bl_n.avif",
+ "stones/lite/k1_l_n.avif",
+ "stones/lite/k1_fl_n.avif",
+ "stones/lite/k1_top_h.avif",
+ "stones/lite/k1_f_h.avif",
+ "stones/lite/k1_fr_h.avif",
+ "stones/lite/k1_r_h.avif",
+ "stones/lite/k1_br_h.avif",
+ "stones/lite/k1_b_h.avif",
+ "stones/lite/k1_bl_h.avif",
+ "stones/lite/k1_l_h.avif",
+ "stones/lite/k1_fl_h.avif",
+ "fish/oikawa_male_body.webp",
+ "fish/oikawa_male_mask.webp",
+ "fish/oikawa_male_bump.webp",
+ "fish/oikawa_male_eye.webp",
+ "fish/oikawa_male_fins.webp",
+ "fish/oikawa_male_pect.webp",
+ "fish/oikawa_female_body.webp",
+ "fish/oikawa_female_mask.webp",
+ "fish/oikawa_female_bump.webp",
+ "fish/oikawa_female_eye.webp",
+ "fish/oikawa_female_fins.webp",
+ "tenaga/body_oblique.webp",
+ "tenaga/body_top.webp",
+ "chinanago-tank.html",
+ "assets/chinanagoTank-DUmGeX4F.js",
+ "assets/main-AirXjUpO.js",
+ "assets/follow-count-D5QWUgoh.js",
+ "assets/squid-6AgLKRiu.js",
+ "assets/skin-DxIiLLta.js",
+ "assets/school-Bi0ge5H8.js",
+ "assets/plants-DKX7xeRl.js",
+ "assets/lite-common-CeB4Mn1C.js",
+ "assets/swimmers-Y-AmCJt3.js",
+ "assets/particles-Cpdmzwm7.js",
+ "assets/director-CwQC3zAf.js",
+ "fish/v2/rurisuzume_lo.glb",
+ "fish/v2/rurisuzume_head.webp",
+ "fish/v2/rurisuzume_cover.webp",
+ "ikesu/glass_scratch.webp",
+ "ikesu/glass_mist.webp",
+ "audio/gaming-chinanago.mp3",
+ "plush-tank.html",
+ "assets/plushTank-DM8aSC-N.js",
+ "plush/manifest.json",
+ "plush/discus_blue_anal_col.webp",
+ "plush/discus_blue_anal_dat.webp",
+ "plush/discus_blue_body_col.webp",
+ "plush/discus_blue_body_dat.webp",
+ "plush/discus_blue_caudal_col.webp",
+ "plush/discus_blue_caudal_dat.webp",
+ "plush/discus_blue_dorsal_col.webp",
+ "plush/discus_blue_dorsal_dat.webp",
+ "plush/discus_blue_pect_col.webp",
+ "plush/discus_blue_pect_dat.webp",
+ "plush/discus_blue_pelvic_col.webp",
+ "plush/discus_blue_pelvic_dat.webp",
+ "plush/discus_turq_anal_col.webp",
+ "plush/discus_turq_anal_dat.webp",
+ "plush/discus_turq_body_col.webp",
+ "plush/discus_turq_body_dat.webp",
+ "plush/discus_turq_caudal_col.webp",
+ "plush/discus_turq_caudal_dat.webp",
+ "plush/discus_turq_dorsal_col.webp",
+ "plush/discus_turq_dorsal_dat.webp",
+ "plush/discus_turq_pect_col.webp",
+ "plush/discus_turq_pect_dat.webp",
+ "plush/discus_turq_pelvic_col.webp",
+ "plush/discus_turq_pelvic_dat.webp",
+ "plush/sand_col.webp",
+ "plush/sand_dat.webp",
+ "plush/stone_r0_col.webp",
+ "plush/stone_r0_dat.webp",
+ "plush/stone_r1_col.webp",
+ "plush/stone_r1_dat.webp",
+ "plush/stone_r2_col.webp",
+ "plush/stone_r2_dat.webp",
+ "plush/stone_r3_col.webp",
+ "plush/stone_r3_dat.webp",
+ "plush/tetra_adipose_col.webp",
+ "plush/tetra_adipose_dat.webp",
+ "plush/tetra_anal_col.webp",
+ "plush/tetra_anal_dat.webp",
+ "plush/tetra_body_col.webp",
+ "plush/tetra_body_dat.webp",
+ "plush/tetra_caudal_col.webp",
+ "plush/tetra_caudal_dat.webp",
+ "plush/tetra_dorsal_col.webp",
+ "plush/tetra_dorsal_dat.webp",
+ "plush/tetra_pect_col.webp",
+ "plush/tetra_pect_dat.webp",
+ "plush/tetra_pelvic_col.webp",
+ "plush/tetra_pelvic_dat.webp",
+ "aquarium/rock_r1_top_h.webp",
+ "aquarium/rock_r1_front_h.webp",
+ "aquarium/rock_r1_back_h.webp",
+ "aquarium/rock_r1_right_h.webp",
+ "aquarium/rock_r1_left_h.webp",
+ "aquarium/rock_r2_top_h.webp",
+ "aquarium/rock_r2_front_h.webp",
+ "aquarium/rock_r2_back_h.webp",
+ "aquarium/rock_r2_right_h.webp",
+ "aquarium/rock_r2_left_h.webp",
+ "aquarium/rock_r3_top_h.webp",
+ "aquarium/rock_r3_front_h.webp",
+ "aquarium/rock_r3_back_h.webp",
+ "aquarium/rock_r3_right_h.webp",
+ "aquarium/rock_r3_left_h.webp",
+ "squid-adult-tank.html",
+ "assets/main-CF0Yrk3q.js",
+ "aquarium/rock_r1_top.webp",
+ "aquarium/rock_r1_front.webp",
+ "aquarium/rock_r1_back.webp",
+ "aquarium/rock_r1_right.webp",
+ "aquarium/rock_r1_left.webp",
+ "aquarium/rock_r2_top.webp",
+ "aquarium/rock_r2_front.webp",
+ "aquarium/rock_r2_back.webp",
+ "aquarium/rock_r2_right.webp",
+ "aquarium/rock_r2_left.webp",
+ "aquarium/rock_r3_top.webp",
+ "aquarium/rock_r3_front.webp",
+ "aquarium/rock_r3_back.webp",
+ "aquarium/rock_r3_right.webp",
+ "aquarium/rock_r3_left.webp",
+ "aquarium/rock_r1_top_n.webp",
+ "aquarium/rock_r1_front_n.webp",
+ "aquarium/rock_r1_back_n.webp",
+ "aquarium/rock_r1_right_n.webp",
+ "aquarium/rock_r1_left_n.webp",
+ "aquarium/rock_r2_top_n.webp",
+ "aquarium/rock_r2_front_n.webp",
+ "aquarium/rock_r2_back_n.webp",
+ "aquarium/rock_r2_right_n.webp",
+ "aquarium/rock_r2_left_n.webp",
+ "aquarium/rock_r3_top_n.webp",
+ "aquarium/rock_r3_front_n.webp",
+ "aquarium/rock_r3_back_n.webp",
+ "aquarium/rock_r3_right_n.webp",
+ "aquarium/rock_r3_left_n.webp",
+ "fish/aji.glb",
+ "fish/aji_lo.glb",
+ "fish/aji_head.webp",
+ "fish/aji_cover.webp",
+ "models-gallery.html",
+ "kit/manifest.json",
+ "fish/v2/pandacory.glb",
+ "fish/v2/pandacory_lo.glb",
+ "fish/v2/ginbuna_lo.glb",
+ "fish/v2/pandacory_head.webp",
+ "fish/v2/pandacory_cover.webp",
+ "fish/v2/ginbuna_head.webp",
+ "fish/v2/ginbuna_cover.webp",
+ "fish/v2/wakin.glb",
+ "fish/v2/wakin_lo.glb",
+ "fish/v2/wakin_head.webp",
+ "fish/v2/wakin_cover.webp",
+ "fish/v2/yamame.glb",
+ "tetra-tank.html",
+ "assets/tetraTank-B1-NTmK1.js",
+ "assets/hairgrass-D1qBsq6k.js",
+ "plants/sword_leaf.webp",
+ "plants/sword_leaf_n.webp",
+ "plants/skin_sword_petiole.webp",
+ "plants/skin_sword_petiole_n.webp",
+ "fish/cardinal_body.webp",
+ "fish/cardinal_mask.webp",
+ "fish/cardinal_bump.webp",
+ "fish/cardinal_eye.webp",
+ "fish/cardinal_fins.webp",
+ "fish/discus_blue_body.webp",
+ "fish/discus_blue_mask.webp",
+ "fish/discus_blue_bump.webp",
+ "fish/discus_blue_eye.webp",
+ "fish/discus_blue_pect.webp",
+ "fish/discus_red_body.webp",
+ "fish/discus_red_mask.webp",
+ "fish/discus_red_bump.webp",
+ "fish/discus_red_eye.webp",
+ "fish/discus_red_pect.webp",
+ "fish/discus_turq_body.webp",
+ "fish/discus_turq_mask.webp",
+ "fish/discus_turq_bump.webp",
+ "fish/discus_turq_eye.webp",
+ "fish/discus_turq_pect.webp",
+ "shrimp/body_side.webp",
+ "shrimp/body_top.webp",
+ "ikesu-tank.html",
+ "assets/ikesuTank-Dn4M5JiV.js",
+ "fish/katakuchi_body.webp",
+ "fish/katakuchi_mask.webp",
+ "fish/katakuchi_bump.webp",
+ "fish/katakuchi_eye.webp",
+ "fish/katakuchi_fins.webp",
+ "squid-baby-tank.html",
+ "assets/main-pkZdBL8_.js",
+ "home/stickers/madai.webp",
+ "home/stickers/discus_blue.webp",
+ "home/stickers/cardinal.webp",
+ "home/stickers/kasago.webp",
+ "home/stickers/aori.webp",
+ "home/stickers/kihada.webp",
+ "home/stickers/discus_red.webp",
+ "home/stickers/isaki_young.webp",
+ "home/stickers/kouika.webp",
+ "home/stickers/saba.webp",
+ "home/tetra-card.webp",
+ "home/oikawa-card.webp",
+ "home/ikesu-card.webp",
+ "home/chinanago-card.webp",
+ "home/squid.webp",
+ "home/squid-adults.webp",
+ "home/plush-card.webp",
+ "home/models.webp"
+]
