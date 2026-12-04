@@ -1,0 +1,632 @@
+{
+ "gallery.squid-and-cardinal-tetra-tanks": {
+  "key": "gallery.group.squid-tetra",
+  "zh": "鱿鱼・宝莲灯水槽",
+  "en": "Squid and cardinal tetra tanks",
+  "ja": "イカ・カージナルテトラの水槽"
+ },
+ "gallery.cardinal-tetra-tank": {
+  "key": "gallery.group.tetra",
+  "zh": "宝莲灯水槽",
+  "en": "Cardinal tetra tank",
+  "ja": "カージナルテトラの水槽"
+ },
+ "gallery.japanese-freshwater-fish-tank": {
+  "key": "gallery.group.river",
+  "zh": "日本淡水鱼水槽",
+  "en": "Japanese freshwater fish tank",
+  "ja": "日本淡水魚の水槽"
+ },
+ "gallery.plants": {
+  "key": "gallery.kind.plants",
+  "zh": "水草",
+  "en": "Plants",
+  "ja": "水草"
+ },
+ "gallery.sand": {
+  "key": "gallery.kind.sand",
+  "zh": "沙",
+  "en": "Sand",
+  "ja": "砂"
+ },
+ "gallery.stones": {
+  "key": "gallery.kind.stones",
+  "zh": "石头",
+  "en": "Stones",
+  "ja": "石"
+ },
+ "gallery.objects": {
+  "key": "gallery.kind.objects",
+  "zh": "物件",
+  "en": "objects",
+  "ja": "オブジェクト"
+ },
+ "gallery.squid-and-shrimp": {
+  "key": "gallery.kind.squid-shrimp",
+  "zh": "鱿鱼・虾",
+  "en": "squid and shrimp",
+  "ja": "イカ・エビ"
+ },
+ "gallery.t6723": {
+  "key": "gallery.page.sea",
+  "zh": "海水鱼的模型",
+  "en": "Saltwater fish models",
+  "ja": "海水魚のモデル"
+ },
+ "gallery.t6727": {
+  "key": "gallery.page.reef",
+  "zh": "热带海水鱼的模型",
+  "en": "Tropical marine fish models",
+  "ja": "熱帯海水魚のモデル"
+ },
+ "gallery.t6734": {
+  "key": "gallery.page.fresh",
+  "zh": "淡水鱼的模型",
+  "en": "Freshwater fish models",
+  "ja": "淡水魚のモデル"
+ },
+ "gallery.t6738": {
+  "key": "gallery.page.tropical",
+  "zh": "热带淡水鱼的模型",
+  "en": "Tropical freshwater fish models",
+  "ja": "熱帯淡水魚のモデル"
+ },
+ "gallery.t6745": {
+  "key": "gallery.page.plush",
+  "zh": "玩偶的模型",
+  "en": "Plush models",
+  "ja": "ぬいぐるみのモデル"
+ },
+ "gallery.t6749": {
+  "key": "gallery.page.squid",
+  "zh": "鱿鱼・虾的模型",
+  "en": "Squid and shrimp models",
+  "ja": "イカ・エビのモデル"
+ },
+ "gallery.t6753": {
+  "key": "gallery.page.objects",
+  "zh": "石头・水草・沙的模型",
+  "en": "Rock, plant and sand models",
+  "ja": "石・水草・砂のモデル"
+ },
+ "gallery.0-1-1-rad": {
+  "key": "gallery.param.arms-open",
+  "zh": "臂：张开 0 〜 1.1 rad",
+  "en": "Arms: open 0–1.1 rad",
+  "ja": "腕：開く 0 〜 1.1 rad"
+ },
+ "gallery.25-10": {
+  "key": "gallery.param.mantle",
+  "zh": "外套膜：收缩 −25% 〜 膨胀 +10%",
+  "en": "Mantle: contract −25% to inflate +10%",
+  "ja": "外套膜：縮む −25% 〜 ふくらむ +10%"
+ },
+ "gallery.i": {
+  "key": "gallery.param.arm-i",
+  "zh": "臂：立起 I 臂",
+  "en": "Arms: raise the I arm",
+  "ja": "腕：I 腕を立てる"
+ },
+ "gallery.label": {
+  "key": "gallery.param.fins-wave",
+  "zh": "鳍：波开到最大（慢）",
+  "en": "Fins: full wave (slow)",
+  "ja": "ひれ：波をいっぱいに（ゆっくり）"
+ },
+ "gallery.t3206": {
+  "key": "gallery.squid.hover.short",
+  "zh": "鳍波动着停在原地（臂：",
+  "en": "Hovers in place waving its fins (arms:",
+  "ja": "ひれを波打たせて、その場にとどまる（腕："
+ },
+ "gallery.t3252": {
+  "key": "gallery.squid.forward-jet.short",
+  "zh": "鳍波从后往前推，再加一点弱喷流，从胴体前端前进",
+  "en": "Fin waves travel back to front, adding a weak jet to move tip-first",
+  "ja": "ひれの波を後ろから前へ、弱いジェットを足して胴の先から進む"
+ },
+ "gallery.t3279": {
+  "key": "gallery.squid.forward-arms.short",
+  "zh": "鳍波从前向后流，朝臂那头前进",
+  "en": "Fin waves travel front to back, moving toward the arms",
+  "ja": "ひれの波を前から後ろへ流して、腕の方へ進む"
+ },
+ "gallery.t3280": {
+  "key": "gallery.squid.bundle-arms",
+  "zh": "（臂：从根部并拢）",
+  "en": "(arms: bundled from the base)",
+  "ja": "（腕：根元から束ねる）"
+ },
+ "gallery.t3290": {
+  "key": "gallery.squid.flash-white",
+  "zh": "受惊，褪成白色",
+  "en": "Startled, flashes white",
+  "ja": "驚いて白く抜ける"
+ },
+ "gallery.t3292": {
+  "key": "gallery.squid.ink-jet.short",
+  "zh": "喷墨、收鳍、猛地一缩再喷出去",
+  "en": "Inks, folds its fins, collapses and jets away",
+  "ja": "墨を吐いて、ひれをたたみ、一気に縮んで噴く"
+ },
+ "gallery.t3293": {
+  "key": "gallery.squid.jump-away",
+  "zh": "从胴体前端弹射般窜开",
+  "en": "Darts away tip-first",
+  "ja": "胴の先から飛ぶように離れる"
+ },
+ "gallery.t3327": {
+  "key": "gallery.squid.turn-back",
+  "zh": "转身用鳍倒回来",
+  "en": "Turns around and backs up with its fins",
+  "ja": "向きを変えて、ひれで戻る"
+ },
+ "gallery.t3350": {
+  "key": "gallery.squid.pull-against",
+  "zh": "被线拽着，一遍遍朝胴体前端喷水抗拒",
+  "en": "Pulled by the line, jets again and again toward its tip to resist",
+  "ja": "糸に引かれ、胴の先の方へジェットで何度も逆らう"
+ },
+ "gallery.t3384": {
+  "key": "gallery.squid.sit.short",
+  "zh": "把臂放到沙上「坐」着，只让鳍的边缘波动",
+  "en": "Settles on the sand on its arms, waving only the fin edges",
+  "ja": "砂の上に腕を下ろして座り、ひれのふちだけ波打たせる"
+ },
+ "gallery.t3385": {
+  "key": "gallery.squid.near-bottom",
+  "zh": "停在接近海底处（莱氏拟乌贼不会「坐」）",
+  "en": "Hovers just above the bottom (bigfin reef squid do not settle)",
+  "ja": "海底近くで止まる（アオリは座らない）"
+ },
+ "gallery.t3415": {
+  "key": "gallery.squid.turn-in-place",
+  "zh": "原地转身（左右鳍反向波动，眼睛和头先转）",
+  "en": "Turns in place (left and right fins wave in opposite directions; eyes and head lead)",
+  "ja": "その場で向きを変える（左右のひれで波を逆に流す。目と頭が先に回る）"
+ },
+ "gallery.t3468": {
+  "key": "gallery.squid.part-slider",
+  "zh": "用滑杆逐个移动部件",
+  "en": "Move each part with a slider",
+  "ja": "つまみで部品を動かす"
+ },
+ "gallery.t3520": {
+  "key": "gallery.squid.notice",
+  "zh": "察觉：眼睛和头转向鱿鱼饵，体色变深",
+  "en": "Notices: eyes and head turn to the lure, colour deepens",
+  "ja": "気づく：目と頭をエギへ、色が濃くなる"
+ },
+ "gallery.t3521": {
+  "key": "gallery.squid.raise-i-arm",
+  "zh": "，立起 I 臂",
+  "en": ", raises the I arm",
+  "ja": "、I 腕を立てる"
+ },
+ "gallery.t3533": {
+  "key": "gallery.squid.approach-arms",
+  "zh": "从臂那头靠近（用鳍，慢慢）",
+  "en": "Approaches arms-first (with the fins, slowly)",
+  "ja": "腕から近寄る（ひれで、ゆっくり）"
+ },
+ "gallery.t3562": {
+  "key": "gallery.squid.measure",
+  "zh": "停住估量距离（臂尖在晃）",
+  "en": "Stops and measures the gap (arm tips swaying)",
+  "ja": "止まって間をはかる（腕先が揺れる）"
+ },
+ "gallery.t3592": {
+  "key": "gallery.squid.strike",
+  "zh": "触腕一瞬间伸出（真鱿鱼只要 20〜40 ms，这里慢放）",
+  "en": "Shoots out the tentacles in an instant (20–40 ms in real squid; shown in slow motion)",
+  "ja": "触腕を一瞬で伸ばす（本物は 20〜40 ms。スローで見る）"
+ },
+ "gallery.t3610": {
+  "key": "gallery.squid.grip-palm",
+  "zh": "用掌部抓住",
+  "en": "Grabs with the palm",
+  "ja": "掌部でつかむ"
+ },
+ "gallery.t3622": {
+  "key": "gallery.squid.reel-in",
+  "zh": "收回触腕，拖到臂的位置",
+  "en": "Retracts the tentacles, pulling the prey to the arms",
+  "ja": "触腕を縮めて、腕の所まで引き寄せる"
+ },
+ "gallery.t3642": {
+  "key": "gallery.squid.embrace",
+  "zh": "用 8 条臂抱住（体色闪烁变化）",
+  "en": "Wraps it in all eight arms (colour flickering)",
+  "ja": "8 本の腕で抱く（色がちらちら変わる）"
+ },
+ "gallery.t3709": {
+  "key": "gallery.squid.hopped-lure",
+  "zh": "鱿鱼饵跳起：眼睛盯着，保持距离跟上去",
+  "en": "Lure hops: eyes track it and it follows, keeping its distance",
+  "ja": "エギが跳ねる：目で追い、間を保ってついていく"
+ },
+ "gallery.t3710": {
+  "key": "gallery.squid.sinking-lure",
+  "zh": "鱿鱼饵下沉：从后下方缩短距离",
+  "en": "Lure sinks: closes in from behind and below",
+  "ja": "エギが沈む：後ろ下から間合いを詰める"
+ },
+ "gallery.t3744": {
+  "key": "gallery.squid.fins-weak",
+  "zh": "（鳍：放弱）",
+  "en": "(fins: weakened)",
+  "ja": "（ひれ：弱めている）"
+ },
+ "gallery.t3755": {
+  "key": "gallery.squid.tips-taper",
+  "zh": "尖端收拢",
+  "en": "Tips taper",
+  "ja": "先をすぼめる"
+ },
+ "gallery.t3765": {
+  "key": "gallery.squid.dangle",
+  "zh": "松垮地垂下",
+  "en": "Dangles loosely",
+  "ja": "だらんと垂らす"
+ },
+ "gallery.t3766": {
+  "key": "gallery.squid.slacken",
+  "zh": "稍微放松",
+  "en": "Slackens a little",
+  "ja": "少しゆるめる"
+ },
+ "gallery.t3786": {
+  "key": "gallery.squid.approach-lure",
+  "zh": "从臂那头向鱿鱼饵靠近",
+  "en": "Moves from arms to lure",
+  "ja": "腕からエギへ寄る"
+ },
+ "gallery.t3807": {
+  "key": "gallery.squid.hesitate",
+  "zh": "停住犹豫（体色在白色和深色之间来回变）",
+  "en": "Stops and hesitates (colour swings between white and dark)",
+  "ja": "止まって迷う（色が白と濃いのを行き来する）"
+ },
+ "gallery.t3823": {
+  "key": "gallery.squid.back-off",
+  "zh": "反向波动鳍，向后退出",
+  "en": "Reverses the fin waves and backs away",
+  "ja": "ひれの波を逆にして、後ろへ下がる"
+ },
+ "gallery.t3840": {
+  "key": "gallery.squid.give-up",
+  "zh": "转身离开（看穿了）",
+  "en": "Turns and leaves (sees through it)",
+  "ja": "向きを変えて離れていく（見切った）"
+ },
+ "gallery.t3880": {
+  "key": "gallery.squid.pulled-up",
+  "zh": "被往上拽，朝胴体前端（下方）喷水抗拒，也会喷墨",
+  "en": "Dragged upward, jets down toward its tip to resist, and inks",
+  "ja": "上へ引かれ、胴の先の方（下）へジェットで逆らう。墨も吐く"
+ },
+ "gallery.t3904": {
+  "key": "gallery.squid.surface-thrash",
+  "zh": "在水面挣扎，从漏斗喷水",
+  "en": "Thrashes at the surface, squirting water from the funnel",
+  "ja": "水面で暴れ、漏斗から水を噴く"
+ },
+ "gallery.t3928": {
+  "key": "gallery.squid.on-land",
+  "zh": "放上岸：身体被压扁，臂贴在地上；不时喷水喷墨，体色急速变幻",
+  "en": "On land: the body squashes flat, arms on the ground; it squirts water and ink now and then, colour shifting rapidly",
+  "ja": "陸に置いた：体が平たくつぶれ、腕が地面に付く。ときどき水や墨を噴き、色がめまぐるしく変わる"
+ },
+ "gallery.t3990": {
+  "key": "gallery.squid.no-bury",
+  "zh": "莱氏拟乌贼不钻沙（只停在接近海底处）",
+  "en": "Bigfin reef squid do not bury in sand (they hover near the bottom)",
+  "ja": "アオリイカは砂に潜らない（海底近くで止まる）"
+ },
+ "gallery.t4013": {
+  "key": "gallery.squid.sit-down",
+  "zh": "落到沙上「坐」下",
+  "en": "Comes down and settles on the sand",
+  "ja": "砂の上に下りて座る"
+ },
+ "gallery.t4025": {
+  "key": "gallery.squid.sink-stirring",
+  "zh": "用鳍扬起沙子一边下沉",
+  "en": "Sinks while fanning up sand with its fins",
+  "ja": "ひれで砂を巻き上げながら沈む"
+ },
+ "gallery.t4039": {
+  "key": "gallery.squid.bury-hide",
+  "zh": "只露出眼睛和背，藏起来",
+  "en": "Hides with only eyes and back showing",
+  "ja": "目と背中だけ出して隠れる"
+ },
+ "gallery.t4050": {
+  "key": "gallery.squid.emerge",
+  "zh": "从沙里出来",
+  "en": "Comes out of the sand",
+  "ja": "砂から出てくる"
+ },
+ "gallery.t4067": {
+  "key": "gallery.squid.hang-from-lure",
+  "zh": "用臂挂在鱿鱼饵上，胴体下垂；不时从漏斗喷水喷墨",
+  "en": "Hangs from the lure by its arms, mantle drooping; now and then squirts water or ink",
+  "ja": "エギに腕で吊り下がり、胴が垂れる。ときどき漏斗から水や墨を噴く"
+ },
+ "gallery.t4920": {
+  "key": "gallery.squid.hover.long",
+  "zh": "鳍像波浪一样摆动，停在原地。呼吸让胴体慢慢鼓起，臂尖时而收拢、时而垂下，姿态不时变化。",
+  "en": "Hovers in place on rippling fins. Breathing slowly swells the mantle, and the posture shifts as the arm tips taper or dangle.",
+  "ja": "ひれを波打たせてその場にとどまる。息で胴がゆっくりふくらみ、腕先をすぼめる・垂らすと構えがときどき変わる。"
+ },
+ "gallery.t4928": {
+  "key": "gallery.squid.forward-arms.long",
+  "zh": "鳍波从前向后推，朝臂那头前进。偶尔把臂从根部并拢。",
+  "en": "Fin waves run front to back, moving toward the arms; now and then the arms bundle from the base.",
+  "ja": "ひれの波を前から後ろへ流して、腕の方へ進む。ときどき腕を根元から束ねる。"
+ },
+ "gallery.t4936": {
+  "key": "gallery.squid.forward-jet.long",
+  "zh": "把鳍波反过来，再加上漏斗的弱喷流，从胴体前端前进。",
+  "en": "Reverses the fin waves and adds a weak jet from the funnel, moving tip-first.",
+  "ja": "ひれの波を逆に流し、漏斗から弱いジェットを足して、胴の先から進む。"
+ },
+ "gallery.t4944": {
+  "key": "gallery.squid.spin.long",
+  "zh": "左右鳍反向波动，原地打转，眼睛和头先转。",
+  "en": "Left and right fins wave in opposite directions and it spins in place, eyes and head leading.",
+  "ja": "左右のひれで波を逆に流して、その場で回る。目と頭が先に回る。"
+ },
+ "gallery.t4952": {
+  "key": "gallery.squid.escape.long",
+  "zh": "褪成白色 → 膨胀 → 收鳍猛地一缩，喷墨，从胴体前端弹射般窜开。",
+  "en": "Flashes white → inflates → folds its fins, collapses, inks and darts away tip-first.",
+  "ja": "白く抜ける → ふくらむ → ひれをたたんで一気に縮み、墨を吐いて胴の先から飛ぶように離れる。"
+ },
+ "gallery.t4960": {
+  "key": "gallery.squid.hunt-hopped.long",
+  "zh": "抽动一下弹起，对着下沉的鱿鱼饵从后下方保持距离跟过去，眼睛和头一直跟着饵。",
+  "en": "Jerks upward, then follows the sinking lure from behind and below at a set distance, eyes and head tracking it.",
+  "ja": "しゃくって跳ね上がり、沈むエギに、後ろ下から間を保ってついていく。目と頭でエギを追う。"
+ },
+ "gallery.t4968": {
+  "key": "gallery.squid.reject.long",
+  "zh": "靠到饵边停住，犹豫着在白色和深色之间来回变，把鳍波反过来后退离开。",
+  "en": "Closes on the lure and stops, hesitating between white and dark, then reverses its fin waves and backs away.",
+  "ja": "エギへ寄って止まり、迷って白と濃い色を行き来し、ひれの波を逆にして下がって離れる。"
+ },
+ "gallery.t4976": {
+  "key": "gallery.squid.catch.long",
+  "zh": "从臂那头靠近停住，触腕一瞬间伸出抓住，再用 8 条臂抱住。慢放就能看清触腕是怎么弹出去的。",
+  "en": "Approaches arms-first and stops, shoots out its tentacles in an instant to grab, then wraps all eight arms around it. Slowed down, you can see the tentacles fire.",
+  "ja": "腕から近寄って止まり、触腕を一瞬で伸ばしてつかみ、8 本の腕で抱く。スローで見ると触腕が伸びるのがわかる。"
+ },
+ "gallery.t4984": {
+  "key": "gallery.squid.resist.long",
+  "zh": "被饵一起拽走，一遍遍朝胴体前端喷水抗拒，也会喷墨。",
+  "en": "Dragged along with the lure, it jets toward its tip again and again to resist, and inks.",
+  "ja": "エギごと引かれて、胴の先の方へ何度もジェットで逆らう。墨も吐く。"
+ },
+ "gallery.t4992": {
+  "key": "gallery.squid.surface.long",
+  "zh": "被往上拽的同时用喷流抗拒，到水面拼命挣扎并喷水。",
+  "en": "Pulled upward, it jets in resistance, then thrashes at the surface and squirts water.",
+  "ja": "上へ引かれながらジェットで逆らい、水面で暴れて水を噴く。"
+ },
+ "gallery.t5000": {
+  "key": "gallery.squid.dangle.long",
+  "zh": "用臂挂在饵上，胴体和鳍的重量让它往下垂。会喷水喷墨，体色急速变幻。",
+  "en": "Hangs from the lure by its arms, mantle and fins sagging under their own weight. It squirts water and ink, colour shifting fast.",
+  "ja": "エギに腕で吊り下がり、胴とひれが重さで垂れる。水や墨を噴き、色がめまぐるしく変わる。"
+ },
+ "gallery.t5008": {
+  "key": "gallery.squid.grounded.long",
+  "zh": "被自己的重量压扁，像喘气一样呼吸，不时喷水喷墨。墨会在地面留下痕迹。",
+  "en": "Squashed flat by its own weight, it pants, now and then squirting water or ink. The ink leaves marks on the ground.",
+  "ja": "自分の重さで平たくつぶれ、あえぐように息をし、ときどき水や墨を噴く。墨は地面に跡になる。"
+ },
+ "gallery.t5016": {
+  "key": "gallery.squid.sit-vs-hover",
+  "zh": "墨鱼会把臂放到沙上「坐」着，只让鳍边波动；莱氏拟乌贼不坐，只停在接近海底处。",
+  "en": "Cuttlefish settle onto the sand on their arms, waving just the fin edges; bigfin reef squid do not settle and only hover near the bottom.",
+  "ja": "コウイカは砂の上に腕を下ろして座り、ひれのふちだけ波打たせる。アオリイカは座らず海底近くで止まる。"
+ },
+ "gallery.t5024": {
+  "key": "gallery.squid.bury-cycle.long",
+  "zh": "用鳍扬起沙子一边下沉，只露出眼睛和背藏起来，过一会儿再出来。",
+  "en": "Sinks while fanning up sand, hides with only eyes and back showing, then emerges after a while.",
+  "ja": "ひれで砂を巻き上げながら沈み、目と背中だけ出して隠れ、しばらくして出てくる。"
+ },
+ "gallery.t5033": {
+  "key": "gallery.squid.range-demo",
+  "zh": "把每个部件依次动到活动范围的极限（胴・鳍・臂・触腕・漏斗・眼睛・体色）。",
+  "en": "Moves each part in turn to the limit of its range (mantle, fins, arms, tentacles, funnel, eyes, colour).",
+  "ja": "部品ごとに、動く範囲のいっぱいまで順に動かす（胴・ひれ・腕・触腕・漏斗・目・色）。"
+ },
+ "gallery.t5287": {
+  "key": "gallery.shrimp.mixed",
+  "zh": "吃・走・游自己切换，中间夹杂着弹跳。",
+  "en": "Switches between eating, walking and swimming by itself, with the odd hop.",
+  "ja": "食べる・歩く・泳ぐを、ときどき跳ねながら、自分で切り替える。"
+ },
+ "gallery.t5294": {
+  "key": "gallery.shrimp.eat",
+  "zh": "停下来，用小钳子夹起底部的饵送到嘴边。触角在摇，腹肢慢慢划。",
+  "en": "Stops and picks food off the bottom with its small claws, carrying it to its mouth; antennae sway and swimmerets fan slowly.",
+  "ja": "止まって、小さなはさみで底の餌をつまんで口へ運ぶ。触角はゆれ、腹肢はゆっくりあおぐ。"
+ },
+ "gallery.t5301": {
+  "key": "gallery.shrimp.walk",
+  "zh": "步足依次迈开，在底部慢慢走。",
+  "en": "Steps its walking legs in turn, wandering slowly along the bottom.",
+  "ja": "歩脚を順に運んで、底をゆっくり歩き回る。"
+ },
+ "gallery.t5308": {
+  "key": "gallery.shrimp.swim",
+  "zh": "腹肢划水浮起来，收起脚往前游。",
+  "en": "Fans its swimmerets to lift off, tucks its legs and swims forward.",
+  "ja": "腹肢をこいで浮き上がり、脚をたたんで前へ泳ぐ。"
+ },
+ "gallery.t5315": {
+  "key": "gallery.shrimp.tail-flip",
+  "zh": "猛地弯腹，用尾扇往后弹（受惊时的逃法）。",
+  "en": "Snaps its abdomen and flicks backward with the tail fan — the startled escape.",
+  "ja": "腹を勢いよく曲げて、尾扇で後ろへ跳ねる（驚いたときの逃げ方）。"
+ },
+ "gallery.t6100": {
+  "key": "gallery.dl.select-all",
+  "zh": "全选",
+  "en": "Select all",
+  "ja": "すべて選ぶ"
+ },
+ "gallery.t6101": {
+  "key": "gallery.dl.clear-all",
+  "zh": "全部取消",
+  "en": "Clear all",
+  "ja": "すべて外す"
+ },
+ "gallery.t6102": {
+  "key": "gallery.dl.download-picked",
+  "zh": "下载勾选的模型",
+  "en": "Download checked items",
+  "ja": "チェックしたものをダウンロード"
+ },
+ "gallery.t6103": {
+  "key": "gallery.dl.download-all",
+  "zh": "全部一起下载",
+  "en": "Download them all at once",
+  "ja": "まとめてダウンロード"
+ },
+ "gallery.t6106": {
+  "key": "gallery.dl.done",
+  "zh": "已下载",
+  "en": "Downloaded",
+  "ja": "ダウンロードしました"
+ },
+ "gallery.t6107": {
+  "key": "gallery.dl.fail",
+  "zh": "出错了，请再按一次",
+  "en": "Something went wrong. Please try again",
+  "ja": "うまくいきませんでした。もう一度押してください"
+ },
+ "gallery.t6108": {
+  "key": "gallery.dl.clear",
+  "zh": "取消选择",
+  "en": "Clear",
+  "ja": "選択を外す"
+ },
+ "gallery.t6110": {
+  "key": "gallery.dl.making",
+  "zh": "连「鱼是怎么做的」（制作时用的脚本）也一起打包",
+  "en": "Also include how to make fish (the scripts used to make them)",
+  "ja": "魚の作り方（作るときに使ったスクリプト）も入れる"
+ },
+ "gallery.t6111": {
+  "key": "gallery.dl.howto",
+  "zh": "<b>怎么用</b>：把解压后的文件夹交给 Claude Code 或 Codex 这类 AI 代理，说一句「读一下 README.md，把这些加到本项目的场景里」就行。用 three.js 可以直接跑，README 里也写了搬到别的引擎（Unity・Godot 等）的线索。",
+  "en": "<b>How to use</b>: hand the unzipped folder to an AI agent such as Claude Code or Codex and ask, for example, “Read README.md and add these to this project’s scene.” It runs as-is with three.js, and the README also has pointers for porting to other engines (Unity, Godot, …).",
+  "ja": "<b>使い方</b>：解凍したフォルダを Claude Code や Codex などの AI エージェントに渡し、「README.md を読んで、このプロジェクトのシーンに入れて」のように頼んでください。three.js ならそのまま動き、README にはほかのエンジン（Unity・Godot など）へ移すときの手がかりもあります。"
+ },
+ "gallery.t6296": {
+  "key": "gallery.sep",
+  "zh": "・",
+  "en": "·",
+  "ja": "・"
+ },
+ "gallery.t6297": {
+  "key": "gallery.sep",
+  "zh": "・",
+  "en": "·",
+  "ja": "・"
+ },
+ "gallery.t6298": {
+  "key": "gallery.sep",
+  "zh": "・",
+  "en": "·",
+  "ja": "・"
+ },
+ "gallery.t7065": {
+  "key": "gallery.sep",
+  "zh": "・",
+  "en": "·",
+  "ja": "・"
+ },
+ "gallery.t6767": {
+  "key": "gallery.dev.unpublished",
+  "zh": "<b>这个页面还在开发中，尚未公开。</b>",
+  "en": "<b>This page is still in development and not published.</b>",
+  "ja": "<b>このページは開発中で未公開です。</b>"
+ },
+ "gallery.t7061": {
+  "key": "gallery.dev.in-progress",
+  "zh": "做了一半",
+  "en": "Work in progress",
+  "ja": "作りかけ"
+ },
+ "gallery.t7062": {
+  "key": "gallery.dev.glb-version",
+  "zh": "glb 版",
+  "en": "glb version",
+  "ja": "glb 版"
+ },
+ "gallery.t7082": {
+  "key": "gallery.dev.pass-local-only",
+  "zh": "通过（只有本机的开发服务器才能改）",
+  "en": "Pass (only the local dev server can change this)",
+  "ja": "合格（変えられるのは手元の開発サーバーだけ）"
+ },
+ "gallery.t7086": {
+  "key": "gallery.dev.pass",
+  "zh": "通过",
+  "en": "Pass",
+  "ja": "合格"
+ },
+ "gallery.t7093": {
+  "key": "gallery.dev.pass-write-fail",
+  "zh": "没能写入「通过」的标记（请在这台电脑的开发服务器里打开）。",
+  "en": "Could not write the pass mark (open this from the dev server on this computer).",
+  "ja": "合格の印を書けませんでした（このパソコンの開発サーバーで開いてください）。"
+ },
+ "gallery.t7113": {
+  "key": "gallery.pager.prev",
+  "zh": "前 20 条",
+  "en": "Previous 20",
+  "ja": "前の 20 匹"
+ },
+ "gallery.t7115": {
+  "key": "gallery.pager.next",
+  "zh": "后 20 条",
+  "en": "Next 20",
+  "ja": "次の 20 匹"
+ },
+ "gallery.t7130": {
+  "key": "gallery.pect-lab",
+  "zh": "胸鳍实验室的动作",
+  "en": "Pectoral-fin lab motions",
+  "ja": "胸びれの実験室の動き"
+ },
+ "gallery.t7231": {
+  "key": "gallery.repeat-spread",
+  "zh": "（反复铺开）",
+  "en": "(spread over and over)",
+  "ja": "（くり返して敷く）"
+ },
+ "gallery.t7242": {
+  "key": "gallery.detail.high",
+  "zh": "精细造型",
+  "en": "Fine shape",
+  "ja": "細かい形"
+ },
+ "gallery.t7253": {
+  "key": "gallery.detail.high",
+  "zh": "精细造型",
+  "en": "Fine shape",
+  "ja": "細かい形"
+ },
+ "gallery.t7274": {
+  "key": "gallery.dev.reload",
+  "zh": "加载失败，请重新载入页面",
+  "en": "Could not load. Please reload the page",
+  "ja": "読み込めませんでした。ページを読み直してください"
+ }
+}

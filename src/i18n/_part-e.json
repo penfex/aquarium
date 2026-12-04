@@ -1,0 +1,102 @@
+{
+ "page.index.eyebrow": {
+  "ja": "Nachat's Aquarium",
+  "zh": "Aquarium",
+  "en": "Nachat's Aquarium"
+ },
+ "page.index.lead": {
+  "ja": "ブラウザで水槽を見ることができます。<br />泳いでいる魚たちのモデルは無料で配布しています。<br />今後暇な時に追加予定です。",
+  "zh": "可以直接在浏览器里逛水族馆。<br />这些游动的鱼，3D 模型全部免费提供下载。<br />以后有空会继续加新的水槽。",
+  "en": "Watch the aquarium tanks right in your browser.<br />The models of the fish swimming here are free to download.<br />More will be added whenever I have time."
+ },
+ "gallery.ui.from": {
+  "ja": "ゲーム「<a href=\"https://cda-social.github.io/fish/\">ガチ釣りシミュレーターVR</a>」から",
+  "zh": "来自游戏「<a href=\"https://cda-social.github.io/fish/\">认真钓鱼模拟器 VR</a>」",
+  "en": "From the game <a href=\"https://cda-social.github.io/fish/\">Real Fishing Simulator VR</a>"
+ },
+ "gallery.ui.license": {
+  "ja": "<b>CC0 1.0（パブリックドメイン）</b><br />モデル・テクスチャ・動きのプログラム、すべて改変・再配布・商用利用が自由です。許可もクレジット表記もいりません。<br /><span class=\"caution\">※ 生物学的な正しさは保証しません。あくまで、その魚「風」の 3D モデルです。</span><br /><small>three.js は別のライブラリで、CC0 には含まれません（MIT ライセンス、© three.js authors。キットには入っておらず、使う人の three.js を読みます）。</small>",
+  "zh": "<b>CC0 1.0（公有领域）</b><br />模型、贴图和动作程序，全部可以自由修改、再分发和商用，不需要许可，也不需要署名。<br /><span class=\"caution\">※ 不保证生物学上的准确性。说到底只是「那种鱼的味道」的 3D 模型。</span><br /><small>three.js 是另一个库，不在 CC0 范围内（MIT 许可，© three.js authors。它不包含在模型包里，用的是你自己的 three.js）。</small>",
+  "en": "<b>CC0 1.0 (public domain)</b><br />Models, textures and motion code are all free to modify, redistribute and use commercially. No permission or credit needed.<br /><span class=\"caution\">* Biological accuracy is not guaranteed. These are 3D models in the style of each species, not exact replicas.</span><br /><small>three.js is a separate library and is not covered by CC0 (MIT License, © three.js authors; it is not included in the kits, which use your own copy).</small>"
+ },
+ "gallery.ui.slow": {
+  "ja": "スロー",
+  "zh": "慢放",
+  "en": "Slow-mo"
+ },
+ "gallery.ui.resetView": {
+  "ja": "視点を戻す",
+  "zh": "恢复视角",
+  "en": "Reset view"
+ },
+ "gallery.ui.loading": {
+  "ja": "読み込み中…",
+  "zh": "加载中…",
+  "en": "Loading…"
+ },
+ "gallery.ui.tabSea": {
+  "ja": "海水魚",
+  "zh": "海水鱼",
+  "en": "Saltwater"
+ },
+ "gallery.ui.tabReef": {
+  "ja": "熱帯海水魚",
+  "zh": "热带海水鱼",
+  "en": "Reef"
+ },
+ "gallery.ui.tabFresh": {
+  "ja": "淡水魚",
+  "zh": "淡水鱼",
+  "en": "Freshwater"
+ },
+ "gallery.ui.tabTropical": {
+  "ja": "熱帯淡水魚",
+  "zh": "热带淡水鱼",
+  "en": "Tropical"
+ },
+ "gallery.ui.tabPlush": {
+  "ja": "ぬいぐるみ",
+  "zh": "玩偶",
+  "en": "Plush"
+ },
+ "gallery.ui.tabOther": {
+  "ja": "その他",
+  "zh": "其他",
+  "en": "Others"
+ },
+ "gallery.ui.tabObjects": {
+  "ja": "オブジェクト",
+  "zh": "物件",
+  "en": "Objects"
+ },
+ "gallery.ui.hMotion": {
+  "ja": "動き",
+  "zh": "动作",
+  "en": "Motion"
+ },
+ "gallery.ui.hDetail": {
+  "ja": "形",
+  "zh": "造型",
+  "en": "Mesh"
+ },
+ "gallery.ui.detailHigh": {
+  "ja": "細かい形",
+  "zh": "精细造型",
+  "en": "Detailed"
+ },
+ "gallery.ui.detailLow": {
+  "ja": "軽い形（遠く用）",
+  "zh": "轻量造型（远处用）",
+  "en": "Light (for distance)"
+ },
+ "gallery.ui.hFish": {
+  "ja": "魚",
+  "zh": "鱼",
+  "en": "Fish"
+ },
+ "gallery.dev.no-model": {
+  "ja": "{name}には、glb・FBX のモデルがありません。",
+  "zh": "{name}没有 glb・FBX 模型。用 three.js 的话，模型包里的代码可以直接跑；换到别的引擎或项目里，就让 AI 代理帮你把代码移植过去。",
+  "en": "There are no glb / FBX models for {name}. With three.js, the kit’s code runs as-is. For other engines and projects, have an AI agent port the code."
+ }
+}

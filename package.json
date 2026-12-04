@@ -1,0 +1,20 @@
+{
+  "name": "aquarium-zh",
+  "private": true,
+  "version": "0.1.0",
+  "description": "なちゃっと水族館 的简体中文多语言复刻版",
+  "type": "module",
+  "scripts": {
+    "mirror": "python3 tools/mirror.py _origin",
+    "vendor": "node tools/prep-vendor.mjs",
+    "extract": "node tools/extract-i18n.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "python3 -m http.server 8812 --directory dist",
+    "verify": "node tools/verify.mjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "prettier": "^3.3.3"
+  }
+}

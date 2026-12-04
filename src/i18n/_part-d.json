@@ -1,0 +1,476 @@
+[
+[
+"なちゃっと水族館｜Nachat's Aquarium",
+"page.index.title",
+"水族馆｜Aquarium",
+"Aquarium｜Nachat's Aquarium"
+],
+[
+"ブラウザで見る小さな水族館。カージナルテトラとディスカスの水草水槽と、餌やり体験ができるイカの赤ちゃん水槽・親水槽。泳いでいる魚たちの 3D モデルは CC0 で無料配布しています。",
+"page.index.meta-desc",
+"一个能在浏览器里逛的小水族馆。宝莲灯与七彩神仙的水草缸，还有可以喂食的小鱿鱼水槽和成年鱿鱼水槽。里面游的鱼，3D 模型全部 CC0 免费提供。",
+"A small aquarium you visit in your browser: a planted tank with cardinal tetras and discus, plus baby and adult squid tanks you can feed. All the fish models are CC0 and free to download."
+],
+[
+"ブラウザで水槽を見ることができます。泳いでいる魚たちのモデルは無料で配布しています。",
+"page.index.meta-og",
+"可以直接在浏览器里看水槽。里面游的鱼的模型都是免费提供的。",
+"Watch the tanks right in your browser. The models of the fish swimming here are free to download."
+],
+[
+"なちゃっと水族館",
+"site.name",
+"水族馆",
+"Aquarium"
+],
+[
+"ブラウザで水槽を見ることができます。",
+"page.index.hero.line1",
+"可以直接在浏览器里逛水族馆。",
+"Watch the aquarium tanks right in your browser."
+],
+[
+"泳いでいる魚たちのモデルは無料で配布しています。",
+"page.index.hero.line2",
+"这些游动的鱼，3D 模型全部免费提供下载。",
+"The models of the fish swimming here are free to download."
+],
+[
+"今後暇な時に追加予定です。",
+"page.index.hero.line3",
+"以后有空会继续加新的水槽。",
+"More will be added whenever I have time."
+],
+[
+"水槽",
+"page.index.h2.tanks",
+"水槽",
+"Tanks"
+],
+[
+"どの水槽も VR 対応",
+"page.index.vr.summary",
+"每个水槽都支持 VR",
+"Every tank works in VR"
+],
+[
+"入り方",
+"page.index.vr.more",
+"怎么进去",
+"How to enter"
+],
+[
+"VR ゴーグルのブラウザで開くと、水槽の中に入れます。",
+"page.index.vr.lead",
+"用 VR 头显里的浏览器打开水槽，就能直接走进水箱里。",
+"Open a tank in a VR headset's browser and you can step inside it."
+],
+[
+"Quest 3 のブラウザで、このページから水槽を開く",
+"page.index.vr.step1",
+"在 Quest 3 的浏览器里，从这个页面打开一个水槽",
+"Open a tank from this page in the Quest 3 browser"
+],
+[
+"読み込みが終わったら、ブラウザに出る VR のボタンか、画面の下の「VR で入る」を押す",
+"page.index.vr.step2",
+"加载完成后，按浏览器弹出的 VR 按钮，或点屏幕下方「进入 VR」",
+"Once it has loaded, press the browser's VR button or “Enter in VR” at the bottom of the screen"
+],
+[
+"※ Quest 3 でしか試していません。ほかの VR ゴーグルでは、うまく動かないことがあります。",
+"page.index.vr.caution",
+"※ 只在 Quest 3 上试过。别的 VR 头显可能跑不通。",
+"Only tested on Quest 3. It may not work well on other headsets."
+],
+[
+"餌やり体験できます",
+"page.index.card.feed",
+"可以喂食",
+"Try feeding"
+],
+[
+"カージナルテトラの水槽",
+"tank.tetra.title",
+"宝莲灯水槽",
+"Cardinal Tetra Tank"
+],
+[
+"赤と青に光る小さな魚の群れと、ディスカスが泳ぐ水草の水槽",
+"page.index.card.tetra.desc",
+"红蓝发亮的小鱼成群穿梭，七彩神仙在旁边慢慢游的水草缸",
+"A planted tank with a glowing school of cardinal tetras and discus"
+],
+[
+"日本淡水魚の水槽",
+"tank.oikawa.title",
+"日本淡水鱼水槽",
+"Japanese Freshwater Fish Tank"
+],
+[
+"婚姻色のオイカワが泳ぐ川の水槽",
+"page.index.card.oikawa.desc",
+"换上婚姻色的宽鳍鱲在溪流缸里游",
+"Pale chubs in breeding colours in a river tank"
+],
+[
+"手長エビを探してみよう。",
+"page.index.card.oikawa.find",
+"找找看那只沼虾吧。",
+"Can you find the long-armed prawn?"
+],
+[
+"寿司屋のイケス",
+"tank.ikesu.title",
+"寿司店活鱼池",
+"Sushi Shop Live Tank"
+],
+[
+"アジやサバ、マダイ、カサゴ、タチウオなど海の魚が泳ぐ、寿司屋のいけす",
+"page.index.card.ikesu.desc",
+"竹荚鱼、鲭鱼、真鲷、鲉鱼、带鱼……寿司店里养海鱼的活鱼池",
+"A sushi shop's live tank with jack mackerel, mackerel, red sea bream, scorpionfish and cutlassfish"
+],
+[
+"チンアナゴ水槽",
+"tank.chinanago.title",
+"花园鳗水槽",
+"Garden Eel Tank"
+],
+[
+"白い砂から顔を出すチンアナゴとニシキアナゴの水槽",
+"page.index.card.chinanago.desc",
+"白砂里探出头的花园鳗和锦绣花园鳗",
+"Spotted and splendid garden eels peeking out of white sand"
+],
+[
+"ゲーミングチンアナゴもいるよ。",
+"page.index.card.chinanago.find",
+"里面还有一条 RGB 花园鳗哦。",
+"There's a gaming garden eel too."
+],
+[
+"イカの赤ちゃん水槽",
+"tank.squid-baby.title",
+"小鱿鱼水槽",
+"Baby Squid Tank"
+],
+[
+"半透明の小さなイカの群れが、ひれを波打たせて漂う水槽",
+"page.index.card.squid-baby.desc",
+"半透明的小鱿鱼成群漂着，鳍一浪一浪地抖",
+"A school of tiny see-through squid drifting on rippling fins"
+],
+[
+"イカの親水槽",
+"tank.squid-adult.title",
+"成年鱿鱼水槽",
+"Adult Squid Tank"
+],
+[
+"大きなアオリイカ 2 匹がじっと浮かぶ水槽",
+"page.index.card.squid-adult.desc",
+"两尾大莱氏拟乌贼一动不动地悬在那里",
+"Two big bigfin reef squid hovering quietly"
+],
+[
+"ぬいぐるみ水槽",
+"tank.plush.title",
+"玩偶水槽",
+"Plush Tank"
+],
+[
+"ぬいぐるみの魚たちが泳ぐ、布でできた水槽",
+"page.index.card.plush.desc",
+"布做的水槽里，玩偶鱼在游",
+"Plush fish in a tank made of fabric"
+],
+[
+"素材",
+"page.index.h2.assets",
+"素材",
+"Free assets"
+],
+[
+"配布 3D モデル",
+"page.index.models.title",
+"免费 3D 模型",
+"Free 3D models"
+],
+[
+"海水魚",
+"gallery.kind.sea",
+"海水鱼",
+"Saltwater fish"
+],
+[
+"淡水魚",
+"gallery.kind.fresh",
+"淡水鱼",
+"Freshwater fish"
+],
+[
+"イカ",
+"gallery.kind.squid",
+"鱿鱼",
+"Squid"
+],
+[
+"エビ",
+"gallery.kind.shrimp",
+"虾",
+"Shrimp"
+],
+[
+"その他オブジェクト",
+"gallery.kind.other",
+"其他物件",
+"Other objects"
+],
+[
+"※ 生物学的な正しさは保証しません。あくまで、その魚「風」の 3D モデルです。",
+"page.index.models.caution",
+"※ 不保证生物学上的准确性。说到底只是「那种鱼的味道」的 3D 模型。",
+"* Biological accuracy is not guaranteed. These are 3D models in the style of each species."
+],
+[
+"なちゃっと水族館 · Nachat's Aquarium",
+"page.index.footer.name",
+"水族馆 · Aquarium",
+"Aquarium · Nachat's Aquarium"
+],
+[
+"3D モデルと動きのプログラムは CC0（パブリックドメイン）です。",
+"page.index.footer.cc0",
+"3D 模型和游动程序的代码都是 CC0（公有领域）。",
+"3D models and motion code are CC0 (public domain)."
+],
+[
+"水槽の動画化、画像化して素材として使う。例えば配信の背景に使うなど営利であってもご自由にご利用いただけます。水槽がコンテンツのメインになってしまってもOKです。",
+"page.index.footer.usegrant",
+"可以录成视频、截成图片当素材用。例如拿来当直播背景，商用也完全没问题。就算水槽变成了内容的主体也 OK。",
+"Feel free to record the tanks as video or images and use them as material, for example as a stream background, even commercially. It's fine even if the tank becomes the main content."
+],
+[
+"開発中",
+"page.index.footer.dev",
+"开发中",
+"In development"
+],
+[
+"魚のモデル｜なちゃっと水族館",
+"page.gallery.title",
+"鱼的模型｜水族馆",
+"Fish models｜Aquarium"
+],
+[
+"確かめのギャラリー（開発用）｜なちゃっと水族館",
+"page.check.title",
+"校验画廊（开发用）｜水族馆",
+"Check gallery (dev)｜Aquarium"
+],
+[
+"海水魚のモデル",
+"gallery.page.sea",
+"海水鱼的模型",
+"Saltwater fish models"
+],
+[
+"ゲーム「",
+"gallery.ui.from-prefix",
+"来自游戏「",
+"From the game “"
+],
+[
+"ガチ釣りシミュレーターVR",
+"gallery.ui.from-link",
+"认真钓鱼模拟器 VR",
+"Real Fishing Simulator VR"
+],
+[
+"」から",
+"gallery.ui.from-suffix",
+"」",
+"”"
+],
+[
+"スロー",
+"gallery.ui.slow",
+"慢放",
+"Slow-mo"
+],
+[
+"視点を戻す",
+"gallery.ui.resetView",
+"恢复视角",
+"Reset view"
+],
+[
+"読み込み中…",
+"gallery.ui.loading",
+"加载中…",
+"Loading…"
+],
+[
+"熱帯海水魚",
+"gallery.ui.tabReef",
+"热带海水鱼",
+"Reef"
+],
+[
+"熱帯淡水魚",
+"gallery.ui.tabTropical",
+"热带淡水鱼",
+"Tropical"
+],
+[
+"ぬいぐるみ",
+"gallery.ui.tabPlush",
+"玩偶",
+"Plush"
+],
+[
+"その他",
+"gallery.ui.tabOther",
+"其他",
+"Others"
+],
+[
+"オブジェクト",
+"gallery.ui.tabObjects",
+"物件",
+"Objects"
+],
+[
+"魚",
+"gallery.ui.hFish",
+"鱼",
+"Fish"
+],
+[
+"動き",
+"gallery.ui.hMotion",
+"动作",
+"Motion"
+],
+[
+"形",
+"gallery.ui.hDetail",
+"造型",
+"Mesh"
+],
+[
+"細かい形",
+"gallery.detail.high",
+"精细造型",
+"Detailed"
+],
+[
+"軽い形（遠く用）",
+"gallery.ui.detailLow",
+"轻量造型（远处用）",
+"Light (for distance)"
+],
+[
+"海水魚・淡水魚・イカ（アオリイカ・コウイカ）・エビ（レッドビーシュリンプ・テナガエビ）の 3D モデルと動き。CC0 で自由に使えます。",
+"page.gallery.meta-desc",
+"海水鱼、淡水鱼、鱿鱼（莱氏拟乌贼・金乌贼）、虾（红蜂虾・沼虾）的 3D 模型和动作。CC0 可自由使用。",
+"3D models and motion for saltwater fish, freshwater fish, squid (bigfin reef squid, cuttlefish) and shrimp (red bee shrimp, long-armed prawn). Free to use under CC0."
+],
+[
+"魚・イカ・エビの 3D モデル｜なちゃっと水族館",
+"page.gallery.meta-og-title",
+"鱼・鱿鱼・虾的 3D 模型｜水族馆",
+"Fish, squid and shrimp 3D models｜Aquarium"
+],
+[
+"海水魚・淡水魚・イカ・エビの 3D モデルと動き。CC0 で自由に使えます。",
+"page.gallery.meta-og-desc",
+"海水鱼、淡水鱼、鱿鱼、虾的 3D 模型和动作。CC0 可自由使用。",
+"3D models and motion for saltwater and freshwater fish, squid and shrimp. Free to use under CC0."
+],
+[
+"カージナルテトラの水槽 Cardinal Tetra Tank｜なちゃっと水族館",
+"page.tetra.title",
+"宝莲灯水槽 Cardinal Tetra Tank｜水族馆",
+"Cardinal Tetra Tank｜Aquarium"
+],
+[
+"赤と青に光るカージナルテトラの群れとディスカスが泳ぐ水草水槽。",
+"page.tetra.desc",
+"红蓝发光的宝莲灯成群游动、七彩神仙穿行其中的水草缸。",
+"A planted tank with a glowing school of cardinal tetras and discus."
+],
+[
+"日本淡水魚の水槽 Japanese Freshwater Fish Tank｜なちゃっと水族館",
+"page.oikawa.title",
+"日本淡水鱼水槽 Japanese Freshwater Fish Tank｜水族馆",
+"Japanese Freshwater Fish Tank｜Aquarium"
+],
+[
+"婚姻色のオイカワのオスとメスが、流れのある川の水槽で泳ぐ。",
+"page.oikawa.desc",
+"换上婚姻色的宽鳍鱲雌雄，在有水流的溪流缸里游动。",
+"Male and female pale chubs in breeding colour swim in a river tank with current."
+],
+[
+"寿司屋のイケス Sushi Shop Live Tank｜なちゃっと水族館",
+"page.ikesu.title",
+"寿司店活鱼池 Sushi Shop Live Tank｜水族馆",
+"Sushi Shop Live Tank｜Aquarium"
+],
+[
+"寿司屋のいけすのように、アジやサバ、マダイ、カサゴ、タチウオなど海の魚が泳ぐ水槽。",
+"page.ikesu.desc",
+"像寿司店的活鱼池一样，竹荚鱼、鲭鱼、真鲷、鲉鱼、带鱼等海鱼在里面游。",
+"A tank like a sushi shop's live pool, with jack mackerel, mackerel, red sea bream, scorpionfish, cutlassfish and more."
+],
+[
+"チンアナゴ水槽 Garden Eel Tank｜なちゃっと水族館",
+"page.chinanago.title",
+"花园鳗水槽 Garden Eel Tank｜水族馆",
+"Garden Eel Tank｜Aquarium"
+],
+[
+"白い砂から顔を出すチンアナゴとニシキアナゴの水槽。虹色に光るゲーミングチンアナゴもいます。",
+"page.chinanago.desc",
+"白砂里探出头的花园鳗和锦绣花园鳗。还有一条闪着彩虹光的电竞花园鳗。",
+"Spotted and splendid garden eels peeking out of white sand — plus a rainbow-lit gaming garden eel."
+],
+[
+"イカの赤ちゃん水槽 Baby Squid Tank｜なちゃっと水族館",
+"page.squid-baby.title",
+"小鱿鱼水槽 Baby Squid Tank｜水族馆",
+"Baby Squid Tank｜Aquarium"
+],
+[
+"イカの赤ちゃんの群れが泳ぐ水槽。餌やり体験ができます。",
+"page.squid-baby.desc",
+"小鱿鱼成群游动的水槽，可以体验喂食。",
+"A tank full of baby squid. You can feed them."
+],
+[
+"イカの親水槽 Adult Squid Tank｜なちゃっと水族館",
+"page.squid-adult.title",
+"成年鱿鱼水槽 Adult Squid Tank｜水族馆",
+"Adult Squid Tank｜Aquarium"
+],
+[
+"大きなアオリイカが 2 匹泳ぐ水槽。アジを入れる餌やり体験ができます。",
+"page.squid-adult.desc",
+"两尾大莱氏拟乌贼游动的水槽，可以放竹荚鱼体验喂食。",
+"A tank with two big bigfin reef squid. You can add jack mackerel to feed them."
+],
+[
+"ぬいぐるみ水槽 Plush Tank｜なちゃっと水族館",
+"page.plush.title",
+"玩偶水槽 Plush Tank｜水族馆",
+"Plush Tank｜Aquarium"
+],
+[
+"ぬいぐるみのカージナルテトラとディスカスが、布の石とキルトの砂の上を泳ぐ水槽。餌やり体験ができます。",
+"page.plush.desc",
+"玩偶宝莲灯和玩偶七彩神仙，在布做的石头和绗缝沙子上游动。可以体验喂食。",
+"Plush cardinal tetras and discus swim over fabric rocks and quilted sand. You can feed them."
+]
+]

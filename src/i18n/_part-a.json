@@ -1,0 +1,512 @@
+{
+ "site.nachat-s-aquarium": {
+  "key": "site.name",
+  "zh": "水族馆",
+  "en": "Aquarium",
+  "ja": "なちゃっと水族館"
+ },
+ "site.t80": {
+  "key": "site.back-home",
+  "zh": "返回首页",
+  "en": "Back to the top page",
+  "ja": "トップページへ"
+ },
+ "site.t91": {
+  "key": "site.lang-group",
+  "zh": "Language / 语言",
+  "en": "Language / 语言",
+  "ja": "Language / 言語"
+ },
+ "site.t93": {
+  "key": "site.lang-ja",
+  "zh": "中文",
+  "en": "English",
+  "ja": "日本語"
+ },
+ "tank-ui.t315": {
+  "key": "ui.group.view",
+  "zh": "视角 / View",
+  "en": "View",
+  "ja": "視点 / View"
+ },
+ "tank-ui.t319": {
+  "key": "ui.group.try",
+  "zh": "体验 / Try",
+  "en": "Try",
+  "ja": "体験 / Try"
+ },
+ "tank-ui.t343": {
+  "key": "ui.quality.hint",
+  "zh": "用小一点的尺寸绘制，减少模糊和噪点，跑得更轻 / Renders lighter on laptops and phones without a dedicated GPU",
+  "en": "Renders lighter on laptops and phones without a dedicated GPU",
+  "ja": "画面を小さく描き、ぼけ・にじみ・粒を減らして軽くします / Renders lighter for laptops and phones without a dedicated GPU"
+ },
+ "tank-ui.t347": {
+  "key": "ui.quality.label",
+  "zh": "低画质",
+  "en": "Low quality",
+  "ja": "低画質"
+ },
+ "tank-ui.t371": {
+  "key": "ui.tap.note",
+  "zh": "<p>点一下水槽（手机用轻点）就能敲那里的玻璃，附近的鱼会吓跑。<small>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</small></p><p class=\"warn\">⚠ 真实的水缸里绝对不要敲玻璃。鱼会非常受惊，撞伤或者变虚弱。<small>Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</small></p>",
+  "en": "<p>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</p><p class=\"warn\">⚠ Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</p>",
+  "ja": "水槽をクリック（スマホはタップ）すると、そこのガラスを叩けます。近くの魚がおどろいて逃げます。／⚠ 本物の水槽では、ガラスを絶対に叩かないでください。魚はとてもおどろき、ぶつかってけがをしたり、弱ったりします。"
+ },
+ "tank-ui.tap-the-glass": {
+  "key": "ui.tap.button",
+  "zh": "敲玻璃",
+  "en": "Tap the glass",
+  "ja": "ガラスを叩く"
+ },
+ "food.feed": {
+  "key": "ui.feed",
+  "zh": "投喂鱼食",
+  "en": "Feed",
+  "ja": "餌をやる"
+ },
+ "vr-entry.t492": {
+  "key": "vr.preparing",
+  "zh": "正在准备…",
+  "en": "Preparing…",
+  "ja": "準備しています"
+ },
+ "vr-entry.t518": {
+  "key": "vr.file",
+  "zh": "文件",
+  "en": "File",
+  "ja": "ファイル"
+ },
+ "vr-entry.t527": {
+  "key": "vr.low-quality",
+  "zh": "以低画质显示（可用下面的「低画质」切换）",
+  "en": "Showing in low quality (switch with “Low quality” below)",
+  "ja": "低画質で表示します（下の「低画質」で切り替え）"
+ },
+ "vr-entry.t530": {
+  "key": "vr.reload",
+  "zh": "重新加载",
+  "en": "Reload",
+  "ja": "読み直す"
+ },
+ "vr-entry.t567": {
+  "key": "vr.start",
+  "zh": "开始",
+  "en": "Start",
+  "ja": "始めます"
+ },
+ "tetra-tank.t1466": {
+  "key": "tank.tetra.title",
+  "zh": "宝莲灯水槽",
+  "en": "Cardinal Tetra Aquarium",
+  "ja": "カージナルテトラの水槽"
+ },
+ "tetra-tank.t1638": {
+  "key": "tank.tetra.load.sand-rocks",
+  "zh": "水槽的沙和石头",
+  "en": "Sand and rocks",
+  "ja": "水槽の砂と岩"
+ },
+ "tetra-tank.t1665": {
+  "key": "tank.tetra.load.plants",
+  "zh": "水草",
+  "en": "Plants",
+  "ja": "水草"
+ },
+ "tetra-tank.t1671": {
+  "key": "tank.tetra.load.fish",
+  "zh": "鱼（宝莲灯、七彩神仙）",
+  "en": "Fish (cardinal tetras, discus)",
+  "ja": "魚（カージナルテトラ・ディスカス）"
+ },
+ "tetra-tank.t1694": {
+  "key": "tank.tetra.load.swim",
+  "zh": "准备游动（绕开水草和石头的地图）",
+  "en": "Getting ready to swim",
+  "ja": "泳ぐ準備（水草と岩をよける地図）"
+ },
+ "tetra-tank.t1261": {
+  "key": "tank.tetra.log.sword-fit",
+  "zh": "亚马逊剑的摆放位置（贴到 plants.ts 的 SWORD_FIT）：",
+  "en": "Amazon sword placement (paste into SWORD_FIT in plants.ts):",
+  "ja": "アマゾンソードの置き場所（plants.ts の SWORD_FIT に貼る）："
+ },
+ "tetra-tank.t1947": {
+  "key": "tank.tetra.school",
+  "zh": "让鱼群游起来",
+  "en": "Let the school swim",
+  "ja": "群れを泳がせる"
+ },
+ "tetra-tank.t1953": {
+  "key": "tank.tetra.load.shader",
+  "zh": "渲染准备（着色器・贴图）",
+  "en": "Preparing shaders and textures",
+  "ja": "描画の準備（シェーダー・写真）"
+ },
+ "tetra-tank.t2014": {
+  "key": "ui.orbit.hint",
+  "zh": "拖动旋转 · 滚轮／双指缩放",
+  "en": "Drag to orbit, scroll or pinch to zoom",
+  "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom"
+ },
+ "tetra-tank.t1834": {
+  "key": "tank.tetra.view.wide",
+  "zh": "全景",
+  "en": "Whole",
+  "ja": "全体"
+ },
+ "tetra-tank.t1835": {
+  "key": "tank.tetra.view.tetra",
+  "zh": "宝莲灯",
+  "en": "Tetras",
+  "ja": "テトラ"
+ },
+ "tetra-tank.t1836": {
+  "key": "tank.tetra.view.discus",
+  "zh": "七彩神仙",
+  "en": "Discus",
+  "ja": "ディスカス"
+ },
+ "tetra-tank.t1837": {
+  "key": "tank.tetra.view.shrimp",
+  "zh": "虾",
+  "en": "Shrimp",
+  "ja": "エビ"
+ },
+ "tetra-tank.t1838": {
+  "key": "tank.tetra.view.free",
+  "zh": "自由视角",
+  "en": "Free",
+  "ja": "自由"
+ },
+ "oikawa-tank.t455": {
+  "key": "tank.oikawa.title",
+  "zh": "日本淡水鱼水槽",
+  "en": "Japanese Freshwater Fish Aquarium",
+  "ja": "日本淡水魚の水槽"
+ },
+ "oikawa-tank.t621": {
+  "key": "tank.oikawa.load.sand",
+  "zh": "水槽的河砂",
+  "en": "River sand",
+  "ja": "水槽の川砂"
+ },
+ "oikawa-tank.t630": {
+  "key": "tank.oikawa.load.rocks",
+  "zh": "风山石（石头）",
+  "en": "Fuzan stones",
+  "ja": "風山石（岩）"
+ },
+ "oikawa-tank.t642": {
+  "key": "tank.oikawa.load.fish",
+  "zh": "宽鳍鱲（雄・雌）",
+  "en": "Pale chubs (male and female)",
+  "ja": "オイカワ（オス・メス）"
+ },
+ "oikawa-tank.t817": {
+  "key": "tank.oikawa.school",
+  "zh": "让鱼群游起来",
+  "en": "Let the school swim",
+  "ja": "群れを泳がせる"
+ },
+ "oikawa-tank.t822": {
+  "key": "tank.oikawa.load.shader",
+  "zh": "渲染准备（着色器・贴图）",
+  "en": "Preparing shaders and textures",
+  "ja": "描画の準備（シェーダー・写真）"
+ },
+ "oikawa-tank.t860": {
+  "key": "ui.orbit.hint",
+  "zh": "拖动旋转 · 滚轮／双指缩放"
+ },
+ "oikawa-tank.t704": {
+  "key": "tank.oikawa.view.wide",
+  "zh": "全景",
+  "en": "Whole",
+  "ja": "全体"
+ },
+ "oikawa-tank.t705": {
+  "key": "tank.oikawa.view.school",
+  "zh": "鱼群",
+  "en": "School",
+  "ja": "群れ"
+ },
+ "oikawa-tank.t706": {
+  "key": "tank.oikawa.view.male",
+  "zh": "雄鱼",
+  "en": "Male",
+  "ja": "オス"
+ },
+ "oikawa-tank.t707": {
+  "key": "tank.oikawa.view.free",
+  "zh": "自由视角",
+  "en": "Free",
+  "ja": "自由"
+ },
+ "oikawa-tank.t87": {
+  "key": "ui.camera.whole-tank",
+  "zh": "水槽全景 / The whole tank",
+  "en": "The whole tank",
+  "ja": "水槽の全体 / The whole tank"
+ },
+ "oikawa-tank.t88": {
+  "key": "ui.camera.close-up",
+  "zh": "凑近一条鱼 / Close-up",
+  "en": "Close-up",
+  "ja": "1 匹に寄る / Close-up"
+ },
+ "oikawa-tank.t89": {
+  "key": "ui.camera.follow-school",
+  "zh": "追着鱼群看 / Following the school",
+  "en": "Following the school",
+  "ja": "群れを追う / Following the school"
+ },
+ "oikawa-tank.t90": {
+  "key": "ui.camera.from-sand",
+  "zh": "从沙子高度往上看 / From the sand",
+  "en": "From the sand",
+  "ja": "砂の高さから見上げる / From the sand"
+ },
+ "oikawa-tank.t91": {
+  "key": "ui.camera.panning",
+  "zh": "沿水槽横向移动 / Panning",
+  "en": "Panning",
+  "ja": "水槽の前を横へ / Panning"
+ },
+ "oikawa-tank.t92": {
+  "key": "ui.camera.follow-male",
+  "zh": "追着换婚色的雄鱼 / Following a breeding male",
+  "en": "Following a breeding male",
+  "ja": "婚姻色のオスを追う / Following a breeding male"
+ },
+ "oikawa-tank.t93": {
+  "key": "ui.camera.prawn",
+  "zh": "岩石缝里的沼虾 / The long-armed prawn in the rocks",
+  "en": "The long-armed prawn in the rocks",
+  "ja": "岩の隙間の手長エビ / The long-armed prawn in the rocks"
+ },
+ "squid-tank.t439": {
+  "key": "tank.squid-adult.title",
+  "zh": "成年鱿鱼水槽",
+  "en": "Adult Squid Aquarium",
+  "ja": "イカの親水槽"
+ },
+ "squid-tank.t440": {
+  "key": "tank.squid-baby.title",
+  "zh": "小鱿鱼水槽",
+  "en": "Baby Squid Aquarium",
+  "ja": "イカの赤ちゃん水槽"
+ },
+ "squid-tank.t423": {
+  "key": "tank.squid.add-horse-mackerel",
+  "zh": "放入竹荚鱼",
+  "en": "Add jack mackerel",
+  "ja": "アジを入れる"
+ },
+ "squid-tank.t434": {
+  "key": "tank.squid.add-sardine",
+  "zh": "放入沙丁鱼",
+  "en": "Add sardines",
+  "ja": "イワシを入れる"
+ },
+ "squid-tank.t556": {
+  "key": "tank.squid.load.sand-rocks",
+  "zh": "水槽的沙和石头",
+  "en": "Sand and rocks",
+  "ja": "水槽の砂と岩"
+ },
+ "squid-tank.t606": {
+  "key": "tank.squid.load.squid",
+  "zh": "鱿鱼",
+  "en": "Squid",
+  "ja": "イカ"
+ },
+ "squid-tank.t666": {
+  "key": "tank.squid.load.food-aji",
+  "zh": "饵料：竹荚鱼",
+  "en": "Food: jack mackerel",
+  "ja": "餌のアジ"
+ },
+ "squid-tank.t667": {
+  "key": "tank.squid.load.food-sardine",
+  "zh": "饵料：日本鳀",
+  "en": "Food: Japanese anchovy",
+  "ja": "餌のカタクチイワシ"
+ },
+ "squid-tank.t792": {
+  "key": "tank.squid.school",
+  "zh": "让鱼群游起来",
+  "en": "Let the school swim",
+  "ja": "群れを泳がせる"
+ },
+ "squid-tank.t859": {
+  "key": "ui.orbit.hint",
+  "zh": "拖动旋转 · 滚轮／双指缩放"
+ },
+ "squid-tank.t68": {
+  "key": "ui.camera.whole-tank",
+  "zh": "水槽全景 / The whole tank"
+ },
+ "squid-tank.t69": {
+  "key": "ui.camera.close-up",
+  "zh": "凑近一条鱼 / Close-up"
+ },
+ "squid-tank.t70": {
+  "key": "ui.camera.follow-school",
+  "zh": "追着鱼群看 / Following the school"
+ },
+ "squid-tank.t71": {
+  "key": "ui.camera.from-sand",
+  "zh": "从沙子高度往上看 / From the sand"
+ },
+ "squid-tank.t72": {
+  "key": "ui.camera.panning",
+  "zh": "沿水槽横向移动 / Panning"
+ },
+ "squid-tank.t73": {
+  "key": "ui.camera.water-surface",
+  "zh": "水面镜面 / Water surface",
+  "en": "Water surface",
+  "ja": "水面の鏡 / Water surface"
+ },
+ "squid-tank.t707": {
+  "key": "ui.camera.follow-pair",
+  "zh": "追着这一对 / Following the pair",
+  "en": "Following the pair",
+  "ja": "2 匹を追う / Following the pair"
+ },
+ "squid-tank.t718": {
+  "key": "tank.squid.view.wide",
+  "zh": "全景",
+  "en": "Whole",
+  "ja": "全体"
+ },
+ "squid-tank.t719": {
+  "key": "tank.squid.view.zoom",
+  "zh": "缩放",
+  "en": "Zoom",
+  "ja": "ズーム"
+ },
+ "squid-tank.t720": {
+  "key": "tank.squid.view.free",
+  "zh": "自由视角",
+  "en": "Free",
+  "ja": "自由"
+ },
+ "plush-tank.t569": {
+  "key": "tank.plush.title",
+  "zh": "玩偶水槽",
+  "en": "Plush Aquarium",
+  "ja": "ぬいぐるみ水槽"
+ },
+ "plush-tank.t666": {
+  "key": "tank.plush.load.sand-rocks",
+  "zh": "水槽的沙和石头",
+  "en": "Sand and rocks",
+  "ja": "水槽の砂と岩"
+ },
+ "plush-tank.t823": {
+  "key": "tank.plush.load.plush",
+  "zh": "玩偶",
+  "en": "Plush toys",
+  "ja": "ぬいぐるみ"
+ },
+ "plush-tank.t987": {
+  "key": "ui.orbit.hint",
+  "zh": "拖动旋转 · 滚轮／双指缩放"
+ },
+ "plush-tank.t989": {
+  "key": "tank.plush.hint.other",
+  "zh": "再按一次换成另一只 / Press again for the other one",
+  "en": "Press again for the other one",
+  "ja": "もう一度押すともう 1 匹 / Press again for the other one"
+ },
+ "plush-tank.t860": {
+  "key": "tank.plush.view.wide",
+  "zh": "全景",
+  "en": "Whole",
+  "ja": "全体"
+ },
+ "plush-tank.t861": {
+  "key": "tank.plush.view.tetra",
+  "zh": "宝莲灯",
+  "en": "Tetras",
+  "ja": "テトラ"
+ },
+ "plush-tank.t862": {
+  "key": "tank.plush.view.discus",
+  "zh": "七彩神仙",
+  "en": "Discus",
+  "ja": "ディスカス"
+ },
+ "plush-tank.t863": {
+  "key": "tank.plush.view.free",
+  "zh": "自由视角",
+  "en": "Free",
+  "ja": "自由"
+ },
+ "plush-tank.feed": {
+  "key": "ui.feed",
+  "zh": "投喂鱼食"
+ },
+ "ikesu-tank.t49": {
+  "key": "tank.ikesu.title",
+  "zh": "寿司店活鱼池",
+  "en": "Sushi Shop Live Tank",
+  "ja": "寿司屋のイケス"
+ },
+ "chinanago-tank.t49": {
+  "key": "tank.chinanago.title",
+  "zh": "花园鳗水槽",
+  "en": "Garden Eel Aquarium",
+  "ja": "チンアナゴ水槽"
+ },
+ "chinanago-tank.gaming-eels": {
+  "key": "tank.chinanago.reskin",
+  "zh": "电竞花园鳗",
+  "en": "Gaming eels",
+  "ja": "ゲーミングチンアナゴ"
+ },
+ "tetra-tank.feed": {
+  "key": "ui.feed",
+  "zh": "投喂鱼食"
+ },
+ "oikawa-tank.feed": {
+  "key": "ui.feed",
+  "zh": "投喂鱼食"
+ },
+ "director.t5": {
+  "key": "ui.camera.whole-tank",
+  "zh": "水槽全景 / The whole tank"
+ },
+ "director.t6": {
+  "key": "ui.camera.close-up",
+  "zh": "凑近一条鱼 / Close-up"
+ },
+ "director.t7": {
+  "key": "ui.camera.follow-tetras",
+  "zh": "追着宝莲灯群 / Following the tetras",
+  "en": "Following the tetras",
+  "ja": "テトラの群れを追う / Following the tetras"
+ },
+ "director.t8": {
+  "key": "ui.camera.from-sand",
+  "zh": "从沙子高度往上看 / From the sand"
+ },
+ "director.t9": {
+  "key": "ui.camera.panning",
+  "zh": "沿水槽横向移动 / Panning"
+ },
+ "director.t10": {
+  "key": "ui.camera.follow-discus",
+  "zh": "追着七彩神仙 / Following a discus",
+  "en": "Following a discus",
+  "ja": "ディスカスを追う / Following a discus"
+ },
+ "director.t11": {
+  "key": "ui.camera.red-bee",
+  "zh": "红蜂虾 / The red bee shrimp",
+  "en": "The red bee shrimp",
+  "ja": "レッドビーシュリンプ / The red bee shrimp"
+ }
+}

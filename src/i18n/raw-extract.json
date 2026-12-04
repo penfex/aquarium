@@ -1,0 +1,9736 @@
+[
+  {
+    "key": "chinanago-tank.gaming-eels",
+    "ja": "ゲーミングチンアナゴ",
+    "en": "Gaming eels",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-chinanago-tank.js",
+        "start": 1594,
+        "end": 1606,
+        "raw": "`ゲーミングチンアナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "chinanago-tank.t49",
+    "ja": "チンアナゴ水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-chinanago-tank.js",
+        "start": 1095,
+        "end": 1104,
+        "raw": "`チンアナゴ水槽`"
+      }
+    ]
+  },
+  {
+    "key": "director.t10",
+    "ja": "ディスカスを追う / Following a discus",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 359,
+        "end": 390,
+        "raw": "`ディスカスを追う / Following a discus`"
+      }
+    ]
+  },
+  {
+    "key": "director.t11",
+    "ja": "レッドビーシュリンプ / The red bee shrimp",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 404,
+        "end": 437,
+        "raw": "`レッドビーシュリンプ / The red bee shrimp`"
+      }
+    ]
+  },
+  {
+    "key": "director.t5",
+    "ja": "水槽の全体 / The whole tank",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 173,
+        "end": 197,
+        "raw": "`水槽の全体 / The whole tank`"
+      }
+    ]
+  },
+  {
+    "key": "director.t6",
+    "ja": "1 匹に寄る / Close-up",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 210,
+        "end": 229,
+        "raw": "`1 匹に寄る / Close-up`"
+      }
+    ]
+  },
+  {
+    "key": "director.t7",
+    "ja": "テトラの群れを追う / Following the tetras",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 242,
+        "end": 276,
+        "raw": "`テトラの群れを追う / Following the tetras`"
+      }
+    ]
+  },
+  {
+    "key": "director.t8",
+    "ja": "砂の高さから見上げる / From the sand",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 287,
+        "end": 315,
+        "raw": "`砂の高さから見上げる / From the sand`"
+      }
+    ]
+  },
+  {
+    "key": "director.t9",
+    "ja": "水槽の前を横へ / Panning",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "director.js",
+        "start": 326,
+        "end": 345,
+        "raw": "`水槽の前を横へ / Panning`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.bottom",
+    "ja": "底",
+    "en": "Bottom",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33827,
+        "end": 33830,
+        "raw": "`底`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.faint",
+    "ja": "ごく少し",
+    "en": "Faint",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36149,
+        "end": 36155,
+        "raw": "`ごく少し`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.glass",
+    "ja": "ガラス",
+    "en": "Glass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33788,
+        "end": 33793,
+        "raw": "`ガラス`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.in-the-water",
+    "ja": "水の中",
+    "en": "In the water",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33742,
+        "end": 33747,
+        "raw": "`水の中`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.light",
+    "ja": "光",
+    "en": "Light",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33705,
+        "end": 33708,
+        "raw": "`光`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.lots",
+    "ja": "多い",
+    "en": "Lots",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36257,
+        "end": 36261,
+        "raw": "`多い`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 37063,
+        "end": 37067,
+        "raw": "`多い`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.none",
+    "ja": "なし",
+    "en": "None",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36115,
+        "end": 36119,
+        "raw": "`なし`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 36970,
+        "end": 36974,
+        "raw": "`なし`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.normal",
+    "ja": "ふつう",
+    "en": "Normal",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36220,
+        "end": 36225,
+        "raw": "`ふつう`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 37030,
+        "end": 37035,
+        "raw": "`ふつう`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.off",
+    "ja": "なし",
+    "en": "Off",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33900,
+        "end": 33904,
+        "raw": "`なし`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.on",
+    "ja": "あり",
+    "en": "On",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33872,
+        "end": 33876,
+        "raw": "`あり`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.some",
+    "ja": "少し",
+    "en": "Some",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36186,
+        "end": 36190,
+        "raw": "`少し`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 37000,
+        "end": 37004,
+        "raw": "`少し`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1027",
+    "ja": "水面から差し込む照明の光の筋",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34035,
+        "end": 34051,
+        "raw": "`水面から差し込む照明の光の筋`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1036",
+    "ja": "水面の揺らぎで、砂・石・流木・水草・魚に映る光の網目と波の影",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34259,
+        "end": 34291,
+        "raw": "`水面の揺らぎで、砂・石・流木・水草・魚に映る光の網目と波の影`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1045",
+    "ja": "ほこりのような小さな点が、流れに乗って漂う",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34521,
+        "end": 34544,
+        "raw": "`ほこりのような小さな点が、流れに乗って漂う`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1053",
+    "ja": "葉や藻のかけらが、くるくる回りながら流れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34717,
+        "end": 34740,
+        "raw": "`葉や藻のかけらが、くるくる回りながら流れる`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1061",
+    "ja": "底の流れや魚の尾で、砂の粒が跳ねて舞う",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34914,
+        "end": 34935,
+        "raw": "`底の流れや魚の尾で、砂の粒が跳ねて舞う`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1069",
+    "ja": "水に浮いた細かい物で、遠くが白っぽくかすみ、光の筋が濃くなる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35102,
+        "end": 35134,
+        "raw": "`水に浮いた細かい物で、遠くが白っぽくかすみ、光の筋が濃くなる`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1077",
+    "ja": "右奥のエアストーンから泡が上がり、水面に残る。ゴミは泡で回る流れに乗る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35328,
+        "end": 35365,
+        "raw": "`右奥のエアストーンから泡が上がり、水面に残る。ゴミは泡で回る流れに乗る`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1085",
+    "ja": "砂の際・四隅・水面の下に茶色と緑のコケ。正面は真ん中を拭いてある",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35560,
+        "end": 35594,
+        "raw": "`砂の際・四隅・水面の下に茶色と緑のコケ。正面は真ん中を拭いてある`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1093",
+    "ja": "水面より上のガラスに、白い塩の線と垂れた跡",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35809,
+        "end": 35832,
+        "raw": "`水面より上のガラスに、白い塩の線と垂れた跡`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1101",
+    "ja": "スポンジで拭いた細かい傷が、照明の光で光る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35999,
+        "end": 36022,
+        "raw": "`スポンジで拭いた細かい傷が、照明の光で光る`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1117",
+    "ja": "冷たい水に冷やされたガラスが白く曇る。底と四隅に多い",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36425,
+        "end": 36453,
+        "raw": "`冷たい水に冷やされたガラスが白く曇る。底と四隅に多い`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1125",
+    "ja": "壁の際やくぼみに、茶色いくずとコケがたまる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36633,
+        "end": 36656,
+        "raw": "`壁の際やくぼみに、茶色いくずとコケがたまる`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t1133",
+    "ja": "砂の上に魚のふんと、光るうろこが落ちている",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36850,
+        "end": 36873,
+        "raw": "`砂の上に魚のふんと、光るうろこが落ちている`"
+      }
+    ]
+  },
+  {
+    "key": "follow-count.t6634",
+    "ja": "手前",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 183959,
+        "end": 183963,
+        "raw": "`手前`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 183969,
+        "end": 183972,
+        "raw": "`奥`"
+      }
+    ]
+  },
+  {
+    "key": "food.feed",
+    "ja": "餌をやる",
+    "en": "Feed",
+    "kind": "dual",
+    "sites": [
+      {
+        "file": "food.js",
+        "start": 10733,
+        "end": 10758,
+        "raw": "`餌をやる<small>Feed</small>`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.0-1-1-rad",
+    "ja": "腕：開く 0 〜 1.1 rad",
+    "en": "",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 90970,
+        "end": 90988,
+        "raw": "`腕：開く 0 〜 1.1 rad`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.25-10",
+    "ja": "外套膜：縮む −25% 〜 ふくらむ +10%",
+    "en": "",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 90467,
+        "end": 90492,
+        "raw": "`外套膜：縮む −25% 〜 ふくらむ +10%`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.cardinal-tetra-tank",
+    "ja": "カージナルテトラの水槽",
+    "en": "Cardinal tetra tank",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174075,
+        "end": 174088,
+        "raw": "`カージナルテトラの水槽`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.i",
+    "ja": "腕：I 腕を立てる",
+    "en": "",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 91713,
+        "end": 91724,
+        "raw": "`腕：I 腕を立てる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.japanese-freshwater-fish-tank",
+    "ja": "日本淡水魚の水槽",
+    "en": "Japanese freshwater fish tank",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174136,
+        "end": 174146,
+        "raw": "`日本淡水魚の水槽`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.label",
+    "ja": "ひれ：波をいっぱいに（ゆっくり）",
+    "en": "",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 90596,
+        "end": 90614,
+        "raw": "`ひれ：波をいっぱいに（ゆっくり）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 90730,
+        "end": 90742,
+        "raw": "`ひれ：付け根から上下`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 90846,
+        "end": 90860,
+        "raw": "`ひれ：たたむ（胴に巻く）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 91233,
+        "end": 91248,
+        "raw": "`腕：外へ反る 〜 内へ巻く`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 91526,
+        "end": 91535,
+        "raw": "`腕：横に揺らす`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 91843,
+        "end": 91857,
+        "raw": "`腕：束ねる（逃げるとき）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92093,
+        "end": 92102,
+        "raw": "`腕：下へ・上へ`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92209,
+        "end": 92226,
+        "raw": "`腕：先をすぼめる（つぼみの形）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92340,
+        "end": 92351,
+        "raw": "`腕：だらんと垂らす`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92497,
+        "end": 92518,
+        "raw": "`触腕：いっぱいに伸ばす（胴長の倍まで）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92608,
+        "end": 92628,
+        "raw": "`漏斗：前（腕の方）〜 後ろ（胴の下）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92750,
+        "end": 92759,
+        "raw": "`頭：上下・左右`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 92948,
+        "end": 92960,
+        "raw": "`目：見回す・瞳の開き`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 93187,
+        "end": 93201,
+        "raw": "`色：濃く 〜 白く抜ける`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 93370,
+        "end": 93383,
+        "raw": "`色：流れる雲・ちらつき`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.objects",
+    "ja": "オブジェクト",
+    "en": "objects",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 224701,
+        "end": 224709,
+        "raw": "`オブジェクト`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.plants",
+    "ja": "水草",
+    "en": "Plants",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 209588,
+        "end": 209592,
+        "raw": "`水草`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.sand",
+    "ja": "砂",
+    "en": "Sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 209626,
+        "end": 209629,
+        "raw": "`砂`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.squid-and-cardinal-tetra-tanks",
+    "ja": "イカ・カージナルテトラの水槽",
+    "en": "Squid and cardinal tetra tanks",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 173989,
+        "end": 174005,
+        "raw": "`イカ・カージナルテトラの水槽`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.squid-and-shrimp",
+    "ja": "イカ・エビ",
+    "en": "squid and shrimp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 224649,
+        "end": 224656,
+        "raw": "`イカ・エビ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.stones",
+    "ja": "石",
+    "en": "Stones",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 209550,
+        "end": 209553,
+        "raw": "`石`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3206",
+    "ja": "ひれを波打たせて、その場にとどまる（腕：",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 100872,
+        "end": 100894,
+        "raw": "`ひれを波打たせて、その場にとどまる（腕：`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3252",
+    "ja": "ひれの波を後ろから前へ、弱いジェットを足して胴の先から進む",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 102366,
+        "end": 102397,
+        "raw": "`ひれの波を後ろから前へ、弱いジェットを足して胴の先から進む`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3279",
+    "ja": "ひれの波を前から後ろへ流して、腕の方へ進む",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 103323,
+        "end": 103346,
+        "raw": "`ひれの波を前から後ろへ流して、腕の方へ進む`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3280",
+    "ja": "（腕：根元から束ねる）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 103376,
+        "end": 103389,
+        "raw": "`（腕：根元から束ねる）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3290",
+    "ja": "驚いて白く抜ける",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 103602,
+        "end": 103612,
+        "raw": "`驚いて白く抜ける`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3292",
+    "ja": "墨を吐いて、ひれをたたみ、一気に縮んで噴く",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 103663,
+        "end": 103686,
+        "raw": "`墨を吐いて、ひれをたたみ、一気に縮んで噴く`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3293",
+    "ja": "胴の先から飛ぶように離れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 103709,
+        "end": 103724,
+        "raw": "`胴の先から飛ぶように離れる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3327",
+    "ja": "向きを変えて、ひれで戻る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 104812,
+        "end": 104826,
+        "raw": "`向きを変えて、ひれで戻る`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3350",
+    "ja": "糸に引かれ、胴の先の方へジェットで何度も逆らう",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 105521,
+        "end": 105546,
+        "raw": "`糸に引かれ、胴の先の方へジェットで何度も逆らう`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3384",
+    "ja": "砂の上に腕を下ろして座り、ひれのふちだけ波打たせる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 106696,
+        "end": 106723,
+        "raw": "`砂の上に腕を下ろして座り、ひれのふちだけ波打たせる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3385",
+    "ja": "海底近くで止まる（アオリは座らない）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 106738,
+        "end": 106758,
+        "raw": "`海底近くで止まる（アオリは座らない）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3415",
+    "ja": "その場で向きを変える（左右のひれで波を逆に流す。目と頭が先に回る）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 107719,
+        "end": 107754,
+        "raw": "`その場で向きを変える（左右のひれで波を逆に流す。目と頭が先に回る）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3468",
+    "ja": "つまみで部品を動かす",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 109463,
+        "end": 109475,
+        "raw": "`つまみで部品を動かす`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3520",
+    "ja": "気づく：目と頭をエギへ、色が濃くなる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 111413,
+        "end": 111433,
+        "raw": "`気づく：目と頭をエギへ、色が濃くなる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3521",
+    "ja": "、I 腕を立てる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 111453,
+        "end": 111463,
+        "raw": "`、I 腕を立てる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3533",
+    "ja": "腕から近寄る（ひれで、ゆっくり）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 111870,
+        "end": 111888,
+        "raw": "`腕から近寄る（ひれで、ゆっくり）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3562",
+    "ja": "止まって間をはかる（腕先が揺れる）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 112819,
+        "end": 112838,
+        "raw": "`止まって間をはかる（腕先が揺れる）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3592",
+    "ja": "触腕を一瞬で伸ばす（本物は 20〜40 ms。スローで見る）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 113679,
+        "end": 113711,
+        "raw": "`触腕を一瞬で伸ばす（本物は 20〜40 ms。スローで見る）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3610",
+    "ja": "掌部でつかむ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 114331,
+        "end": 114339,
+        "raw": "`掌部でつかむ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3622",
+    "ja": "触腕を縮めて、腕の所まで引き寄せる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 114751,
+        "end": 114770,
+        "raw": "`触腕を縮めて、腕の所まで引き寄せる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3642",
+    "ja": "8 本の腕で抱く（色がちらちら変わる）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 115557,
+        "end": 115578,
+        "raw": "`8 本の腕で抱く（色がちらちら変わる）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3709",
+    "ja": "エギが跳ねる：目で追い、間を保ってついていく",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 117681,
+        "end": 117705,
+        "raw": "`エギが跳ねる：目で追い、間を保ってついていく`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3710",
+    "ja": "エギが沈む：後ろ下から間合いを詰める",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 117718,
+        "end": 117738,
+        "raw": "`エギが沈む：後ろ下から間合いを詰める`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3744",
+    "ja": "（ひれ：弱めている）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 118776,
+        "end": 118788,
+        "raw": "`（ひれ：弱めている）`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 118791,
+        "end": 118807,
+        "raw": "`（ひれ：ホバリングと同じ波）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3755",
+    "ja": "先をすぼめる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 119044,
+        "end": 119052,
+        "raw": "`先をすぼめる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3765",
+    "ja": "だらんと垂らす",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 119339,
+        "end": 119348,
+        "raw": "`だらんと垂らす`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3766",
+    "ja": "少しゆるめる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 119404,
+        "end": 119412,
+        "raw": "`少しゆるめる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3786",
+    "ja": "腕からエギへ寄る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 119981,
+        "end": 119991,
+        "raw": "`腕からエギへ寄る`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3807",
+    "ja": "止まって迷う（色が白と濃いのを行き来する）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 120624,
+        "end": 120647,
+        "raw": "`止まって迷う（色が白と濃いのを行き来する）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3823",
+    "ja": "ひれの波を逆にして、後ろへ下がる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 121160,
+        "end": 121178,
+        "raw": "`ひれの波を逆にして、後ろへ下がる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3840",
+    "ja": "向きを変えて離れていく（見切った）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 121698,
+        "end": 121717,
+        "raw": "`向きを変えて離れていく（見切った）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3880",
+    "ja": "上へ引かれ、胴の先の方（下）へジェットで逆らう。墨も吐く",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 122837,
+        "end": 122867,
+        "raw": "`上へ引かれ、胴の先の方（下）へジェットで逆らう。墨も吐く`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3904",
+    "ja": "水面で暴れ、漏斗から水を噴く",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 123714,
+        "end": 123730,
+        "raw": "`水面で暴れ、漏斗から水を噴く`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3928",
+    "ja": "陸に置いた：体が平たくつぶれ、腕が地面に付く。ときどき水や墨を噴き、色がめまぐるしく変わる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 124543,
+        "end": 124590,
+        "raw": "`陸に置いた：体が平たくつぶれ、腕が地面に付く。ときどき水や墨を噴き、色がめまぐるしく変わる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t3990",
+    "ja": "アオリイカは砂に潜らない（海底近くで止まる）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 126465,
+        "end": 126489,
+        "raw": "`アオリイカは砂に潜らない（海底近くで止まる）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4013",
+    "ja": "砂の上に下りて座る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 127182,
+        "end": 127193,
+        "raw": "`砂の上に下りて座る`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4025",
+    "ja": "ひれで砂を巻き上げながら沈む",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 127529,
+        "end": 127545,
+        "raw": "`ひれで砂を巻き上げながら沈む`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4039",
+    "ja": "目と背中だけ出して隠れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 127983,
+        "end": 127997,
+        "raw": "`目と背中だけ出して隠れる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4050",
+    "ja": "砂から出てくる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 128335,
+        "end": 128344,
+        "raw": "`砂から出てくる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4067",
+    "ja": "エギに腕で吊り下がり、胴が垂れる。ときどき漏斗から水や墨を噴く",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 128814,
+        "end": 128847,
+        "raw": "`エギに腕で吊り下がり、胴が垂れる。ときどき漏斗から水や墨を噴く`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4920",
+    "ja": "ひれを波打たせてその場にとどまる。息で胴がゆっくりふくらみ、腕先をすぼめる・垂らすと構えがときどき変わる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 154499,
+        "end": 154554,
+        "raw": "`ひれを波打たせてその場にとどまる。息で胴がゆっくりふくらみ、腕先をすぼめる・垂らすと構えがときどき変わる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4928",
+    "ja": "ひれの波を前から後ろへ流して、腕の方へ進む。ときどき腕を根元から束ねる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 154796,
+        "end": 154834,
+        "raw": "`ひれの波を前から後ろへ流して、腕の方へ進む。ときどき腕を根元から束ねる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4936",
+    "ja": "ひれの波を逆に流し、漏斗から弱いジェットを足して、胴の先から進む。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155058,
+        "end": 155093,
+        "raw": "`ひれの波を逆に流し、漏斗から弱いジェットを足して、胴の先から進む。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4944",
+    "ja": "左右のひれで波を逆に流して、その場で回る。目と頭が先に回る。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155292,
+        "end": 155324,
+        "raw": "`左右のひれで波を逆に流して、その場で回る。目と頭が先に回る。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4952",
+    "ja": "白く抜ける → ふくらむ → ひれをたたんで一気に縮み、墨を吐いて胴の先から飛ぶように離れる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155553,
+        "end": 155602,
+        "raw": "`白く抜ける → ふくらむ → ひれをたたんで一気に縮み、墨を吐いて胴の先から飛ぶように離れる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4960",
+    "ja": "しゃくって跳ね上がり、沈むエギに、後ろ下から間を保ってついていく。目と頭でエギを追う。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155827,
+        "end": 155872,
+        "raw": "`しゃくって跳ね上がり、沈むエギに、後ろ下から間を保ってついていく。目と頭でエギを追う。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4968",
+    "ja": "エギへ寄って止まり、迷って白と濃い色を行き来し、ひれの波を逆にして下がって離れる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156085,
+        "end": 156128,
+        "raw": "`エギへ寄って止まり、迷って白と濃い色を行き来し、ひれの波を逆にして下がって離れる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4976",
+    "ja": "腕から近寄って止まり、触腕を一瞬で伸ばしてつかみ、8 本の腕で抱く。スローで見ると触腕が伸びるのがわかる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156339,
+        "end": 156394,
+        "raw": "`腕から近寄って止まり、触腕を一瞬で伸ばしてつかみ、8 本の腕で抱く。スローで見ると触腕が伸びるのがわかる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4984",
+    "ja": "エギごと引かれて、胴の先の方へ何度もジェットで逆らう。墨も吐く。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156628,
+        "end": 156662,
+        "raw": "`エギごと引かれて、胴の先の方へ何度もジェットで逆らう。墨も吐く。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t4992",
+    "ja": "上へ引かれながらジェットで逆らい、水面で暴れて水を噴く。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156862,
+        "end": 156892,
+        "raw": "`上へ引かれながらジェットで逆らい、水面で暴れて水を噴く。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5000",
+    "ja": "エギに腕で吊り下がり、胴とひれが重さで垂れる。水や墨を噴き、色がめまぐるしく変わる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157096,
+        "end": 157140,
+        "raw": "`エギに腕で吊り下がり、胴とひれが重さで垂れる。水や墨を噴き、色がめまぐるしく変わる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5008",
+    "ja": "自分の重さで平たくつぶれ、あえぐように息をし、ときどき水や墨を噴く。墨は地面に跡になる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157366,
+        "end": 157412,
+        "raw": "`自分の重さで平たくつぶれ、あえぐように息をし、ときどき水や墨を噴く。墨は地面に跡になる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5016",
+    "ja": "コウイカは砂の上に腕を下ろして座り、ひれのふちだけ波打たせる。アオリイカは座らず海底近くで止まる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157636,
+        "end": 157687,
+        "raw": "`コウイカは砂の上に腕を下ろして座り、ひれのふちだけ波打たせる。アオリイカは座らず海底近くで止まる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5024",
+    "ja": "ひれで砂を巻き上げながら沈み、目と背中だけ出して隠れ、しばらくして出てくる。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157907,
+        "end": 157947,
+        "raw": "`ひれで砂を巻き上げながら沈み、目と背中だけ出して隠れ、しばらくして出てくる。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5033",
+    "ja": "部品ごとに、動く範囲のいっぱいまで順に動かす（胴・ひれ・腕・触腕・漏斗・目・色）。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 158188,
+        "end": 158231,
+        "raw": "`部品ごとに、動く範囲のいっぱいまで順に動かす（胴・ひれ・腕・触腕・漏斗・目・色）。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5287",
+    "ja": "食べる・歩く・泳ぐを、ときどき跳ねながら、自分で切り替える。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165335,
+        "end": 165367,
+        "raw": "`食べる・歩く・泳ぐを、ときどき跳ねながら、自分で切り替える。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5294",
+    "ja": "止まって、小さなはさみで底の餌をつまんで口へ運ぶ。触角はゆれ、腹肢はゆっくりあおぐ。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165551,
+        "end": 165595,
+        "raw": "`止まって、小さなはさみで底の餌をつまんで口へ運ぶ。触角はゆれ、腹肢はゆっくりあおぐ。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5301",
+    "ja": "歩脚を順に運んで、底をゆっくり歩き回る。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165779,
+        "end": 165801,
+        "raw": "`歩脚を順に運んで、底をゆっくり歩き回る。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5308",
+    "ja": "腹肢をこいで浮き上がり、脚をたたんで前へ泳ぐ。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165961,
+        "end": 165986,
+        "raw": "`腹肢をこいで浮き上がり、脚をたたんで前へ泳ぐ。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t5315",
+    "ja": "腹を勢いよく曲げて、尾扇で後ろへ跳ねる（驚いたときの逃げ方）。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 166151,
+        "end": 166184,
+        "raw": "`腹を勢いよく曲げて、尾扇で後ろへ跳ねる（驚いたときの逃げ方）。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6100",
+    "ja": "すべて選ぶ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 188947,
+        "end": 188954,
+        "raw": "`すべて選ぶ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6101",
+    "ja": "すべて外す",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 188968,
+        "end": 188975,
+        "raw": "`すべて外す`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6102",
+    "ja": "チェックしたものをダウンロード",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 188989,
+        "end": 189006,
+        "raw": "`チェックしたものをダウンロード`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6103",
+    "ja": "まとめてダウンロード",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189018,
+        "end": 189030,
+        "raw": "`まとめてダウンロード`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6106",
+    "ja": "ダウンロードしました",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189119,
+        "end": 189131,
+        "raw": "`ダウンロードしました`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6107",
+    "ja": "うまくいきませんでした。もう一度押してください",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189145,
+        "end": 189170,
+        "raw": "`うまくいきませんでした。もう一度押してください`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6108",
+    "ja": "選択を外す",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189185,
+        "end": 189192,
+        "raw": "`選択を外す`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6110",
+    "ja": "魚の作り方（作るときに使ったスクリプト）も入れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189241,
+        "end": 189267,
+        "raw": "`魚の作り方（作るときに使ったスクリプト）も入れる`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6111",
+    "ja": "<b>使い方</b>：解凍したフォルダを Claude Code や Codex などの AI エージェントに渡し、「README.md を読んで、このプロジェクトのシーンに入れて」のように頼んでください。three.js ならそのまま動き、README にはほかのエンジン（Unity・Godot など）へ移すときの手がかりもあります。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 189282,
+        "end": 189453,
+        "raw": "`<b>使い方</b>：解凍したフォルダを Claude Code や Codex などの AI エージェントに渡し、「README.md を読んで、このプロジェクトのシーンに入れて」のように頼んでください。three.js ならそのまま動き、README にはほかのエンジン（Unity・Godot など）へ移すときの手がかりもあります。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6296",
+    "ja": "・",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 197895,
+        "end": 197898,
+        "raw": "`・`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6297",
+    "ja": "・",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 197940,
+        "end": 197943,
+        "raw": "`・`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6298",
+    "ja": "・",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 197980,
+        "end": 197983,
+        "raw": "`・`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6723",
+    "ja": "海水魚のモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 209801,
+        "end": 209810,
+        "raw": "`海水魚のモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 209818,
+        "end": 209823,
+        "raw": "`海水魚`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6727",
+    "ja": "熱帯海水魚のモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 209935,
+        "end": 209946,
+        "raw": "`熱帯海水魚のモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 209954,
+        "end": 209961,
+        "raw": "`熱帯海水魚`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6734",
+    "ja": "淡水魚のモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 210109,
+        "end": 210118,
+        "raw": "`淡水魚のモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 210126,
+        "end": 210131,
+        "raw": "`淡水魚`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6738",
+    "ja": "熱帯淡水魚のモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 210249,
+        "end": 210260,
+        "raw": "`熱帯淡水魚のモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 210268,
+        "end": 210275,
+        "raw": "`熱帯淡水魚`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6745",
+    "ja": "ぬいぐるみのモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 210431,
+        "end": 210442,
+        "raw": "`ぬいぐるみのモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 210450,
+        "end": 210457,
+        "raw": "`ぬいぐるみ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6749",
+    "ja": "イカ・エビのモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 210562,
+        "end": 210573,
+        "raw": "`イカ・エビのモデル`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 210581,
+        "end": 210588,
+        "raw": "`イカ・エビ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6753",
+    "ja": "石・水草・砂のモデル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 210703,
+        "end": 210715,
+        "raw": "`石・水草・砂のモデル`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t6767",
+    "ja": "<b>このページは開発中で未公開です。</b>",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 211108,
+        "end": 211133,
+        "raw": "`<b>このページは開発中で未公開です。</b>`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7061",
+    "ja": "作りかけ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 220006,
+        "end": 220012,
+        "raw": "`作りかけ`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7062",
+    "ja": "glb 版",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 220046,
+        "end": 220053,
+        "raw": "`glb 版`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 220067,
+        "end": 220073,
+        "raw": "`組み立て`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7065",
+    "ja": "・",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 220154,
+        "end": 220157,
+        "raw": "`・`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7082",
+    "ja": "合格（変えられるのは手元の開発サーバーだけ）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 220703,
+        "end": 220727,
+        "raw": "`合格（変えられるのは手元の開発サーバーだけ）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7086",
+    "ja": "合格",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 220875,
+        "end": 220879,
+        "raw": "`合格`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7093",
+    "ja": "合格の印を書けませんでした（このパソコンの開発サーバーで開いてください）。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 221114,
+        "end": 221153,
+        "raw": "`合格の印を書けませんでした（このパソコンの開発サーバーで開いてください）。`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7113",
+    "ja": "前の 20 匹",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 221777,
+        "end": 221786,
+        "raw": "`前の 20 匹`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7115",
+    "ja": "次の 20 匹",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 221912,
+        "end": 221921,
+        "raw": "`次の 20 匹`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7130",
+    "ja": "胸びれの実験室の動き",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 222390,
+        "end": 222402,
+        "raw": "`胸びれの実験室の動き`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7231",
+    "ja": "（くり返して敷く）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 225936,
+        "end": 225947,
+        "raw": "`（くり返して敷く）`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7242",
+    "ja": "細かい形",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 226452,
+        "end": 226458,
+        "raw": "`細かい形`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 226461,
+        "end": 226466,
+        "raw": "`軽い形`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7253",
+    "ja": "細かい形",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 226932,
+        "end": 226938,
+        "raw": "`細かい形`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 226941,
+        "end": 226946,
+        "raw": "`軽い形`"
+      }
+    ]
+  },
+  {
+    "key": "gallery.t7274",
+    "ja": "読み込めませんでした。ページを読み直してください",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 227706,
+        "end": 227732,
+        "raw": "`読み込めませんでした。ページを読み直してください`"
+      }
+    ]
+  },
+  {
+    "key": "ikesu-tank.t49",
+    "ja": "寿司屋のイケス",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-ikesu-tank.js",
+        "start": 1095,
+        "end": 1104,
+        "raw": "`寿司屋のイケス`"
+      }
+    ]
+  },
+  {
+    "key": "main.feed",
+    "ja": "餌をやる",
+    "en": "Feed",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 49429,
+        "end": 49435,
+        "raw": "`餌をやる`"
+      }
+    ]
+  },
+  {
+    "key": "main.follow",
+    "ja": "追従",
+    "en": "Follow",
+    "kind": "dual",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 23947,
+        "end": 23972,
+        "raw": "`追従<small>Follow</small>`"
+      }
+    ]
+  },
+  {
+    "key": "main.t1115",
+    "ja": "水槽と砂",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 35306,
+        "end": 35312,
+        "raw": "`水槽と砂`"
+      }
+    ]
+  },
+  {
+    "key": "main.t1208",
+    "ja": "石・流木",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 37514,
+        "end": 37520,
+        "raw": "`石・流木`"
+      }
+    ]
+  },
+  {
+    "key": "main.t1542",
+    "ja": "置き方と生き物を読む",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 46333,
+        "end": 46345,
+        "raw": "`置き方と生き物を読む`"
+      }
+    ]
+  },
+  {
+    "key": "main.t1676",
+    "ja": "群れを泳がせる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 49902,
+        "end": 49911,
+        "raw": "`群れを泳がせる`"
+      }
+    ]
+  },
+  {
+    "key": "main.t183",
+    "ja": "fps（1 秒に描けた枚数）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 4162,
+        "end": 4178,
+        "raw": "`fps（1 秒に描けた枚数）`"
+      }
+    ]
+  },
+  {
+    "key": "main.t184",
+    "ja": "多いほど動きがなめらか。60 前後ならなめらか、30 を下回るとカクつきます。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 4192,
+        "end": 4233,
+        "raw": "`多いほど動きがなめらか。60 前後ならなめらか、30 を下回るとカクつきます。`"
+      }
+    ]
+  },
+  {
+    "key": "main.t185",
+    "ja": "画面の書き換えの速さ（60Hz・144Hz など）より上にはなりません。緑：50 以上・黄：30 以上・赤：それより下",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 4247,
+        "end": 4308,
+        "raw": "`画面の書き換えの速さ（60Hz・144Hz など）より上にはなりません。緑：50 以上・黄：30 以上・赤：それより下`"
+      }
+    ]
+  },
+  {
+    "key": "main.t195",
+    "ja": "1 枚にかかった時間",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 4634,
+        "end": 4646,
+        "raw": "`1 枚にかかった時間`"
+      }
+    ]
+  },
+  {
+    "key": "main.t196",
+    "ja": "絵を 1 枚描くのにかかった平均の時間（ミリ秒）。小さいほど軽い。16.7 ms で 60 fps です。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 4662,
+        "end": 4717,
+        "raw": "`絵を 1 枚描くのにかかった平均の時間（ミリ秒）。小さいほど軽い。16.7 ms で 60 fps です。`"
+      }
+    ]
+  },
+  {
+    "key": "main.t207",
+    "ja": "描画（1 枚を描く命令の数）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 5090,
+        "end": 5106,
+        "raw": "`描画（1 枚を描く命令の数）`"
+      }
+    ]
+  },
+  {
+    "key": "main.t208",
+    "ja": "1 枚の絵を描くのに、グラフィックスへ出した命令の数。物の種類や仕上げの重ね描きが増えると増え、多いほど重くなります。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 5124,
+        "end": 5185,
+        "raw": "`1 枚の絵を描くのに、グラフィックスへ出した命令の数。物の種類や仕上げの重ね描きが増えると増え、多いほど重くなります。`"
+      }
+    ]
+  },
+  {
+    "key": "main.t218",
+    "ja": "アセット（読み込んだデータの大きさ）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 5554,
+        "end": 5574,
+        "raw": "`アセット（読み込んだデータの大きさ）`"
+      }
+    ]
+  },
+  {
+    "key": "main.t219",
+    "ja": "このページが読み込んだ絵・形・データ（石・水草・生き物・砂など）の大きさの合計。初めて開く人が受け取る量の目安です。プログラム（js・css）は入りません。",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 5592,
+        "end": 5672,
+        "raw": "`このページが読み込んだ絵・形・データ（石・水草・生き物・砂など）の大きさの合計。初めて開く人が受け取る量の目安です。プログラム（js・css）は入りません。`"
+      }
+    ]
+  },
+  {
+    "key": "main.t269",
+    "ja": "アセット",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 7522,
+        "end": 7528,
+        "raw": "`アセット`"
+      }
+    ]
+  },
+  {
+    "key": "main.t299",
+    "ja": "描画",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 8346,
+        "end": 8350,
+        "raw": "`描画`"
+      }
+    ]
+  },
+  {
+    "key": "main.t655",
+    "ja": "音楽 / Music",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 20352,
+        "end": 20364,
+        "raw": "`音楽 / Music`"
+      }
+    ]
+  },
+  {
+    "key": "main.t664",
+    "ja": "音量 / Volume",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 20646,
+        "end": 20659,
+        "raw": "`音量 / Volume`"
+      }
+    ]
+  },
+  {
+    "key": "main.t684",
+    "ja": "音を消す / Mute",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 21124,
+        "end": 21137,
+        "raw": "`音を消す / Mute`"
+      },
+      {
+        "file": "main.js",
+        "start": 21140,
+        "end": 21160,
+        "raw": "`音楽を流す / Play music`"
+      }
+    ]
+  },
+  {
+    "key": "main.t774",
+    "ja": "全体",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 23578,
+        "end": 23582,
+        "raw": "`全体`"
+      }
+    ]
+  },
+  {
+    "key": "main.t775",
+    "ja": "追従",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 23619,
+        "end": 23623,
+        "raw": "`追従`"
+      }
+    ]
+  },
+  {
+    "key": "main.t776",
+    "ja": "自由",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 23654,
+        "end": 23658,
+        "raw": "`自由`"
+      }
+    ]
+  },
+  {
+    "key": "main.t786",
+    "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 24075,
+        "end": 24137,
+        "raw": "`ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom`"
+      }
+    ]
+  },
+  {
+    "key": "main.t789",
+    "ja": "水槽の全体 / The whole tank",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 24206,
+        "end": 24230,
+        "raw": "`水槽の全体 / The whole tank`"
+      }
+    ]
+  },
+  {
+    "key": "main.t790",
+    "ja": "もう一度押すと、次の生き物へ / Press again for the next animal",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 24252,
+        "end": 24302,
+        "raw": "`もう一度押すと、次の生き物へ / Press again for the next animal`"
+      }
+    ]
+  },
+  {
+    "key": "main.t991",
+    "ja": "自分の水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "main.js",
+        "start": 30637,
+        "end": 30644,
+        "raw": "`自分の水槽`"
+      }
+    ]
+  },
+  {
+    "key": "merge.grunt-juvenile",
+    "ja": "イサキ（幼魚）",
+    "en": "Grunt (juvenile)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 59885,
+        "end": 59894,
+        "raw": "`イサキ（幼魚）`"
+      }
+    ]
+  },
+  {
+    "key": "merge.plush-cardinal-tetra",
+    "ja": "ぬいぐるみのカージナルテトラ",
+    "en": "Plush cardinal tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 60010,
+        "end": 60026,
+        "raw": "`ぬいぐるみのカージナルテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "merge.plush-discus-blue-diamond",
+    "ja": "ぬいぐるみのディスカス・青",
+    "en": "Plush discus, blue diamond",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 60291,
+        "end": 60306,
+        "raw": "`ぬいぐるみのディスカス・青`"
+      }
+    ]
+  },
+  {
+    "key": "merge.plush-discus-red-turquoise",
+    "ja": "ぬいぐるみのディスカス・赤",
+    "en": "Plush discus, red turquoise",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 60147,
+        "end": 60162,
+        "raw": "`ぬいぐるみのディスカス・赤`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2828",
+    "ja": "ふだんの速さ。ゆっくりの魚は尾を数回振っては体をまっすぐにして滑るのをくり返す",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 57261,
+        "end": 57302,
+        "raw": "`ふだんの速さ。ゆっくりの魚は尾を数回振っては体をまっすぐにして滑るのをくり返す`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2836",
+    "ja": "その魚のいちばん速い泳ぎ。頭から尾まで体全体を大きくうねらせ、ひれを畳む",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 57526,
+        "end": 57564,
+        "raw": "`その魚のいちばん速い泳ぎ。頭から尾まで体全体を大きくうねらせ、ひれを畳む`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2844",
+    "ja": "左右へゆっくり向きを変えながら泳ぐ。体が曲がる側へ弧になり、ひれを舵のように傾ける",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 57762,
+        "end": 57805,
+        "raw": "`左右へゆっくり向きを変えながら泳ぐ。体が曲がる側へ弧になり、ひれを舵のように傾ける`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2852",
+    "ja": "その場に止まって呼吸する。胸びれで漕ぎ、目がきょろきょろ動く（メバルは頭を上げ、タチウオは立ち泳ぎ）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 58015,
+        "end": 58067,
+        "raw": "`その場に止まって呼吸する。胸びれで漕ぎ、目がきょろきょろ動く（メバルは頭を上げ、タチウオは立ち泳ぎ）`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2860",
+    "ja": "4 秒に 1 回、口とえらぶたをいっぱいに開け、ひれを大きく広げてから体にぴったり畳む（動かせる範囲の見本）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 58325,
+        "end": 58381,
+        "raw": "`4 秒に 1 回、口とえらぶたをいっぱいに開け、ひれを大きく広げてから体にぴったり畳む（動かせる範囲の見本）`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2868",
+    "ja": "ルアーをくわえて小さく首を振る。首で曲げ、体も C 字にしなる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 58646,
+        "end": 58679,
+        "raw": "`ルアーをくわえて小さく首を振る。首で曲げ、体も C 字にしなる`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2876",
+    "ja": "針に掛かり、大きく首を振って粘る。ひれをいっぱいに広げる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 58893,
+        "end": 58923,
+        "raw": "`針に掛かり、大きく首を振って粘る。ひれをいっぱいに広げる`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2884",
+    "ja": "力が抜けて横に倒れ、尾をゆっくり小さく振る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 59109,
+        "end": 59132,
+        "raw": "`力が抜けて横に倒れ、尾をゆっくり小さく振る`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2892",
+    "ja": "抜き上げられて糸にぶら下がり、尾を振ってねじれる。えらと口を大きくあえがせ、目がこちらを見る",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 59316,
+        "end": 59364,
+        "raw": "`抜き上げられて糸にぶら下がり、尾を振ってねじれる。えらと口を大きくあえがせ、目がこちらを見る`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2900",
+    "ja": "床に横たわってピチピチ跳ねる。はじめは強く、だんだん弱く（2.4 秒ごとにくり返す）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 59592,
+        "end": 59636,
+        "raw": "`床に横たわってピチピチ跳ねる。はじめは強く、だんだん弱く（2.4 秒ごとにくり返す）`"
+      }
+    ]
+  },
+  {
+    "key": "merge.t2975",
+    "ja": "（前の組み立て版）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 61430,
+        "end": 61441,
+        "raw": "`（前の組み立て版）`"
+      }
+    ]
+  },
+  {
+    "key": "names.abeny",
+    "ja": "アベニーパファー",
+    "en": "Dwarf pufferfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 132403,
+        "end": 132413,
+        "raw": "`アベニーパファー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 44345,
+        "end": 44355,
+        "raw": "`アベニーパファー`"
+      }
+    ]
+  },
+  {
+    "key": "names.aigo",
+    "ja": "アイゴ",
+    "en": "Mottled spinefoot",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117224,
+        "end": 117229,
+        "raw": "`アイゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 14340,
+        "end": 14345,
+        "raw": "`アイゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ainame",
+    "ja": "アイナメ",
+    "en": "Fat greenling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 13244,
+        "end": 13250,
+        "raw": "`アイナメ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 823516,
+        "end": 823522,
+        "raw": "`アイナメ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ainame3d",
+    "ja": "アイナメ",
+    "en": "Fat greenling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 116352,
+        "end": 116358,
+        "raw": "`アイナメ`"
+      }
+    ]
+  },
+  {
+    "key": "names.air",
+    "ja": "泡（エアレーション）",
+    "en": "Air bubbles",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35278,
+        "end": 35290,
+        "raw": "`泡（エアレーション）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 59266,
+        "end": 59274,
+        "raw": "`空中で暴れる`"
+      }
+    ]
+  },
+  {
+    "key": "names.aji",
+    "ja": "マアジ",
+    "en": "Horse mackerel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144801,
+        "end": 144806,
+        "raw": "`マアジ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 624,
+        "end": 628,
+        "raw": "`アジ`"
+      }
+    ]
+  },
+  {
+    "key": "names.akaei",
+    "ja": "アカエイ",
+    "en": "Red stingray",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123320,
+        "end": 123326,
+        "raw": "`アカエイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 25415,
+        "end": 25421,
+        "raw": "`アカエイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.akahata",
+    "ja": "アカハタ",
+    "en": "Blacktip grouper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117579,
+        "end": 117585,
+        "raw": "`アカハタ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 14889,
+        "end": 14895,
+        "raw": "`アカハタ`"
+      }
+    ]
+  },
+  {
+    "key": "names.akahire",
+    "ja": "アカヒレ",
+    "en": "White cloud mountain minnow",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140924,
+        "end": 140930,
+        "raw": "`アカヒレ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 39340,
+        "end": 39346,
+        "raw": "`アカヒレ`"
+      }
+    ]
+  },
+  {
+    "key": "names.akanehanagoi",
+    "ja": "アカネハナゴイ",
+    "en": "Peach fairy basslet",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128950,
+        "end": 128959,
+        "raw": "`アカネハナゴイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 37065,
+        "end": 37074,
+        "raw": "`アカネハナゴイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.algae",
+    "ja": "コケ",
+    "en": "Algae",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35524,
+        "end": 35528,
+        "raw": "`コケ`"
+      }
+    ]
+  },
+  {
+    "key": "names.amadai",
+    "ja": "アマダイ",
+    "en": "Red tilefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119965,
+        "end": 119971,
+        "raw": "`アマダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 19625,
+        "end": 19631,
+        "raw": "`アマダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.amago",
+    "ja": "アマゴ",
+    "en": "Amago trout",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140236,
+        "end": 140241,
+        "raw": "`アマゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 35665,
+        "end": 35670,
+        "raw": "`アマゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.angelfish",
+    "ja": "エンゼルフィッシュ",
+    "en": "Freshwater angelfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139402,
+        "end": 139413,
+        "raw": "`エンゼルフィッシュ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 33185,
+        "end": 33196,
+        "raw": "`エンゼルフィッシュ`"
+      }
+    ]
+  },
+  {
+    "key": "names.anubias",
+    "ja": "アヌビアス・ナナ",
+    "en": "Anubias nana",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 84703,
+        "end": 84713,
+        "raw": "`アヌビアス・ナナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.aori",
+    "ja": "アオリイカ",
+    "en": "Bigfin reef squid",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 3503,
+        "end": 3510,
+        "raw": "`アオリイカ`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 154185,
+        "end": 154192,
+        "raw": "`アオリイカ`"
+      },
+      {
+        "file": "squid.js",
+        "start": 436,
+        "end": 443,
+        "raw": "`アオリイカ`"
+      }
+    ]
+  },
+  {
+    "key": "names.aori_adult",
+    "ja": "アオリイカ（大人）",
+    "en": "Bigfin reef squid, adult",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 147235,
+        "end": 147246,
+        "raw": "`アオリイカ（大人）`"
+      }
+    ]
+  },
+  {
+    "key": "names.aori_baby",
+    "ja": "アオリイカ（子ども）",
+    "en": "Bigfin reef squid, young",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 147099,
+        "end": 147111,
+        "raw": "`アオリイカ（子ども）`"
+      }
+    ]
+  },
+  {
+    "key": "names.apisto",
+    "ja": "アピストグラマ・カカトゥオイデス",
+    "en": "Cockatoo dwarf cichlid",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138719,
+        "end": 138737,
+        "raw": "`アピストグラマ・カカトゥオイデス`"
+      },
+      {
+        "file": "merge.js",
+        "start": 28160,
+        "end": 28178,
+        "raw": "`アピストグラマ・カカトゥオイデス`"
+      }
+    ]
+  },
+  {
+    "key": "names.asianarowana",
+    "ja": "アジアアロワナ（紅龍）",
+    "en": "Asian arowana, super red",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 125780,
+        "end": 125793,
+        "raw": "`アジアアロワナ（紅龍）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 30111,
+        "end": 30124,
+        "raw": "`アジアアロワナ（紅龍）`"
+      }
+    ]
+  },
+  {
+    "key": "names.attack",
+    "ja": "エギを抱く",
+    "en": "Grab the lure",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156289,
+        "end": 156296,
+        "raw": "`エギを抱く`"
+      }
+    ]
+  },
+  {
+    "key": "names.auto",
+    "ja": "おまかせ",
+    "en": "Auto",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165295,
+        "end": 165301,
+        "raw": "`おまかせ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ayu",
+    "ja": "鮎",
+    "en": "Ayu Sweetfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 8278,
+        "end": 8281,
+        "raw": "`鮎`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 675051,
+        "end": 675054,
+        "raw": "`鮎`"
+      }
+    ]
+  },
+  {
+    "key": "names.ayu3d",
+    "ja": "鮎",
+    "en": "Ayu sweetfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 136553,
+        "end": 136556,
+        "raw": "`鮎`"
+      }
+    ]
+  },
+  {
+    "key": "names.azumanishiki",
+    "ja": "東錦",
+    "en": "Azuma nishiki goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118084,
+        "end": 118088,
+        "raw": "`東錦`"
+      },
+      {
+        "file": "merge.js",
+        "start": 15725,
+        "end": 15729,
+        "raw": "`東錦`"
+      }
+    ]
+  },
+  {
+    "key": "names.b1",
+    "ja": "塔の岩",
+    "en": "Tower",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 1611,
+        "end": 1616,
+        "raw": "`塔の岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.b2",
+    "ja": "段の岩",
+    "en": "Ledges",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 1974,
+        "end": 1979,
+        "raw": "`段の岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.b3",
+    "ja": "割れた岩",
+    "en": "Split",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 2350,
+        "end": 2356,
+        "raw": "`割れた岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.b4",
+    "ja": "尾根の岩",
+    "en": "Ridge",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 2719,
+        "end": 2725,
+        "raw": "`尾根の岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.b5",
+    "ja": "溶岩の岩",
+    "en": "Lava",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 3092,
+        "end": 3098,
+        "raw": "`溶岩の岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.b6",
+    "ja": "溶岩石",
+    "en": "Lava rock",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 3508,
+        "end": 3513,
+        "raw": "`溶岩石`"
+      }
+    ]
+  },
+  {
+    "key": "names.b7",
+    "ja": "溶岩石 2",
+    "en": "Lava rock 2",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 3679,
+        "end": 3686,
+        "raw": "`溶岩石 2`"
+      }
+    ]
+  },
+  {
+    "key": "names.b8",
+    "ja": "黒い石",
+    "en": "Black stone",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 3855,
+        "end": 3860,
+        "raw": "`黒い石`"
+      }
+    ]
+  },
+  {
+    "key": "names.b9",
+    "ja": "黒い石 2",
+    "en": "Black stone 2",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 4029,
+        "end": 4036,
+        "raw": "`黒い石 2`"
+      }
+    ]
+  },
+  {
+    "key": "names.back",
+    "ja": "後ろへ",
+    "en": "Back up",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 326,
+        "end": 331,
+        "raw": "`後ろへ`"
+      }
+    ]
+  },
+  {
+    "key": "names.backward",
+    "ja": "後ろへ泳ぐ",
+    "en": "Swim backward",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155008,
+        "end": 155015,
+        "raw": "`後ろへ泳ぐ`"
+      }
+    ]
+  },
+  {
+    "key": "names.baratanago",
+    "ja": "タイリクバラタナゴ",
+    "en": "Rosy bitterling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138219,
+        "end": 138230,
+        "raw": "`タイリクバラタナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 17671,
+        "end": 17682,
+        "raw": "`タイリクバラタナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.betta",
+    "ja": "ベタ（ハーフムーン）",
+    "en": "Halfmoon betta",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139567,
+        "end": 139579,
+        "raw": "`ベタ（ハーフムーン）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 33470,
+        "end": 33482,
+        "raw": "`ベタ（ハーフムーン）`"
+      }
+    ]
+  },
+  {
+    "key": "names.bite",
+    "ja": "くわえて首を振る",
+    "en": "Bite & shake",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 58594,
+        "end": 58604,
+        "raw": "`くわえて首を振る`"
+      }
+    ]
+  },
+  {
+    "key": "names.blackbass",
+    "ja": "ブラックバス",
+    "en": "Largemouth bass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 10751,
+        "end": 10759,
+        "raw": "`ブラックバス`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 746627,
+        "end": 746643,
+        "raw": "`ブラックバス（オオクチバス）`"
+      }
+    ]
+  },
+  {
+    "key": "names.blackbass3d",
+    "ja": "ブラックバス",
+    "en": "Largemouth bass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 114670,
+        "end": 114678,
+        "raw": "`ブラックバス`"
+      }
+    ]
+  },
+  {
+    "key": "names.blackmolly",
+    "ja": "ブラックモーリー",
+    "en": "Black molly",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142761,
+        "end": 142771,
+        "raw": "`ブラックモーリー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 47103,
+        "end": 47113,
+        "raw": "`ブラックモーリー`"
+      }
+    ]
+  },
+  {
+    "key": "names.bluegill",
+    "ja": "ブルーギル",
+    "en": "Bluegill",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120806,
+        "end": 120813,
+        "raw": "`ブルーギル`"
+      },
+      {
+        "file": "merge.js",
+        "start": 21004,
+        "end": 21011,
+        "raw": "`ブルーギル`"
+      }
+    ]
+  },
+  {
+    "key": "names.bora",
+    "ja": "ボラ",
+    "en": "Flathead grey mullet",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122246,
+        "end": 122250,
+        "raw": "`ボラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 23724,
+        "end": 23728,
+        "raw": "`ボラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.both",
+    "ja": "左右に盛る",
+    "en": "Mound both sides",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181709,
+        "end": 181716,
+        "raw": "`左右に盛る`"
+      }
+    ]
+  },
+  {
+    "key": "names.brake",
+    "ja": "止まる（くり返す）",
+    "en": "Brake",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 276,
+        "end": 287,
+        "raw": "`止まる（くり返す）`"
+      }
+    ]
+  },
+  {
+    "key": "names.bristlenose",
+    "ja": "ブッシープレコ",
+    "en": "Bristlenose pleco",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126027,
+        "end": 126036,
+        "raw": "`ブッシープレコ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 30407,
+        "end": 30416,
+        "raw": "`ブッシープレコ`"
+      }
+    ]
+  },
+  {
+    "key": "names.budai",
+    "ja": "ブダイ",
+    "en": "Japanese parrotfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117728,
+        "end": 117733,
+        "raw": "`ブダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 15162,
+        "end": 15167,
+        "raw": "`ブダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.buri",
+    "ja": "ブリ",
+    "en": "Yellowtail",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146456,
+        "end": 146460,
+        "raw": "`ブリ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 2806,
+        "end": 2810,
+        "raw": "`ブリ`"
+      }
+    ]
+  },
+  {
+    "key": "names.bury",
+    "ja": "砂に潜る",
+    "en": "Bury in sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157859,
+        "end": 157865,
+        "raw": "`砂に潜る`"
+      }
+    ]
+  },
+  {
+    "key": "names.cardinal",
+    "ja": "カージナルテトラ",
+    "en": "Cardinal Tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 5513,
+        "end": 5523,
+        "raw": "`カージナルテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.center",
+    "ja": "真ん中に盛る",
+    "en": "Mound the center",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181836,
+        "end": 181844,
+        "raw": "`真ん中に盛る`"
+      }
+    ]
+  },
+  {
+    "key": "names.cherrybarb",
+    "ja": "チェリーバルブ",
+    "en": "Cherry barb",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140766,
+        "end": 140775,
+        "raw": "`チェリーバルブ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 39067,
+        "end": 39076,
+        "raw": "`チェリーバルブ`"
+      }
+    ]
+  },
+  {
+    "key": "names.chinanago",
+    "ja": "チンアナゴ",
+    "en": "Spotted garden eel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122991,
+        "end": 122998,
+        "raw": "`チンアナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 24858,
+        "end": 24865,
+        "raw": "`チンアナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.clownloach",
+    "ja": "クラウンローチ",
+    "en": "Clown loach",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 132638,
+        "end": 132647,
+        "raw": "`クラウンローチ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 45459,
+        "end": 45468,
+        "raw": "`クラウンローチ`"
+      }
+    ]
+  },
+  {
+    "key": "names.comet",
+    "ja": "コメット",
+    "en": "Comet goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 124329,
+        "end": 124335,
+        "raw": "`コメット`"
+      },
+      {
+        "file": "merge.js",
+        "start": 27054,
+        "end": 27060,
+        "raw": "`コメット`"
+      }
+    ]
+  },
+  {
+    "key": "names.congotetra",
+    "ja": "コンゴテトラ",
+    "en": "Congo tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139238,
+        "end": 139246,
+        "raw": "`コンゴテトラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 30963,
+        "end": 30971,
+        "raw": "`コンゴテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.coral_sand",
+    "ja": "サンゴ砂",
+    "en": "Coral sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 175493,
+        "end": 175499,
+        "raw": "`サンゴ砂`"
+      }
+    ]
+  },
+  {
+    "key": "names.crust",
+    "ja": "水あか",
+    "en": "Lime scale",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35767,
+        "end": 35772,
+        "raw": "`水あか`"
+      }
+    ]
+  },
+  {
+    "key": "names.crypt",
+    "ja": "クリプトコリネ",
+    "en": "Cryptocoryne",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 84329,
+        "end": 84338,
+        "raw": "`クリプトコリネ`"
+      }
+    ]
+  },
+  {
+    "key": "names.debasuzume",
+    "ja": "デバスズメダイ",
+    "en": "Blue green chromis",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 131861,
+        "end": 131870,
+        "raw": "`デバスズメダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 43501,
+        "end": 43510,
+        "raw": "`デバスズメダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.demekin",
+    "ja": "出目金",
+    "en": "Black telescope-eye goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126206,
+        "end": 126211,
+        "raw": "`出目金`"
+      },
+      {
+        "file": "merge.js",
+        "start": 31235,
+        "end": 31240,
+        "raw": "`出目金`"
+      }
+    ]
+  },
+  {
+    "key": "names.discus_blue",
+    "ja": "ディスカス（ブルーダイヤモンド）",
+    "en": "Discus, blue diamond",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144161,
+        "end": 144179,
+        "raw": "`ディスカス（ブルーダイヤモンド）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 5789,
+        "end": 5807,
+        "raw": "`ディスカス（ブルーダイヤモンド）`"
+      }
+    ]
+  },
+  {
+    "key": "names.discus_pigeon",
+    "ja": "ディスカス（ピジョンブラッド）",
+    "en": "Discus, pigeon blood",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140586,
+        "end": 140603,
+        "raw": "`ディスカス（ピジョンブラッド）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 38489,
+        "end": 38506,
+        "raw": "`ディスカス（ピジョンブラッド）`"
+      }
+    ]
+  },
+  {
+    "key": "names.discus_red",
+    "ja": "ディスカス（レッドメロン）",
+    "en": "Discus, red melon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144301,
+        "end": 144316,
+        "raw": "`ディスカス（レッドメロン）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 6085,
+        "end": 6100,
+        "raw": "`ディスカス（レッドメロン）`"
+      }
+    ]
+  },
+  {
+    "key": "names.discus_turq",
+    "ja": "ディスカス（レッドターコイズ）",
+    "en": "Discus, red turquoise",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144436,
+        "end": 144453,
+        "raw": "`ディスカス（レッドターコイズ）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 6374,
+        "end": 6391,
+        "raw": "`ディスカス（レッドターコイズ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.dojou",
+    "ja": "ドジョウ",
+    "en": "Oriental weatherfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 11300,
+        "end": 11306,
+        "raw": "`ドジョウ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 764312,
+        "end": 764318,
+        "raw": "`ドジョウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.dojou3d",
+    "ja": "ドジョウ",
+    "en": "Oriental weatherfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115066,
+        "end": 115072,
+        "raw": "`ドジョウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.donko",
+    "ja": "ドンコ",
+    "en": "Donko sleeper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128120,
+        "end": 128125,
+        "raw": "`ドンコ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 34856,
+        "end": 34861,
+        "raw": "`ドンコ`"
+      }
+    ]
+  },
+  {
+    "key": "names.drift",
+    "ja": "細かい粒",
+    "en": "Fine particles",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34474,
+        "end": 34480,
+        "raw": "`細かい粒`"
+      }
+    ]
+  },
+  {
+    "key": "names.dwarfgourami",
+    "ja": "ドワーフグラミー",
+    "en": "Dwarf gourami",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142594,
+        "end": 142604,
+        "raw": "`ドワーフグラミー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 46824,
+        "end": 46834,
+        "raw": "`ドワーフグラミー`"
+      }
+    ]
+  },
+  {
+    "key": "names.electricyellow",
+    "ja": "エレクトリックイエロー",
+    "en": "Electric yellow cichlid",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141612,
+        "end": 141625,
+        "raw": "`エレクトリックイエロー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 44620,
+        "end": 44633,
+        "raw": "`エレクトリックイエロー`"
+      }
+    ]
+  },
+  {
+    "key": "names.escape",
+    "ja": "逃げる（墨とジェット）",
+    "en": "Escape (ink and jet)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155490,
+        "end": 155503,
+        "raw": "`逃げる（墨とジェット）`"
+      }
+    ]
+  },
+  {
+    "key": "names.espei",
+    "ja": "ラスボラ・エスパエ",
+    "en": "Lambchop rasbora",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142418,
+        "end": 142429,
+        "raw": "`ラスボラ・エスパエ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 46548,
+        "end": 46559,
+        "raw": "`ラスボラ・エスパエ`"
+      }
+    ]
+  },
+  {
+    "key": "names.fast",
+    "ja": "速め",
+    "en": "Faster",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 231,
+        "end": 235,
+        "raw": "`速め`"
+      }
+    ]
+  },
+  {
+    "key": "names.fern",
+    "ja": "ミクロソリウム",
+    "en": "Java fern",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 84889,
+        "end": 84898,
+        "raw": "`ミクロソリウム`"
+      }
+    ]
+  },
+  {
+    "key": "names.flakes",
+    "ja": "流れるゴミ",
+    "en": "Drifting debris",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34668,
+        "end": 34675,
+        "raw": "`流れるゴミ`"
+      }
+    ]
+  },
+  {
+    "key": "names.flat",
+    "ja": "平ら",
+    "en": "Flat",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 180944,
+        "end": 180948,
+        "raw": "`平ら`"
+      },
+      {
+        "file": "pect-motions.js",
+        "start": 135,
+        "end": 142,
+        "raw": "`扇を水平に`"
+      }
+    ]
+  },
+  {
+    "key": "names.flee",
+    "ja": "逃げる",
+    "en": "Flee",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 473,
+        "end": 478,
+        "raw": "`逃げる`"
+      }
+    ]
+  },
+  {
+    "key": "names.flip",
+    "ja": "跳ねる",
+    "en": "Flip",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 166112,
+        "end": 166117,
+        "raw": "`跳ねる`"
+      }
+    ]
+  },
+  {
+    "key": "names.follow",
+    "ja": "エギを追う",
+    "en": "Follow the lure",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155775,
+        "end": 155782,
+        "raw": "`エギを追う`"
+      }
+    ]
+  },
+  {
+    "key": "names.forward",
+    "ja": "前へ泳ぐ",
+    "en": "Swim forward",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 154748,
+        "end": 154754,
+        "raw": "`前へ泳ぐ`"
+      }
+    ]
+  },
+  {
+    "key": "names.fresh",
+    "ja": "淡水魚",
+    "en": "Freshwater",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148160,
+        "end": 148165,
+        "raw": "`淡水魚`"
+      }
+    ]
+  },
+  {
+    "key": "names.fueyakko",
+    "ja": "フエヤッコダイ",
+    "en": "Forcepsfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 132043,
+        "end": 132052,
+        "raw": "`フエヤッコダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 43783,
+        "end": 43792,
+        "raw": "`フエヤッコダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.gamingchinanago",
+    "ja": "ゲーミングチンアナゴ",
+    "en": "Gaming garden eel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122439,
+        "end": 122451,
+        "raw": "`ゲーミングチンアナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 23996,
+        "end": 24008,
+        "raw": "`ゲーミングチンアナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.gar",
+    "ja": "アリゲーターガー",
+    "en": "Alligator gar",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118747,
+        "end": 118757,
+        "raw": "`アリゲーターガー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 17114,
+        "end": 17124,
+        "raw": "`アリゲーターガー`"
+      }
+    ]
+  },
+  {
+    "key": "names.garra",
+    "ja": "ドクターフィッシュ",
+    "en": "Doctor fish (Garra rufa)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138024,
+        "end": 138035,
+        "raw": "`ドクターフィッシュ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 17387,
+        "end": 17398,
+        "raw": "`ドクターフィッシュ`"
+      }
+    ]
+  },
+  {
+    "key": "names.gentle",
+    "ja": "ゆるやかに上がる",
+    "en": "Gentle rise",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181063,
+        "end": 181073,
+        "raw": "`ゆるやかに上がる`"
+      }
+    ]
+  },
+  {
+    "key": "names.germanram",
+    "ja": "ジャーマン・ブルー・ラム",
+    "en": "German blue ram",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141791,
+        "end": 141805,
+        "raw": "`ジャーマン・ブルー・ラム`"
+      },
+      {
+        "file": "merge.js",
+        "start": 44915,
+        "end": 44929,
+        "raw": "`ジャーマン・ブルー・ラム`"
+      }
+    ]
+  },
+  {
+    "key": "names.ginbuna",
+    "ja": "ギンブナ",
+    "en": "Silver crucian carp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 9929,
+        "end": 9935,
+        "raw": "`ギンブナ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 722013,
+        "end": 722019,
+        "raw": "`ギンブナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ginbuna3d",
+    "ja": "ギンブナ",
+    "en": "Silver crucian carp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 114046,
+        "end": 114052,
+        "raw": "`ギンブナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.glowlight",
+    "ja": "グローライトテトラ",
+    "en": "Glowlight tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142924,
+        "end": 142935,
+        "raw": "`グローライトテトラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 47378,
+        "end": 47389,
+        "raw": "`グローライトテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.gonzui",
+    "ja": "ゴンズイ",
+    "en": "Striped eel catfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118242,
+        "end": 118248,
+        "raw": "`ゴンズイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 16009,
+        "end": 16015,
+        "raw": "`ゴンズイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.grains",
+    "ja": "舞い上がる砂",
+    "en": "Swirling sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34866,
+        "end": 34874,
+        "raw": "`舞い上がる砂`"
+      }
+    ]
+  },
+  {
+    "key": "names.graze",
+    "ja": "食べる",
+    "en": "Graze",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165511,
+        "end": 165516,
+        "raw": "`食べる`"
+      }
+    ]
+  },
+  {
+    "key": "names.guppy",
+    "ja": "グッピー",
+    "en": "Fancy guppy",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139726,
+        "end": 139732,
+        "raw": "`グッピー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 33744,
+        "end": 33750,
+        "raw": "`グッピー`"
+      }
+    ]
+  },
+  {
+    "key": "names.hair",
+    "ja": "ショートヘアーグラス",
+    "en": "Dwarf hairgrass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 82658,
+        "end": 82670,
+        "raw": "`ショートヘアーグラス`"
+      }
+    ]
+  },
+  {
+    "key": "names.hakofugu",
+    "ja": "ハコフグ",
+    "en": "Japanese boxfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123173,
+        "end": 123179,
+        "raw": "`ハコフグ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 25139,
+        "end": 25145,
+        "raw": "`ハコフグ`"
+      }
+    ]
+  },
+  {
+    "key": "names.harisenbon",
+    "ja": "ハリセンボン",
+    "en": "Long-spine porcupinefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126740,
+        "end": 126748,
+        "raw": "`ハリセンボン`"
+      },
+      {
+        "file": "merge.js",
+        "start": 32068,
+        "end": 32076,
+        "raw": "`ハリセンボン`"
+      }
+    ]
+  },
+  {
+    "key": "names.hatahata",
+    "ja": "ハタハタ",
+    "en": "Japanese sandfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121631,
+        "end": 121637,
+        "raw": "`ハタハタ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 22632,
+        "end": 22638,
+        "raw": "`ハタハタ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hatatate",
+    "ja": "ハタタテハゼ",
+    "en": "Fire goby",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 131685,
+        "end": 131693,
+        "raw": "`ハタタテハゼ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 43235,
+        "end": 43243,
+        "raw": "`ハタタテハゼ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hatchet",
+    "ja": "マーブルハチェット",
+    "en": "Marbled hatchetfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138552,
+        "end": 138563,
+        "raw": "`マーブルハチェット`"
+      },
+      {
+        "file": "merge.js",
+        "start": 27879,
+        "end": 27890,
+        "raw": "`マーブルハチェット`"
+      }
+    ]
+  },
+  {
+    "key": "names.hc",
+    "ja": "キューバパールグラス",
+    "en": "Cuba pearl grass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 82834,
+        "end": 82846,
+        "raw": "`キューバパールグラス`"
+      }
+    ]
+  },
+  {
+    "key": "names.herabuna",
+    "ja": "ヘラブナ",
+    "en": "Japanese white crucian carp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118924,
+        "end": 118930,
+        "raw": "`ヘラブナ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 17953,
+        "end": 17959,
+        "raw": "`ヘラブナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hiramasa",
+    "ja": "ヒラマサ",
+    "en": "Kingfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146533,
+        "end": 146539,
+        "raw": "`ヒラマサ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 3070,
+        "end": 3076,
+        "raw": "`ヒラマサ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hirame",
+    "ja": "ヒラメ",
+    "en": "Japanese flounder",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123657,
+        "end": 123662,
+        "raw": "`ヒラメ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 25960,
+        "end": 25965,
+        "raw": "`ヒラメ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hokke",
+    "ja": "ホッケ",
+    "en": "Arabesque greenling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130641,
+        "end": 130646,
+        "raw": "`ホッケ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 41573,
+        "end": 41578,
+        "raw": "`ホッケ`"
+      }
+    ]
+  },
+  {
+    "key": "names.honsomewake",
+    "ja": "ホンソメワケベラ",
+    "en": "Bluestreak cleaner wrasse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 129325,
+        "end": 129335,
+        "raw": "`ホンソメワケベラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 37627,
+        "end": 37637,
+        "raw": "`ホンソメワケベラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hooked",
+    "ja": "掛かった",
+    "en": "Hooked",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156586,
+        "end": 156592,
+        "raw": "`掛かった`"
+      },
+      {
+        "file": "merge.js",
+        "start": 58842,
+        "end": 58851,
+        "raw": "`掛かって暴れる`"
+      }
+    ]
+  },
+  {
+    "key": "names.houbou",
+    "ja": "ホウボウ",
+    "en": "Red gurnard",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 124864,
+        "end": 124870,
+        "raw": "`ホウボウ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 28729,
+        "end": 28735,
+        "raw": "`ホウボウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.hover",
+    "ja": "ホバリング",
+    "en": "Hover",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 154457,
+        "end": 154464,
+        "raw": "`ホバリング`"
+      },
+      {
+        "file": "merge.js",
+        "start": 57975,
+        "end": 57980,
+        "raw": "`止まる`"
+      },
+      {
+        "file": "pect-motions.js",
+        "start": 92,
+        "end": 96,
+        "raw": "`浮く`"
+      }
+    ]
+  },
+  {
+    "key": "names.hygro",
+    "ja": "ハイグロフィラ",
+    "en": "Hygrophila",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 84142,
+        "end": 84151,
+        "raw": "`ハイグロフィラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ikanago",
+    "ja": "イカナゴ",
+    "en": "Japanese sand lance",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120120,
+        "end": 120126,
+        "raw": "`イカナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 19893,
+        "end": 19899,
+        "raw": "`イカナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.isaki",
+    "ja": "イサキ",
+    "en": "Chicken grunt",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145465,
+        "end": 145470,
+        "raw": "`イサキ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 4420,
+        "end": 4425,
+        "raw": "`イサキ`"
+      }
+    ]
+  },
+  {
+    "key": "names.isaki_young",
+    "ja": "イサキ（幼魚）",
+    "en": "Grunt (juvenile)",
+    "kind": "named",
+    "sites": [],
+    "from": "kit/manifest.json"
+  },
+  {
+    "key": "names.ishidai",
+    "ja": "イシダイ",
+    "en": "Barred knifejaw",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 12690,
+        "end": 12696,
+        "raw": "`イシダイ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 806476,
+        "end": 806482,
+        "raw": "`イシダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ishidai3d",
+    "ja": "イシダイ",
+    "en": "Barred knifejaw",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115963,
+        "end": 115969,
+        "raw": "`イシダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ishigakidai",
+    "ja": "イシガキダイ",
+    "en": "Spotted knifejaw",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130804,
+        "end": 130812,
+        "raw": "`イシガキダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 41849,
+        "end": 41857,
+        "raw": "`イシガキダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.itou",
+    "ja": "イトウ",
+    "en": "Sakhalin taimen",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138395,
+        "end": 138400,
+        "raw": "`イトウ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 21274,
+        "end": 21279,
+        "raw": "`イトウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.itoyori",
+    "ja": "イトヨリダイ",
+    "en": "Golden threadfin bream",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119761,
+        "end": 119769,
+        "raw": "`イトヨリダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 19341,
+        "end": 19349,
+        "raw": "`イトヨリダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.iwana",
+    "ja": "イワナ",
+    "en": "White-spotted char",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141436,
+        "end": 141441,
+        "raw": "`イワナ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 41297,
+        "end": 41302,
+        "raw": "`イワナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.k1",
+    "ja": "風山石 1",
+    "en": "Fuzan stone 1",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 4209,
+        "end": 4216,
+        "raw": "`風山石 1`"
+      }
+    ]
+  },
+  {
+    "key": "names.k2",
+    "ja": "風山石 2",
+    "en": "Fuzan stone 2",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 4430,
+        "end": 4437,
+        "raw": "`風山石 2`"
+      }
+    ]
+  },
+  {
+    "key": "names.k3",
+    "ja": "風山石 3",
+    "en": "Fuzan stone 3",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 4652,
+        "end": 4659,
+        "raw": "`風山石 3`"
+      }
+    ]
+  },
+  {
+    "key": "names.k4",
+    "ja": "風山石 4",
+    "en": "Fuzan stone 4",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 4874,
+        "end": 4881,
+        "raw": "`風山石 4`"
+      }
+    ]
+  },
+  {
+    "key": "names.k5",
+    "ja": "風山石 5",
+    "en": "Fuzan stone 5",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 5096,
+        "end": 5103,
+        "raw": "`風山石 5`"
+      }
+    ]
+  },
+  {
+    "key": "names.kagokakidai",
+    "ja": "カゴカキダイ",
+    "en": "Stripey",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119097,
+        "end": 119105,
+        "raw": "`カゴカキダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 18240,
+        "end": 18248,
+        "raw": "`カゴカキダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kakurekumanomi",
+    "ja": "カクレクマノミ",
+    "en": "Ocellaris clownfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117071,
+        "end": 117080,
+        "raw": "`カクレクマノミ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 14053,
+        "end": 14062,
+        "raw": "`カクレクマノミ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kamasu",
+    "ja": "カマス",
+    "en": "Barracuda",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145562,
+        "end": 145567,
+        "raw": "`カマス`"
+      },
+      {
+        "file": "merge.js",
+        "start": 2542,
+        "end": 2547,
+        "raw": "`カマス`"
+      }
+    ]
+  },
+  {
+    "key": "names.kamatsuka",
+    "ja": "カマツカ",
+    "en": "Kamatsuka gudgeon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 127902,
+        "end": 127908,
+        "raw": "`カマツカ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 34580,
+        "end": 34586,
+        "raw": "`カマツカ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kamuruchi",
+    "ja": "カムルチー（ライギョ）",
+    "en": "Northern snakehead",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 127478,
+        "end": 127491,
+        "raw": "`カムルチー（ライギョ）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 34010,
+        "end": 34023,
+        "raw": "`カムルチー（ライギョ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.kanpachi",
+    "ja": "カンパチ",
+    "en": "Greater amberjack",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133686,
+        "end": 133692,
+        "raw": "`カンパチ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 49051,
+        "end": 49057,
+        "raw": "`カンパチ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kasago",
+    "ja": "カサゴ",
+    "en": "Scorpionfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145370,
+        "end": 145375,
+        "raw": "`カサゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 1159,
+        "end": 1164,
+        "raw": "`カサゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.katakuchi",
+    "ja": "カタクチイワシ",
+    "en": "Anchovy",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144903,
+        "end": 144912,
+        "raw": "`カタクチイワシ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 7239,
+        "end": 7248,
+        "raw": "`カタクチイワシ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 154462,
+        "end": 154471,
+        "raw": "`カタクチイワシ`"
+      }
+    ]
+  },
+  {
+    "key": "names.katsuo",
+    "ja": "カツオ",
+    "en": "Skipjack tuna",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 13785,
+        "end": 13790,
+        "raw": "`カツオ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 840785,
+        "end": 840790,
+        "raw": "`カツオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.katsuo3d",
+    "ja": "カツオ",
+    "en": "Skipjack tuna",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 116655,
+        "end": 116660,
+        "raw": "`カツオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kawahagi",
+    "ja": "カワハギ",
+    "en": "Thread-sail filefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 12410,
+        "end": 12416,
+        "raw": "`カワハギ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 797608,
+        "end": 797614,
+        "raw": "`カワハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kawahagi3d",
+    "ja": "カワハギ",
+    "en": "Thread-sail filefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115803,
+        "end": 115809,
+        "raw": "`カワハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kawamutsu",
+    "ja": "カワムツ",
+    "en": "Dark chub",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139903,
+        "end": 139909,
+        "raw": "`カワムツ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 35123,
+        "end": 35129,
+        "raw": "`カワムツ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kibinago",
+    "ja": "キビナゴ",
+    "en": "Silver-stripe round herring",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 11577,
+        "end": 11583,
+        "raw": "`キビナゴ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 772140,
+        "end": 772146,
+        "raw": "`キビナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kibinago3d",
+    "ja": "キビナゴ",
+    "en": "Silver-stripe round herring",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115233,
+        "end": 115239,
+        "raw": "`キビナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kihada",
+    "ja": "キハダ",
+    "en": "Yellowfin tuna",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146740,
+        "end": 146745,
+        "raw": "`キハダ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 4148,
+        "end": 4153,
+        "raw": "`キハダ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kiirohagi",
+    "ja": "キイロハギ",
+    "en": "Yellow tang",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 134243,
+        "end": 134250,
+        "raw": "`キイロハギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 49900,
+        "end": 49907,
+        "raw": "`キイロハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kijihata",
+    "ja": "キジハタ",
+    "en": "Red-spotted grouper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 12965,
+        "end": 12971,
+        "raw": "`キジハタ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 814773,
+        "end": 814784,
+        "raw": "`キジハタ（アコウ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.kijihata3d",
+    "ja": "キジハタ（アコウ）",
+    "en": "Red-spotted grouper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 116155,
+        "end": 116166,
+        "raw": "`キジハタ（アコウ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.kinki",
+    "ja": "キンキ（キチジ）",
+    "en": "Broadbanded thornyhead",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119597,
+        "end": 119607,
+        "raw": "`キンキ（キチジ）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 19061,
+        "end": 19071,
+        "raw": "`キンキ（キチジ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.kinmedai",
+    "ja": "キンメダイ",
+    "en": "Splendid alfonsino",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133212,
+        "end": 133219,
+        "raw": "`キンメダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 48219,
+        "end": 48226,
+        "raw": "`キンメダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kobudai",
+    "ja": "コブダイ",
+    "en": "Asian sheepshead wrasse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 125011,
+        "end": 125017,
+        "raw": "`コブダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 28995,
+        "end": 29001,
+        "raw": "`コブダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.koi_kohaku",
+    "ja": "錦鯉（紅白）",
+    "en": "Nishikigoi koi, Kohaku",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133046,
+        "end": 133054,
+        "raw": "`錦鯉（紅白）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 47657,
+        "end": 47665,
+        "raw": "`錦鯉（紅白）`"
+      }
+    ]
+  },
+  {
+    "key": "names.koi_ogon",
+    "ja": "錦鯉（黄金）",
+    "en": "Koi, Yamabuki Ogon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 129932,
+        "end": 129940,
+        "raw": "`錦鯉（黄金）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 40174,
+        "end": 40182,
+        "raw": "`錦鯉（黄金）`"
+      }
+    ]
+  },
+  {
+    "key": "names.koi_showa",
+    "ja": "錦鯉（昭和三色）",
+    "en": "Koi, Showa Sanshoku",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130114,
+        "end": 130124,
+        "raw": "`錦鯉（昭和三色）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 40455,
+        "end": 40465,
+        "raw": "`錦鯉（昭和三色）`"
+      }
+    ]
+  },
+  {
+    "key": "names.konoshiro",
+    "ja": "コノシロ",
+    "en": "Dotted gizzard shad",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121796,
+        "end": 121802,
+        "raw": "`コノシロ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 22906,
+        "end": 22912,
+        "raw": "`コノシロ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kouika",
+    "ja": "コウイカ",
+    "en": "Golden cuttlefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 4654,
+        "end": 4660,
+        "raw": "`コウイカ`"
+      },
+      {
+        "file": "entry-gallery.js",
+        "start": 154314,
+        "end": 154320,
+        "raw": "`コウイカ`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 147365,
+        "end": 147371,
+        "raw": "`コウイカ`"
+      },
+      {
+        "file": "squid.js",
+        "start": 1582,
+        "end": 1588,
+        "raw": "`コウイカ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kuchibuto",
+    "ja": "口太グレ",
+    "en": "Opaleye",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145961,
+        "end": 145967,
+        "raw": "`口太グレ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 4970,
+        "end": 4976,
+        "raw": "`口太グレ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kue",
+    "ja": "クエ",
+    "en": "Longtooth grouper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130953,
+        "end": 130957,
+        "raw": "`クエ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 42131,
+        "end": 42135,
+        "raw": "`クエ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kurodai",
+    "ja": "クロダイ",
+    "en": "Black sea bream",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145656,
+        "end": 145662,
+        "raw": "`クロダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 3606,
+        "end": 3612,
+        "raw": "`クロダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kuromaguro",
+    "ja": "クロマグロ",
+    "en": "Pacific bluefin tuna",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133527,
+        "end": 133534,
+        "raw": "`クロマグロ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 48768,
+        "end": 48775,
+        "raw": "`クロマグロ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kuromutsu",
+    "ja": "クロムツ",
+    "en": "Japanese bluefish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 113867,
+        "end": 113873,
+        "raw": "`クロムツ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 7999,
+        "end": 8005,
+        "raw": "`クロムツ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kusafugu",
+    "ja": "クサフグ",
+    "en": "Grass puffer",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121121,
+        "end": 121127,
+        "raw": "`クサフグ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 21816,
+        "end": 21822,
+        "raw": "`クサフグ`"
+      }
+    ]
+  },
+  {
+    "key": "names.kyusen",
+    "ja": "キュウセン",
+    "en": "Multicolorfin rainbowfish wrasse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128596,
+        "end": 128603,
+        "raw": "`キュウセン`"
+      },
+      {
+        "file": "merge.js",
+        "start": 36499,
+        "end": 36506,
+        "raw": "`キュウセン`"
+      }
+    ]
+  },
+  {
+    "key": "names.landed",
+    "ja": "陸に置いた",
+    "en": "On the pier",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157318,
+        "end": 157325,
+        "raw": "`陸に置いた`"
+      },
+      {
+        "file": "merge.js",
+        "start": 59547,
+        "end": 59554,
+        "raw": "`床で跳ねる`"
+      }
+    ]
+  },
+  {
+    "key": "names.leaves",
+    "ja": "落ち葉",
+    "en": "Catappa leaves",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 84518,
+        "end": 84523,
+        "raw": "`落ち葉`"
+      }
+    ]
+  },
+  {
+    "key": "names.left",
+    "ja": "左に盛る",
+    "en": "Mound the left",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181963,
+        "end": 181969,
+        "raw": "`左に盛る`"
+      }
+    ]
+  },
+  {
+    "key": "names.lifted",
+    "ja": "吊り上げた（水の外）",
+    "en": "Lifted out",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157044,
+        "end": 157056,
+        "raw": "`吊り上げた（水の外）`"
+      }
+    ]
+  },
+  {
+    "key": "names.litter",
+    "ja": "ふん・うろこ",
+    "en": "Droppings & scales",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36797,
+        "end": 36805,
+        "raw": "`ふん・うろこ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ludwigia",
+    "ja": "ルドウィジア・ルビン",
+    "en": "Ludwigia rubin",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 83948,
+        "end": 83960,
+        "raw": "`ルドウィジア・ルビン`"
+      }
+    ]
+  },
+  {
+    "key": "names.maanago",
+    "ja": "マアナゴ",
+    "en": "Whitespotted conger",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123811,
+        "end": 123817,
+        "raw": "`マアナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 26233,
+        "end": 26239,
+        "raw": "`マアナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.madai",
+    "ja": "マダイ",
+    "en": "Red sea bream",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145754,
+        "end": 145759,
+        "raw": "`マダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 3881,
+        "end": 3886,
+        "raw": "`マダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.madara",
+    "ja": "マダラ",
+    "en": "Pacific cod",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122106,
+        "end": 122111,
+        "raw": "`マダラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 23456,
+        "end": 23461,
+        "raw": "`マダラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.magochi",
+    "ja": "マゴチ",
+    "en": "Flathead",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146152,
+        "end": 146157,
+        "raw": "`マゴチ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 3338,
+        "end": 3343,
+        "raw": "`マゴチ`"
+      }
+    ]
+  },
+  {
+    "key": "names.magoi",
+    "ja": "コイ（真鯉）",
+    "en": "Common carp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120969,
+        "end": 120977,
+        "raw": "`コイ（真鯉）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 21546,
+        "end": 21554,
+        "raw": "`コイ（真鯉）`"
+      }
+    ]
+  },
+  {
+    "key": "names.mahata",
+    "ja": "マハタ",
+    "en": "Sevenband grouper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128766,
+        "end": 128771,
+        "raw": "`マハタ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 36790,
+        "end": 36795,
+        "raw": "`マハタ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mahaze",
+    "ja": "マハゼ",
+    "en": "Yellowfin goby",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 11863,
+        "end": 11868,
+        "raw": "`マハゼ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 780135,
+        "end": 780140,
+        "raw": "`マハゼ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mahaze3d",
+    "ja": "マハゼ",
+    "en": "Yellowfin goby",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115445,
+        "end": 115450,
+        "raw": "`マハゼ`"
+      }
+    ]
+  },
+  {
+    "key": "names.maiwashi",
+    "ja": "マイワシ",
+    "en": "Japanese Sardine",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 7444,
+        "end": 7450,
+        "raw": "`マイワシ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 160407,
+        "end": 160413,
+        "raw": "`マイワシ`"
+      }
+    ]
+  },
+  {
+    "key": "names.maiwashi3d",
+    "ja": "マイワシ",
+    "en": "Japanese sardine",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 113285,
+        "end": 113291,
+        "raw": "`マイワシ`"
+      }
+    ]
+  },
+  {
+    "key": "names.makogarei",
+    "ja": "マコガレイ",
+    "en": "Marbled flounder",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123504,
+        "end": 123511,
+        "raw": "`マコガレイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 25682,
+        "end": 25689,
+        "raw": "`マコガレイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.managatsuo",
+    "ja": "マナガツオ",
+    "en": "Japanese silver pomfret",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117890,
+        "end": 117897,
+        "raw": "`マナガツオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 15438,
+        "end": 15445,
+        "raw": "`マナガツオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mandarin",
+    "ja": "ニシキテグリ",
+    "en": "Mandarinfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 125397,
+        "end": 125405,
+        "raw": "`ニシキテグリ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 29555,
+        "end": 29563,
+        "raw": "`ニシキテグリ`"
+      }
+    ]
+  },
+  {
+    "key": "names.marine",
+    "ja": "海水魚",
+    "en": "Marine",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148069,
+        "end": 148074,
+        "raw": "`海水魚`"
+      }
+    ]
+  },
+  {
+    "key": "names.matoudai",
+    "ja": "マトウダイ",
+    "en": "John Dory",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119408,
+        "end": 119415,
+        "raw": "`マトウダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 18791,
+        "end": 18798,
+        "raw": "`マトウダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mebaru",
+    "ja": "メバル",
+    "en": "Rockfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145295,
+        "end": 145300,
+        "raw": "`メバル`"
+      },
+      {
+        "file": "merge.js",
+        "start": 890,
+        "end": 895,
+        "raw": "`メバル`"
+      }
+    ]
+  },
+  {
+    "key": "names.medaka",
+    "ja": "メダカ",
+    "en": "Himedaka",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 8835,
+        "end": 8840,
+        "raw": "`メダカ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 690267,
+        "end": 690278,
+        "raw": "`メダカ（ヒメダカ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.medaka3d",
+    "ja": "メダカ（ヒメダカ）",
+    "en": "Himedaka",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 136703,
+        "end": 136714,
+        "raw": "`メダカ（ヒメダカ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.minokasago",
+    "ja": "ミノカサゴ",
+    "en": "Lionfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126934,
+        "end": 126941,
+        "raw": "`ミノカサゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 32356,
+        "end": 32363,
+        "raw": "`ミノカサゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mist",
+    "ja": "結露（曇り）",
+    "en": "Condensation",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36378,
+        "end": 36386,
+        "raw": "`結露（曇り）`"
+      }
+    ]
+  },
+  {
+    "key": "names.miyuki",
+    "ja": "幹之（みゆき）メダカ",
+    "en": "Miyuki medaka",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137867,
+        "end": 137879,
+        "raw": "`幹之（みゆき）メダカ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 16840,
+        "end": 16852,
+        "raw": "`幹之（みゆき）メダカ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mongara",
+    "ja": "モンガラカワハギ",
+    "en": "Clown triggerfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 131457,
+        "end": 131467,
+        "raw": "`モンガラカワハギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 42954,
+        "end": 42964,
+        "raw": "`モンガラカワハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.montecarlo",
+    "ja": "ニューラージパールグラス",
+    "en": "Monte Carlo",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 83019,
+        "end": 83033,
+        "raw": "`ニューラージパールグラス`"
+      }
+    ]
+  },
+  {
+    "key": "names.moss",
+    "ja": "ウィローモス",
+    "en": "Willow moss",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 85071,
+        "end": 85079,
+        "raw": "`ウィローモス`"
+      }
+    ]
+  },
+  {
+    "key": "names.motsugo",
+    "ja": "モツゴ",
+    "en": "Topmouth gudgeon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 9098,
+        "end": 9103,
+        "raw": "`モツゴ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 698168,
+        "end": 698173,
+        "raw": "`モツゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.motsugo3d",
+    "ja": "モツゴ",
+    "en": "Topmouth gudgeon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 136859,
+        "end": 136864,
+        "raw": "`モツゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.mulm",
+    "ja": "砂の汚れ",
+    "en": "Dirty sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 36590,
+        "end": 36596,
+        "raw": "`砂の汚れ`"
+      }
+    ]
+  },
+  {
+    "key": "names.murk",
+    "ja": "濁り",
+    "en": "Murky water",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35060,
+        "end": 35064,
+        "raw": "`濁り`"
+      }
+    ]
+  },
+  {
+    "key": "names.namazu",
+    "ja": "ナマズ",
+    "en": "Japanese catfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 11027,
+        "end": 11032,
+        "raw": "`ナマズ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 755450,
+        "end": 755455,
+        "raw": "`ナマズ`"
+      }
+    ]
+  },
+  {
+    "key": "names.namazu3d",
+    "ja": "ナマズ",
+    "en": "Japanese catfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 114892,
+        "end": 114897,
+        "raw": "`ナマズ`"
+      }
+    ]
+  },
+  {
+    "key": "names.nanyouhagi",
+    "ja": "ナンヨウハギ",
+    "en": "Palette surgeonfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 134418,
+        "end": 134426,
+        "raw": "`ナンヨウハギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 50171,
+        "end": 50179,
+        "raw": "`ナンヨウハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.napoleon",
+    "ja": "メガネモチノウオ",
+    "en": "Humphead wrasse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 131279,
+        "end": 131289,
+        "raw": "`メガネモチノウオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 42674,
+        "end": 42684,
+        "raw": "`メガネモチノウオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.nenbutsu",
+    "ja": "ネンブツダイ",
+    "en": "Half-lined cardinalfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128434,
+        "end": 128442,
+        "raw": "`ネンブツダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 36214,
+        "end": 36222,
+        "raw": "`ネンブツダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.neonrainbow",
+    "ja": "ネオンドワーフレインボー",
+    "en": "Neon dwarf rainbowfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140397,
+        "end": 140411,
+        "raw": "`ネオンドワーフレインボー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 38198,
+        "end": 38212,
+        "raw": "`ネオンドワーフレインボー`"
+      }
+    ]
+  },
+  {
+    "key": "names.neontetra",
+    "ja": "ネオンテトラ",
+    "en": "Neon tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 50738,
+        "end": 50746,
+        "raw": "`ネオンテトラ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 849790,
+        "end": 849798,
+        "raw": "`ネオンテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.neontetra3d",
+    "ja": "ネオンテトラ",
+    "en": "Neon tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137387,
+        "end": 137395,
+        "raw": "`ネオンテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.net",
+    "ja": "水面の光の網目",
+    "en": "Surface light pattern",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 34202,
+        "end": 34211,
+        "raw": "`水面の光の網目`"
+      }
+    ]
+  },
+  {
+    "key": "names.nijimasu",
+    "ja": "ニジマス",
+    "en": "Rainbow trout",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 143108,
+        "end": 143114,
+        "raw": "`ニジマス`"
+      },
+      {
+        "file": "merge.js",
+        "start": 47944,
+        "end": 47950,
+        "raw": "`ニジマス`"
+      }
+    ]
+  },
+  {
+    "key": "names.nishikianago",
+    "ja": "ニシキアナゴ",
+    "en": "Splendid garden eel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122632,
+        "end": 122640,
+        "raw": "`ニシキアナゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 24287,
+        "end": 24295,
+        "raw": "`ニシキアナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.nishikigoi",
+    "ja": "錦鯉",
+    "en": "Nishikigoi Koi (Taisho Sanshoku)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 8543,
+        "end": 8547,
+        "raw": "`錦鯉`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 682461,
+        "end": 682465,
+        "raw": "`錦鯉`"
+      }
+    ]
+  },
+  {
+    "key": "names.nishikigoi3d",
+    "ja": "錦鯉（大正三色）",
+    "en": "Koi, Taisho Sanshoku",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 113470,
+        "end": 113480,
+        "raw": "`錦鯉（大正三色）`"
+      }
+    ]
+  },
+  {
+    "key": "names.nishin",
+    "ja": "ニシン",
+    "en": "Pacific herring",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121957,
+        "end": 121962,
+        "raw": "`ニシン`"
+      },
+      {
+        "file": "merge.js",
+        "start": 23185,
+        "end": 23190,
+        "raw": "`ニシン`"
+      }
+    ]
+  },
+  {
+    "key": "names.nodoguro",
+    "ja": "ノドグロ",
+    "en": "Blackthroat Seaperch",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 7718,
+        "end": 7724,
+        "raw": "`ノドグロ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 666899,
+        "end": 666905,
+        "raw": "`ノドグロ`"
+      }
+    ]
+  },
+  {
+    "key": "names.nodoguro3d",
+    "ja": "ノドグロ",
+    "en": "Blackthroat seaperch",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 113670,
+        "end": 113676,
+        "raw": "`ノドグロ`"
+      }
+    ]
+  },
+  {
+    "key": "names.none",
+    "ja": "なし",
+    "en": "None",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181643,
+        "end": 181647,
+        "raw": "`なし`"
+      }
+    ]
+  },
+  {
+    "key": "names.oikawa_f",
+    "ja": "オイカワ（メス）",
+    "en": "Pale chub, female",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144698,
+        "end": 144708,
+        "raw": "`オイカワ（メス）`"
+      }
+    ]
+  },
+  {
+    "key": "names.oikawa_female",
+    "ja": "オイカワ（メス）",
+    "en": "Pale Chub (female)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 6955,
+        "end": 6965,
+        "raw": "`オイカワ（メス）`"
+      }
+    ]
+  },
+  {
+    "key": "names.oikawa_m",
+    "ja": "オイカワ（オス・婚姻色）",
+    "en": "Pale chub, male",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144571,
+        "end": 144585,
+        "raw": "`オイカワ（オス・婚姻色）`"
+      }
+    ]
+  },
+  {
+    "key": "names.oikawa_male",
+    "ja": "オイカワ（オス・婚姻色）",
+    "en": "Pale Chub (male)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 6670,
+        "end": 6684,
+        "raw": "`オイカワ（オス・婚姻色）`"
+      }
+    ]
+  },
+  {
+    "key": "names.onagagure",
+    "ja": "尾長グレ",
+    "en": "Largescale blackfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145854,
+        "end": 145860,
+        "raw": "`尾長グレ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 4689,
+        "end": 4695,
+        "raw": "`尾長グレ`"
+      }
+    ]
+  },
+  {
+    "key": "names.oranda",
+    "ja": "オランダシシガシラ",
+    "en": "Oranda goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120625,
+        "end": 120636,
+        "raw": "`オランダシシガシラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 20726,
+        "end": 20737,
+        "raw": "`オランダシシガシラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.oscar",
+    "ja": "オスカー",
+    "en": "Oscar",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141957,
+        "end": 141963,
+        "raw": "`オスカー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 45197,
+        "end": 45203,
+        "raw": "`オスカー`"
+      }
+    ]
+  },
+  {
+    "key": "names.other",
+    "ja": "その他",
+    "en": "Others",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148309,
+        "end": 148314,
+        "raw": "`その他`"
+      }
+    ]
+  },
+  {
+    "key": "names.otocinclus",
+    "ja": "オトシンクルス",
+    "en": "Otocinclus catfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 129751,
+        "end": 129760,
+        "raw": "`オトシンクルス`"
+      },
+      {
+        "file": "merge.js",
+        "start": 38785,
+        "end": 38794,
+        "raw": "`オトシンクルス`"
+      }
+    ]
+  },
+  {
+    "key": "names.oyanirami",
+    "ja": "オヤニラミ",
+    "en": "Japanese aucha perch",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130485,
+        "end": 130492,
+        "raw": "`オヤニラミ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 41014,
+        "end": 41021,
+        "raw": "`オヤニラミ`"
+      }
+    ]
+  },
+  {
+    "key": "names.pandacory",
+    "ja": "コリドラス・パンダ",
+    "en": "Panda cory",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 51560,
+        "end": 51571,
+        "raw": "`コリドラス・パンダ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 874329,
+        "end": 874340,
+        "raw": "`コリドラス・パンダ`"
+      }
+    ]
+  },
+  {
+    "key": "names.pandacory3d",
+    "ja": "コリドラス・パンダ",
+    "en": "Panda cory",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 116882,
+        "end": 116893,
+        "raw": "`コリドラス・パンダ`"
+      }
+    ]
+  },
+  {
+    "key": "names.pearlgourami",
+    "ja": "パールグラミー",
+    "en": "Pearl gourami",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 138909,
+        "end": 138918,
+        "raw": "`パールグラミー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 28449,
+        "end": 28458,
+        "raw": "`パールグラミー`"
+      }
+    ]
+  },
+  {
+    "key": "names.penguintetra",
+    "ja": "ペンギンテトラ",
+    "en": "Penguin tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141105,
+        "end": 141114,
+        "raw": "`ペンギンテトラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 39624,
+        "end": 39633,
+        "raw": "`ペンギンテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.piranha",
+    "ja": "ピラニア・ナッテリー",
+    "en": "Red-bellied piranha",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 134600,
+        "end": 134612,
+        "raw": "`ピラニア・ナッテリー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 50453,
+        "end": 50465,
+        "raw": "`ピラニア・ナッテリー`"
+      }
+    ]
+  },
+  {
+    "key": "names.platy",
+    "ja": "プラティ",
+    "en": "Southern platyfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 51288,
+        "end": 51294,
+        "raw": "`プラティ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 866679,
+        "end": 866685,
+        "raw": "`プラティ`"
+      }
+    ]
+  },
+  {
+    "key": "names.platy3d",
+    "ja": "プラティ",
+    "en": "Southern platyfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137710,
+        "end": 137716,
+        "raw": "`プラティ`"
+      }
+    ]
+  },
+  {
+    "key": "names.plush",
+    "ja": "ぬいぐるみ",
+    "en": "Plush toys",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148355,
+        "end": 148362,
+        "raw": "`ぬいぐるみ`"
+      }
+    ]
+  },
+  {
+    "key": "names.plush_blue",
+    "ja": "ぬいぐるみのディスカス・青",
+    "en": "Plush discus, blue diamond",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 147766,
+        "end": 147781,
+        "raw": "`ぬいぐるみのディスカス・青`"
+      }
+    ]
+  },
+  {
+    "key": "names.plush_tetra",
+    "ja": "ぬいぐるみのカージナルテトラ",
+    "en": "Plush cardinal tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 147488,
+        "end": 147504,
+        "raw": "`ぬいぐるみのカージナルテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.plush_turq",
+    "ja": "ぬいぐるみのディスカス・赤",
+    "en": "Plush discus, red turquoise",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 147625,
+        "end": 147640,
+        "raw": "`ぬいぐるみのディスカス・赤`"
+      }
+    ]
+  },
+  {
+    "key": "names.polypterus",
+    "ja": "ポリプテルス・エンドリケリー",
+    "en": "Saddled bichir",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 125582,
+        "end": 125598,
+        "raw": "`ポリプテルス・エンドリケリー`"
+      },
+      {
+        "file": "merge.js",
+        "start": 29825,
+        "end": 29841,
+        "raw": "`ポリプテルス・エンドリケリー`"
+      }
+    ]
+  },
+  {
+    "key": "names.power",
+    "ja": "全速で泳ぐ",
+    "en": "Full speed",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 57479,
+        "end": 57486,
+        "raw": "`全速で泳ぐ`"
+      }
+    ]
+  },
+  {
+    "key": "names.r0",
+    "ja": "大きな岩",
+    "en": "Large crag",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174254,
+        "end": 174260,
+        "raw": "`大きな岩`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 81361,
+        "end": 81367,
+        "raw": "`黒い大岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.r1",
+    "ja": "平たい岩",
+    "en": "Flat slab",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174372,
+        "end": 174378,
+        "raw": "`平たい岩`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 81514,
+        "end": 81520,
+        "raw": "`平たい岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.r2",
+    "ja": "丸い岩",
+    "en": "Boulder",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174489,
+        "end": 174494,
+        "raw": "`丸い岩`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 81662,
+        "end": 81667,
+        "raw": "`丸い岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.r3",
+    "ja": "角ばった岩",
+    "en": "Block",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174603,
+        "end": 174610,
+        "raw": "`角ばった岩`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 81813,
+        "end": 81820,
+        "raw": "`角ばった岩`"
+      }
+    ]
+  },
+  {
+    "key": "names.ramynose",
+    "ja": "ラミーノーズテトラ",
+    "en": "Rummy-nose tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 51009,
+        "end": 51020,
+        "raw": "`ラミーノーズテトラ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 858120,
+        "end": 858131,
+        "raw": "`ラミーノーズテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ramynose3d",
+    "ja": "ラミーノーズテトラ",
+    "en": "Rummy-nose tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137547,
+        "end": 137558,
+        "raw": "`ラミーノーズテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ranchu",
+    "ja": "ランチュウ",
+    "en": "Ranchu goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126390,
+        "end": 126397,
+        "raw": "`ランチュウ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 31522,
+        "end": 31529,
+        "raw": "`ランチュウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.range",
+    "ja": "可動域",
+    "en": "Range of motion",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 158138,
+        "end": 158143,
+        "raw": "`可動域`"
+      },
+      {
+        "file": "merge.js",
+        "start": 58273,
+        "end": 58285,
+        "raw": "`口・えら・ひれを開く`"
+      }
+    ]
+  },
+  {
+    "key": "names.redbee",
+    "ja": "レッドビーシュリンプ",
+    "en": "Red bee shrimp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165105,
+        "end": 165117,
+        "raw": "`レッドビーシュリンプ`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 146855,
+        "end": 146867,
+        "raw": "`レッドビーシュリンプ`"
+      }
+    ]
+  },
+  {
+    "key": "names.reef",
+    "ja": "熱帯海水魚",
+    "en": "Reef",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148114,
+        "end": 148121,
+        "raw": "`熱帯海水魚`"
+      }
+    ]
+  },
+  {
+    "key": "names.refuse",
+    "ja": "見切る",
+    "en": "Refuse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156044,
+        "end": 156049,
+        "raw": "`見切る`"
+      }
+    ]
+  },
+  {
+    "key": "names.rest",
+    "ja": "海底で休む",
+    "en": "Rest on the bottom",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 157581,
+        "end": 157588,
+        "raw": "`海底で休む`"
+      }
+    ]
+  },
+  {
+    "key": "names.right",
+    "ja": "右に盛る",
+    "en": "Mound the right",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 182076,
+        "end": 182082,
+        "raw": "`右に盛る`"
+      }
+    ]
+  },
+  {
+    "key": "names.river_sand",
+    "ja": "川砂",
+    "en": "River sand",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 175619,
+        "end": 175623,
+        "raw": "`川砂`"
+      }
+    ]
+  },
+  {
+    "key": "names.rotala",
+    "ja": "ロタラ",
+    "en": "Rotala",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 83768,
+        "end": 83773,
+        "raw": "`ロタラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.royalgramma",
+    "ja": "ロイヤルグラマ",
+    "en": "Royal gramma",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 129143,
+        "end": 129152,
+        "raw": "`ロイヤルグラマ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 37351,
+        "end": 37360,
+        "raw": "`ロイヤルグラマ`"
+      }
+    ]
+  },
+  {
+    "key": "names.rurisuzume",
+    "ja": "ルリスズメダイ",
+    "en": "Sapphire devil damselfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133868,
+        "end": 133877,
+        "raw": "`ルリスズメダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 49326,
+        "end": 49335,
+        "raw": "`ルリスズメダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.ryukin",
+    "ja": "琉金",
+    "en": "Ryukin goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 126564,
+        "end": 126568,
+        "raw": "`琉金`"
+      },
+      {
+        "file": "merge.js",
+        "start": 31797,
+        "end": 31801,
+        "raw": "`琉金`"
+      }
+    ]
+  },
+  {
+    "key": "names.saba",
+    "ja": "サバ",
+    "en": "Mackerel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 145221,
+        "end": 145225,
+        "raw": "`サバ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 1694,
+        "end": 1698,
+        "raw": "`サバ`"
+      }
+    ]
+  },
+  {
+    "key": "names.sanma",
+    "ja": "サンマ",
+    "en": "Pacific saury",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 133371,
+        "end": 133376,
+        "raw": "`サンマ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 48499,
+        "end": 48504,
+        "raw": "`サンマ`"
+      }
+    ]
+  },
+  {
+    "key": "names.sawara",
+    "ja": "サワラ",
+    "en": "Spanish mackerel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146359,
+        "end": 146364,
+        "raw": "`サワラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 2267,
+        "end": 2272,
+        "raw": "`サワラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.sayori",
+    "ja": "サヨリ",
+    "en": "Japanese halfbeak",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 124485,
+        "end": 124490,
+        "raw": "`サヨリ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 27325,
+        "end": 27330,
+        "raw": "`サヨリ`"
+      }
+    ]
+  },
+  {
+    "key": "names.scratch",
+    "ja": "傷",
+    "en": "Scratches",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 35960,
+        "end": 35963,
+        "raw": "`傷`"
+      }
+    ]
+  },
+  {
+    "key": "names.seabass",
+    "ja": "シーバス（スズキ）",
+    "en": "Seabass",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146245,
+        "end": 146256,
+        "raw": "`シーバス（スズキ）`"
+      },
+      {
+        "file": "merge.js",
+        "start": 1428,
+        "end": 1434,
+        "raw": "`シーバス`"
+      }
+    ]
+  },
+  {
+    "key": "names.shafts",
+    "ja": "光の筋",
+    "en": "Light shafts",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 33991,
+        "end": 33996,
+        "raw": "`光の筋`"
+      }
+    ]
+  },
+  {
+    "key": "names.shibudai",
+    "ja": "シブダイ",
+    "en": "Star snapper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146055,
+        "end": 146061,
+        "raw": "`シブダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 5240,
+        "end": 5246,
+        "raw": "`シブダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shiira",
+    "ja": "シイラ",
+    "en": "Common dolphinfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118397,
+        "end": 118402,
+        "raw": "`シイラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 16286,
+        "end": 16291,
+        "raw": "`シイラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shimaaji",
+    "ja": "シマアジ",
+    "en": "White trevally",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 131106,
+        "end": 131112,
+        "raw": "`シマアジ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 42401,
+        "end": 42407,
+        "raw": "`シマアジ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shimadojou",
+    "ja": "シマドジョウ",
+    "en": "Striped spined loach",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 127671,
+        "end": 127679,
+        "raw": "`シマドジョウ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 34297,
+        "end": 34305,
+        "raw": "`シマドジョウ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shirogisu",
+    "ja": "シロギス",
+    "en": "Japanese whiting",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 12132,
+        "end": 12138,
+        "raw": "`シロギス`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 788645,
+        "end": 788651,
+        "raw": "`シロギス`"
+      }
+    ]
+  },
+  {
+    "key": "names.shirogisu3d",
+    "ja": "シロギス",
+    "en": "Japanese whiting",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 115646,
+        "end": 115652,
+        "raw": "`シロギス`"
+      }
+    ]
+  },
+  {
+    "key": "names.shiroguchi",
+    "ja": "シログチ",
+    "en": "White croaker",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 117383,
+        "end": 117389,
+        "raw": "`シログチ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 14613,
+        "end": 14619,
+        "raw": "`シログチ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shirozake",
+    "ja": "シロザケ",
+    "en": "Chum salmon",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121274,
+        "end": 121280,
+        "raw": "`シロザケ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 22088,
+        "end": 22094,
+        "raw": "`シロザケ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shishamo",
+    "ja": "シシャモ",
+    "en": "Shishamo smelt",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 121431,
+        "end": 121437,
+        "raw": "`シシャモ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 22358,
+        "end": 22364,
+        "raw": "`シシャモ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shrimp",
+    "ja": "エビ",
+    "en": "Shrimp",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148264,
+        "end": 148268,
+        "raw": "`エビ`"
+      }
+    ]
+  },
+  {
+    "key": "names.shubunkin",
+    "ja": "朱文金",
+    "en": "Shubunkin goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 118577,
+        "end": 118582,
+        "raw": "`朱文金`"
+      },
+      {
+        "file": "merge.js",
+        "start": 16561,
+        "end": 16566,
+        "raw": "`朱文金`"
+      }
+    ]
+  },
+  {
+    "key": "names.silverarowana",
+    "ja": "シルバーアロワナ",
+    "en": "Silver arowana",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 127295,
+        "end": 127305,
+        "raw": "`シルバーアロワナ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 32902,
+        "end": 32912,
+        "raw": "`シルバーアロワナ`"
+      }
+    ]
+  },
+  {
+    "key": "names.slow",
+    "ja": "ゆっくり前へ",
+    "en": "Slow",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 185,
+        "end": 193,
+        "raw": "`ゆっくり前へ`"
+      }
+    ]
+  },
+  {
+    "key": "names.somewake",
+    "ja": "ソメワケヤッコ",
+    "en": "Bicolor angelfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 129514,
+        "end": 129523,
+        "raw": "`ソメワケヤッコ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 37918,
+        "end": 37927,
+        "raw": "`ソメワケヤッコ`"
+      }
+    ]
+  },
+  {
+    "key": "names.standard",
+    "ja": "手前を下げて奥へ",
+    "en": "Low front, high back",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181204,
+        "end": 181214,
+        "raw": "`手前を下げて奥へ`"
+      }
+    ]
+  },
+  {
+    "key": "names.steep",
+    "ja": "奥へ急に上がる",
+    "en": "Steep rise",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181351,
+        "end": 181360,
+        "raw": "`奥へ急に上がる`"
+      }
+    ]
+  },
+  {
+    "key": "names.sterbai",
+    "ja": "コリドラス・ステルバイ",
+    "en": "Sterba's cory",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 132861,
+        "end": 132874,
+        "raw": "`コリドラス・ステルバイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 45733,
+        "end": 45746,
+        "raw": "`コリドラス・ステルバイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.suketoudara",
+    "ja": "スケトウダラ",
+    "en": "Alaska pollock",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120451,
+        "end": 120459,
+        "raw": "`スケトウダラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 20448,
+        "end": 20456,
+        "raw": "`スケトウダラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.sumatra",
+    "ja": "スマトラ",
+    "en": "Tiger barb",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142105,
+        "end": 142111,
+        "raw": "`スマトラ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 46008,
+        "end": 46014,
+        "raw": "`スマトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.surface",
+    "ja": "水面へ寄せる",
+    "en": "At the surface",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 156810,
+        "end": 156818,
+        "raw": "`水面へ寄せる`"
+      }
+    ]
+  },
+  {
+    "key": "names.suzumedai",
+    "ja": "スズメダイ",
+    "en": "Pearl-spot chromis",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 128274,
+        "end": 128281,
+        "raw": "`スズメダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 35934,
+        "end": 35941,
+        "raw": "`スズメダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.swim",
+    "ja": "泳ぐ",
+    "en": "Swim",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165923,
+        "end": 165927,
+        "raw": "`泳ぐ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 57217,
+        "end": 57225,
+        "raw": "`ゆったり泳ぐ`"
+      }
+    ]
+  },
+  {
+    "key": "names.sword",
+    "ja": "アマゾンソード（広がる株）",
+    "en": "Amazon sword (rosette)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 174877,
+        "end": 174892,
+        "raw": "`アマゾンソード（広がる株）`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 83195,
+        "end": 83204,
+        "raw": "`アマゾンソード`"
+      }
+    ]
+  },
+  {
+    "key": "names.sword_photo",
+    "ja": "アマゾンソード（広がる株・写真らしい）",
+    "en": "Amazon sword (rosette, photoreal)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 175166,
+        "end": 175187,
+        "raw": "`アマゾンソード（広がる株・写真らしい）`"
+      }
+    ]
+  },
+  {
+    "key": "names.sword_upright",
+    "ja": "アマゾンソード（立つ株）",
+    "en": "Amazon sword (upright)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 175023,
+        "end": 175037,
+        "raw": "`アマゾンソード（立つ株）`"
+      }
+    ]
+  },
+  {
+    "key": "names.sword_upright_photo",
+    "ja": "アマゾンソード（立つ株・写真らしい）",
+    "en": "Amazon sword (upright, photoreal)",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 175335,
+        "end": 175355,
+        "raw": "`アマゾンソード（立つ株・写真らしい）`"
+      }
+    ]
+  },
+  {
+    "key": "names.swordtail",
+    "ja": "ソードテール",
+    "en": "Red swordtail",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 139073,
+        "end": 139081,
+        "raw": "`ソードテール`"
+      },
+      {
+        "file": "merge.js",
+        "start": 30688,
+        "end": 30696,
+        "raw": "`ソードテール`"
+      }
+    ]
+  },
+  {
+    "key": "names.swordUp",
+    "ja": "アマゾンソード（立つ）",
+    "en": "Amazon sword, upright",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 83383,
+        "end": 83396,
+        "raw": "`アマゾンソード（立つ）`"
+      }
+    ]
+  },
+  {
+    "key": "names.tachiuo",
+    "ja": "タチウオ",
+    "en": "Cutlassfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 146627,
+        "end": 146633,
+        "raw": "`タチウオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 1954,
+        "end": 1960,
+        "raw": "`タチウオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tatejima",
+    "ja": "タテジマキンチャクダイ",
+    "en": "Emperor angelfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 134057,
+        "end": 134070,
+        "raw": "`タテジマキンチャクダイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 49615,
+        "end": 49628,
+        "raw": "`タテジマキンチャクダイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tatsunootoshigo",
+    "ja": "タツノオトシゴ",
+    "en": "Crowned seahorse",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 122809,
+        "end": 122818,
+        "raw": "`タツノオトシゴ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 24573,
+        "end": 24582,
+        "raw": "`タツノオトシゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tenaga",
+    "ja": "テナガエビ",
+    "en": "Long-armed prawn",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165198,
+        "end": 165205,
+        "raw": "`テナガエビ`"
+      },
+      {
+        "file": "follow-count.js",
+        "start": 146978,
+        "end": 146985,
+        "raw": "`テナガエビ`"
+      }
+    ]
+  },
+  {
+    "key": "names.terrace",
+    "ja": "奥に段",
+    "en": "Back terrace",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 181489,
+        "end": 181494,
+        "raw": "`奥に段`"
+      }
+    ]
+  },
+  {
+    "key": "names.tetra",
+    "ja": "カージナルテトラ",
+    "en": "Cardinal tetra",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 144032,
+        "end": 144042,
+        "raw": "`カージナルテトラ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tired",
+    "ja": "弱って横倒し",
+    "en": "Exhausted",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 59062,
+        "end": 59070,
+        "raw": "`弱って横倒し`"
+      }
+    ]
+  },
+  {
+    "key": "names.tobiuo",
+    "ja": "トビウオ",
+    "en": "Japanese flying fish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 125170,
+        "end": 125176,
+        "raw": "`トビウオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 29278,
+        "end": 29284,
+        "raw": "`トビウオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.togecho",
+    "ja": "トゲチョウチョウウオ",
+    "en": "Threadfin butterflyfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 132215,
+        "end": 132227,
+        "raw": "`トゲチョウチョウウオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 44057,
+        "end": 44069,
+        "raw": "`トゲチョウチョウウオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.torafugu",
+    "ja": "トラフグ",
+    "en": "Tiger puffer",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 13516,
+        "end": 13522,
+        "raw": "`トラフグ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 832881,
+        "end": 832887,
+        "raw": "`トラフグ`"
+      }
+    ]
+  },
+  {
+    "key": "names.torafugu3d",
+    "ja": "トラフグ",
+    "en": "Tiger puffer",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 116505,
+        "end": 116511,
+        "raw": "`トラフグ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tropical",
+    "ja": "熱帯淡水魚",
+    "en": "Tropical",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 148213,
+        "end": 148220,
+        "raw": "`熱帯淡水魚`"
+      }
+    ]
+  },
+  {
+    "key": "names.tsubameuo",
+    "ja": "ナンヨウツバメウオ",
+    "en": "Longfin batfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 124664,
+        "end": 124675,
+        "raw": "`ナンヨウツバメウオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 27598,
+        "end": 27609,
+        "raw": "`ナンヨウツバメウオ`"
+      }
+    ]
+  },
+  {
+    "key": "names.tsunodashi",
+    "ja": "ツノダシ",
+    "en": "Moorish idol",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 127107,
+        "end": 127113,
+        "raw": "`ツノダシ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 32628,
+        "end": 32634,
+        "raw": "`ツノダシ`"
+      }
+    ]
+  },
+  {
+    "key": "names.turn",
+    "ja": "向きを変える",
+    "en": "Turn",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 155250,
+        "end": 155258,
+        "raw": "`向きを変える`"
+      },
+      {
+        "file": "merge.js",
+        "start": 57720,
+        "end": 57725,
+        "raw": "`曲がる`"
+      }
+    ]
+  },
+  {
+    "key": "names.turnL",
+    "ja": "左へ回る",
+    "en": "Turn left",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 373,
+        "end": 379,
+        "raw": "`左へ回る`"
+      }
+    ]
+  },
+  {
+    "key": "names.turnR",
+    "ja": "右へ回る",
+    "en": "Turn right",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "pect-motions.js",
+        "start": 423,
+        "end": 429,
+        "raw": "`右へ回る`"
+      }
+    ]
+  },
+  {
+    "key": "names.twin",
+    "ja": "二つの山",
+    "en": "Two hills",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 182189,
+        "end": 182195,
+        "raw": "`二つの山`"
+      }
+    ]
+  },
+  {
+    "key": "names.ugui",
+    "ja": "ウグイ",
+    "en": "Japanese dace",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 140067,
+        "end": 140072,
+        "raw": "`ウグイ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 35395,
+        "end": 35400,
+        "raw": "`ウグイ`"
+      }
+    ]
+  },
+  {
+    "key": "names.umazurahagi",
+    "ja": "ウマヅラハギ",
+    "en": "Black scraper",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 119252,
+        "end": 119260,
+        "raw": "`ウマヅラハギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 18512,
+        "end": 18520,
+        "raw": "`ウマヅラハギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.unagi",
+    "ja": "ニホンウナギ",
+    "en": "Japanese eel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 123986,
+        "end": 123994,
+        "raw": "`ニホンウナギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 26510,
+        "end": 26518,
+        "raw": "`ニホンウナギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.urumeiwashi",
+    "ja": "ウルメイワシ",
+    "en": "Round herring",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 120291,
+        "end": 120299,
+        "raw": "`ウルメイワシ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 20170,
+        "end": 20178,
+        "raw": "`ウルメイワシ`"
+      }
+    ]
+  },
+  {
+    "key": "names.utsubo",
+    "ja": "ウツボ",
+    "en": "Japanese moray eel",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 124157,
+        "end": 124162,
+        "raw": "`ウツボ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 26780,
+        "end": 26785,
+        "raw": "`ウツボ`"
+      }
+    ]
+  },
+  {
+    "key": "names.vallis",
+    "ja": "バリスネリア",
+    "en": "Vallisneria",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 83583,
+        "end": 83591,
+        "raw": "`バリスネリア`"
+      }
+    ]
+  },
+  {
+    "key": "names.w1",
+    "ja": "枝流木",
+    "en": "Branch driftwood",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 82179,
+        "end": 82184,
+        "raw": "`枝流木`"
+      }
+    ]
+  },
+  {
+    "key": "names.w2",
+    "ja": "太い流木（Y 字）",
+    "en": "Thick driftwood, Y",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 82325,
+        "end": 82336,
+        "raw": "`太い流木（Y 字）`"
+      }
+    ]
+  },
+  {
+    "key": "names.w3",
+    "ja": "太い流木（S 字）",
+    "en": "Thick driftwood, S",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 82479,
+        "end": 82490,
+        "raw": "`太い流木（S 字）`"
+      }
+    ]
+  },
+  {
+    "key": "names.wakasagi",
+    "ja": "ワカサギ",
+    "en": "Japanese smelt",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 130304,
+        "end": 130310,
+        "raw": "`ワカサギ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 40740,
+        "end": 40746,
+        "raw": "`ワカサギ`"
+      }
+    ]
+  },
+  {
+    "key": "names.wakin",
+    "ja": "金魚（和金）",
+    "en": "Wakin goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 10207,
+        "end": 10215,
+        "raw": "`金魚（和金）`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 729973,
+        "end": 729981,
+        "raw": "`金魚（和金）`"
+      }
+    ]
+  },
+  {
+    "key": "names.wakin3d",
+    "ja": "金魚（和金）",
+    "en": "Wakin goldfish",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 114222,
+        "end": 114230,
+        "raw": "`金魚（和金）`"
+      }
+    ]
+  },
+  {
+    "key": "names.walk",
+    "ja": "歩く",
+    "en": "Walk",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "entry-gallery.js",
+        "start": 165741,
+        "end": 165745,
+        "raw": "`歩く`"
+      }
+    ]
+  },
+  {
+    "key": "names.yamame",
+    "ja": "ヤマメ",
+    "en": "Yamame trout",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 10480,
+        "end": 10485,
+        "raw": "`ヤマメ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 737980,
+        "end": 737985,
+        "raw": "`ヤマメ`"
+      }
+    ]
+  },
+  {
+    "key": "names.yamame3d",
+    "ja": "ヤマメ",
+    "en": "Yamame trout",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137227,
+        "end": 137232,
+        "raw": "`ヤマメ`"
+      }
+    ]
+  },
+  {
+    "key": "names.yaritanago",
+    "ja": "ヤリタナゴ",
+    "en": "Yaritanago bitterling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 9370,
+        "end": 9377,
+        "raw": "`ヤリタナゴ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 706026,
+        "end": 706033,
+        "raw": "`ヤリタナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.yaritanago3d",
+    "ja": "ヤリタナゴ",
+    "en": "Yaritanago bitterling",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 137043,
+        "end": 137050,
+        "raw": "`ヤリタナゴ`"
+      }
+    ]
+  },
+  {
+    "key": "names.yoshinobori",
+    "ja": "ヨシノボリ",
+    "en": "Yoshinobori goby",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "merge.js",
+        "start": 9653,
+        "end": 9660,
+        "raw": "`ヨシノボリ`"
+      },
+      {
+        "file": "swim-style.js",
+        "start": 713874,
+        "end": 713881,
+        "raw": "`ヨシノボリ`"
+      }
+    ]
+  },
+  {
+    "key": "names.yoshinobori3d",
+    "ja": "ヨシノボリ",
+    "en": "Yoshinobori goby",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 114454,
+        "end": 114461,
+        "raw": "`ヨシノボリ`"
+      }
+    ]
+  },
+  {
+    "key": "names.youkihi",
+    "ja": "楊貴妃メダカ",
+    "en": "Youkihi medaka",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 141262,
+        "end": 141270,
+        "raw": "`楊貴妃メダカ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 39901,
+        "end": 39909,
+        "raw": "`楊貴妃メダカ`"
+      }
+    ]
+  },
+  {
+    "key": "names.zebradanio",
+    "ja": "ゼブラダニオ",
+    "en": "Zebra danio",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "follow-count.js",
+        "start": 142265,
+        "end": 142273,
+        "raw": "`ゼブラダニオ`"
+      },
+      {
+        "file": "merge.js",
+        "start": 46275,
+        "end": 46283,
+        "raw": "`ゼブラダニオ`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.feed",
+    "ja": "餌をやる",
+    "en": "Feed",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 27033,
+        "end": 27039,
+        "raw": "`餌をやる`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t455",
+    "ja": "日本淡水魚の水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 13349,
+        "end": 13359,
+        "raw": "`日本淡水魚の水槽`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t621",
+    "ja": "水槽の川砂",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 19361,
+        "end": 19368,
+        "raw": "`水槽の川砂`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t630",
+    "ja": "風山石（岩）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 19711,
+        "end": 19719,
+        "raw": "`風山石（岩）`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t642",
+    "ja": "オイカワ（オス・メス）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 20039,
+        "end": 20052,
+        "raw": "`オイカワ（オス・メス）`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t704",
+    "ja": "全体",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 22088,
+        "end": 22092,
+        "raw": "`全体`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t705",
+    "ja": "群れ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 22122,
+        "end": 22126,
+        "raw": "`群れ`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t706",
+    "ja": "オス",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 22151,
+        "end": 22155,
+        "raw": "`オス`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t707",
+    "ja": "自由",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 22178,
+        "end": 22182,
+        "raw": "`自由`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t817",
+    "ja": "群れを泳がせる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 25276,
+        "end": 25285,
+        "raw": "`群れを泳がせる`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t822",
+    "ja": "描画の準備（シェーダー・写真）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 25442,
+        "end": 25459,
+        "raw": "`描画の準備（シェーダー・写真）`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t860",
+    "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 26546,
+        "end": 26608,
+        "raw": "`ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t87",
+    "ja": "水槽の全体 / The whole tank",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1662,
+        "end": 1686,
+        "raw": "`水槽の全体 / The whole tank`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t88",
+    "ja": "1 匹に寄る / Close-up",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1699,
+        "end": 1718,
+        "raw": "`1 匹に寄る / Close-up`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t89",
+    "ja": "群れを追う / Following the school",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1731,
+        "end": 1761,
+        "raw": "`群れを追う / Following the school`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t90",
+    "ja": "砂の高さから見上げる / From the sand",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1772,
+        "end": 1800,
+        "raw": "`砂の高さから見上げる / From the sand`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t91",
+    "ja": "水槽の前を横へ / Panning",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1811,
+        "end": 1830,
+        "raw": "`水槽の前を横へ / Panning`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t92",
+    "ja": "婚姻色のオスを追う / Following a breeding male",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1842,
+        "end": 1881,
+        "raw": "`婚姻色のオスを追う / Following a breeding male`"
+      }
+    ]
+  },
+  {
+    "key": "oikawa-tank.t93",
+    "ja": "岩の隙間の手長エビ / The long-armed prawn in the rocks",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-oikawa-tank.js",
+        "start": 1895,
+        "end": 1942,
+        "raw": "`岩の隙間の手長エビ / The long-armed prawn in the rocks`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.feed",
+    "ja": "餌をやる",
+    "en": "Feed",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 28882,
+        "end": 28888,
+        "raw": "`餌をやる`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t569",
+    "ja": "ぬいぐるみ水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 15212,
+        "end": 15221,
+        "raw": "`ぬいぐるみ水槽`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t666",
+    "ja": "水槽の砂と岩",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 19041,
+        "end": 19049,
+        "raw": "`水槽の砂と岩`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t823",
+    "ja": "ぬいぐるみ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 23490,
+        "end": 23497,
+        "raw": "`ぬいぐるみ`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t860",
+    "ja": "全体",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 24607,
+        "end": 24611,
+        "raw": "`全体`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t861",
+    "ja": "テトラ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 24642,
+        "end": 24647,
+        "raw": "`テトラ`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t862",
+    "ja": "ディスカス",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 24675,
+        "end": 24682,
+        "raw": "`ディスカス`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t863",
+    "ja": "自由",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 24708,
+        "end": 24712,
+        "raw": "`自由`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t987",
+    "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 28258,
+        "end": 28320,
+        "raw": "`ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom`"
+      }
+    ]
+  },
+  {
+    "key": "plush-tank.t989",
+    "ja": "もう一度押すともう 1 匹 / Press again for the other one",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-plush-tank.js",
+        "start": 28358,
+        "end": 28405,
+        "raw": "`もう一度押すともう 1 匹 / Press again for the other one`"
+      }
+    ]
+  },
+  {
+    "key": "shape.t1198",
+    "ja": "石の軽い版の形ではない",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "shape.js",
+        "start": 37506,
+        "end": 37519,
+        "raw": "`石の軽い版の形ではない`"
+      }
+    ]
+  },
+  {
+    "key": "site.nachat-s-aquarium",
+    "ja": "なちゃっと水族館",
+    "en": "Nachat's Aquarium",
+    "kind": "named",
+    "sites": [
+      {
+        "file": "site.js",
+        "start": 14,
+        "end": 24,
+        "raw": "`なちゃっと水族館`"
+      }
+    ]
+  },
+  {
+    "key": "site.t80",
+    "ja": "トップページへ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "site.js",
+        "start": 2712,
+        "end": 2721,
+        "raw": "`トップページへ`"
+      }
+    ]
+  },
+  {
+    "key": "site.t91",
+    "ja": "Language / 言語",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "site.js",
+        "start": 2961,
+        "end": 2976,
+        "raw": "`Language / 言語`"
+      }
+    ]
+  },
+  {
+    "key": "site.t93",
+    "ja": "日本語",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "site.js",
+        "start": 3002,
+        "end": 3007,
+        "raw": "`日本語`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t423",
+    "ja": "アジを入れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 12822,
+        "end": 12830,
+        "raw": "`アジを入れる`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t434",
+    "ja": "イワシを入れる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 13056,
+        "end": 13065,
+        "raw": "`イワシを入れる`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t439",
+    "ja": "イカの親水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 13124,
+        "end": 13132,
+        "raw": "`イカの親水槽`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t440",
+    "ja": "イカの赤ちゃん水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 13161,
+        "end": 13172,
+        "raw": "`イカの赤ちゃん水槽`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t556",
+    "ja": "水槽の砂と岩",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 17789,
+        "end": 17797,
+        "raw": "`水槽の砂と岩`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t606",
+    "ja": "イカ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 19571,
+        "end": 19575,
+        "raw": "`イカ`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t666",
+    "ja": "餌のアジ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 21043,
+        "end": 21049,
+        "raw": "`餌のアジ`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t667",
+    "ja": "餌のカタクチイワシ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 21085,
+        "end": 21096,
+        "raw": "`餌のカタクチイワシ`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t68",
+    "ja": "水槽の全体 / The whole tank",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1542,
+        "end": 1566,
+        "raw": "`水槽の全体 / The whole tank`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t69",
+    "ja": "1 匹に寄る / Close-up",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1579,
+        "end": 1598,
+        "raw": "`1 匹に寄る / Close-up`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t70",
+    "ja": "群れを追う / Following the school",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1611,
+        "end": 1641,
+        "raw": "`群れを追う / Following the school`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t707",
+    "ja": "2 匹を追う / Following the pair",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 22306,
+        "end": 22335,
+        "raw": "`2 匹を追う / Following the pair`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t71",
+    "ja": "砂の高さから見上げる / From the sand",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1652,
+        "end": 1680,
+        "raw": "`砂の高さから見上げる / From the sand`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t718",
+    "ja": "全体",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 22670,
+        "end": 22674,
+        "raw": "`全体`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t719",
+    "ja": "ズーム",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 22708,
+        "end": 22713,
+        "raw": "`ズーム`"
+      },
+      {
+        "file": "entry-squid-tank.js",
+        "start": 22736,
+        "end": 22740,
+        "raw": "`群れ`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t72",
+    "ja": "水槽の前を横へ / Panning",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1691,
+        "end": 1710,
+        "raw": "`水槽の前を横へ / Panning`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t720",
+    "ja": "自由",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 22765,
+        "end": 22769,
+        "raw": "`自由`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t73",
+    "ja": "水面の鏡 / Water surface",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 1725,
+        "end": 1747,
+        "raw": "`水面の鏡 / Water surface`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t792",
+    "ja": "群れを泳がせる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 24927,
+        "end": 24936,
+        "raw": "`群れを泳がせる`"
+      }
+    ]
+  },
+  {
+    "key": "squid-tank.t859",
+    "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-squid-tank.js",
+        "start": 26788,
+        "end": 26850,
+        "raw": "`ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom`"
+      }
+    ]
+  },
+  {
+    "key": "swim-style.t22251",
+    "ja": "glb に形が無い",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "swim-style.js",
+        "start": 886556,
+        "end": 886567,
+        "raw": "`glb に形が無い`"
+      }
+    ]
+  },
+  {
+    "key": "swim-style.t22256",
+    "ja": "glb に _CV（組み立ての魚の頂点の番号）が無い。焼き直す（GLB_PORT.md）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "swim-style.js",
+        "start": 886647,
+        "end": 886693,
+        "raw": "`glb に _CV（組み立ての魚の頂点の番号）が無い。焼き直す（GLB_PORT.md）`"
+      }
+    ]
+  },
+  {
+    "key": "swim-style.t22284",
+    "ja": "組み立ての魚の glb が古い（部品の頂点の数が違う）。組み立ての魚のまま出す",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "swim-style.js",
+        "start": 887358,
+        "end": 887399,
+        "raw": "`組み立ての魚の glb が古い（部品の頂点の数が違う）。組み立ての魚のまま出す`"
+      }
+    ]
+  },
+  {
+    "key": "swim-style.t2595",
+    "ja": "crafted.ts：tetra.ts の VERT_HEAD の作り置きのひれが変わった（VERT_HEAD_C の置きかえ）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "swim-style.js",
+        "start": 73454,
+        "end": 73520,
+        "raw": "`crafted.ts：tetra.ts の VERT_HEAD の作り置きのひれが変わった（VERT_HEAD_C の置きかえ）`"
+      }
+    ]
+  },
+  {
+    "key": "sword.t1498",
+    "ja": "アマゾンソードの葉身の輪郭：主脈に沿った位置 s（0 = 葉柄から葉身に変わる所、1 = 先）ごとの半分の幅（いちばん広い所 = 1）。左右同じ。付け根は細いくさび形で葉柄へ流れ、4 割ほどの所がいちばん広く、先は細くとがる（参考写真 refs/plants/sword_ref_*.png）。src/plants/sword.ts と scripts/plants/sword_leaf.py が同じ表を、同じ一様 Catmull-Rom でつなぐ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "sword.js",
+        "start": 44138,
+        "end": 44365,
+        "raw": "`アマゾンソードの葉身の輪郭：主脈に沿った位置 s（0 = 葉柄から葉身に変わる所、1 = 先）ごとの半分の幅（いちばん広い所 = 1）。左右同じ。付け根は細いくさび形で葉柄へ流れ、4 割ほどの所がいちばん広く、先は細くとがる（参考写真 refs/plants/sword_ref_*.png）。src/plants/sword.ts と scripts/plants/sword_leaf.py が同じ表を、同じ一様 Catmull-Rom でつなぐ`"
+      }
+    ]
+  },
+  {
+    "key": "sword.t566",
+    "ja": "アヌビアス・ナナの葉の輪郭（葉の長さ L = 1 の単位。葉の先が (0, 1)、付け根の切れ込みが (0, -0.012)）。右半分を先から切れ込みまで。左は x を反転。src/plants/anubias.ts と scripts/plants/anubias_template.py が同じ点・同じ曲線（閉じた一様 Catmull-Rom を弧の長さで等分）を使う。ユーザーがくれた本物の株の写真（refs/plants/user_anubias.png）の葉に合わせた：付け根は丸い 2 つの耳（ハート形）、幅は長さの 0.66 倍ほど、先は短くとがる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "sword.js",
+        "start": 19700,
+        "end": 19983,
+        "raw": "`アヌビアス・ナナの葉の輪郭（葉の長さ L = 1 の単位。葉の先が (0, 1)、付け根の切れ込みが (0, -0.012)）。右半分を先から切れ込みまで。左は x を反転。src/plants/anubias.ts と scripts/plants/anubias_template.py が同じ点・同じ曲線（閉じた一様 Catmull-Rom を弧の長さで等分）を使う。ユーザーがくれた本物の株の写真（refs/plants/user_anubias.png）の葉に合わせた：付け根は丸い 2 つの耳（ハート形）、幅は長さの 0.66 倍ほど、先は短くとがる`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.t315",
+    "ja": "視点 / View",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 8731,
+        "end": 8742,
+        "raw": "`視点 / View`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.t319",
+    "ja": "体験 / Try",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 8882,
+        "end": 8892,
+        "raw": "`体験 / Try`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.t343",
+    "ja": "画面を小さく描き、ぼけ・にじみ・粒を減らして軽くします / Renders lighter for laptops and phones without a dedicated GPU",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 9693,
+        "end": 9787,
+        "raw": "`画面を小さく描き、ぼけ・にじみ・粒を減らして軽くします / Renders lighter for laptops and phones without a dedicated GPU`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.t347",
+    "ja": "<span class=\"ja\">低画質</span><small>Low quality</small>",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 9968,
+        "end": 10023,
+        "raw": "`<span class=\"ja\">低画質</span><small>Low quality</small>`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.t371",
+    "ja": "<p>水槽をクリック（スマホはタップ）すると、そこのガラスを叩けます。近くの魚がおどろいて逃げます。<small>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</small></p><p class=\"warn\">⚠ 本物の水槽では、ガラスを絶対に叩かないでください。魚はとてもおどろき、ぶつかってけがをしたり、弱ったりします。<small>Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</small></p>",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 10816,
+        "end": 11161,
+        "raw": "`<p>水槽をクリック（スマホはタップ）すると、そこのガラスを叩けます。近くの魚がおどろいて逃げます。<small>Click (or tap) the tank to knock on the glass. Nearby fish will dart away.</small></p><p class=\"warn\">⚠ 本物の水槽では、ガラスを絶対に叩かないでください。魚はとてもおどろき、ぶつかってけがをしたり、弱ったりします。<small>Never knock on the glass of a real aquarium. It frightens the fish badly, and they can get hurt or fall ill.</small></p>`"
+      }
+    ]
+  },
+  {
+    "key": "tank-ui.tap-the-glass",
+    "ja": "ガラスを叩く",
+    "en": "Tap the glass",
+    "kind": "dual",
+    "sites": [
+      {
+        "file": "tank-ui.js",
+        "start": 11698,
+        "end": 11734,
+        "raw": "`ガラスを叩く<small>Tap the glass</small>`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.feed",
+    "ja": "餌をやる",
+    "en": "Feed",
+    "kind": "label",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 59328,
+        "end": 59334,
+        "raw": "`餌をやる`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1261",
+    "ja": "アマゾンソードの置き場所（plants.ts の SWORD_FIT に貼る）：",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 35809,
+        "end": 35851,
+        "raw": "`アマゾンソードの置き場所（plants.ts の SWORD_FIT に貼る）：`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1466",
+    "ja": "カージナルテトラの水槽",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 41977,
+        "end": 41990,
+        "raw": "`カージナルテトラの水槽`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1638",
+    "ja": "水槽の砂と岩",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 48202,
+        "end": 48210,
+        "raw": "`水槽の砂と岩`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1665",
+    "ja": "水草",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 48828,
+        "end": 48832,
+        "raw": "`水草`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1671",
+    "ja": "魚（カージナルテトラ・ディスカス）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 49036,
+        "end": 49055,
+        "raw": "`魚（カージナルテトラ・ディスカス）`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1694",
+    "ja": "泳ぐ準備（水草と岩をよける地図）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 49607,
+        "end": 49625,
+        "raw": "`泳ぐ準備（水草と岩をよける地図）`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1834",
+    "ja": "全体",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 53610,
+        "end": 53614,
+        "raw": "`全体`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1835",
+    "ja": "テトラ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 53645,
+        "end": 53650,
+        "raw": "`テトラ`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1836",
+    "ja": "ディスカス",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 53678,
+        "end": 53685,
+        "raw": "`ディスカス`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1837",
+    "ja": "エビ",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 53718,
+        "end": 53722,
+        "raw": "`エビ`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1838",
+    "ja": "自由",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 53748,
+        "end": 53752,
+        "raw": "`自由`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1947",
+    "ja": "群れを泳がせる",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 56885,
+        "end": 56894,
+        "raw": "`群れを泳がせる`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t1953",
+    "ja": "描画の準備（シェーダー・写真）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 57098,
+        "end": 57115,
+        "raw": "`描画の準備（シェーダー・写真）`"
+      }
+    ]
+  },
+  {
+    "key": "tetra-tank.t2014",
+    "ja": "ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "entry-tetra-tank.js",
+        "start": 58837,
+        "end": 58899,
+        "raw": "`ドラッグで回す・ホイール／ピンチで寄る / Drag to orbit, scroll or pinch to zoom`"
+      }
+    ]
+  },
+  {
+    "key": "vr-entry.t492",
+    "ja": "準備しています",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "vr-entry.js",
+        "start": 17740,
+        "end": 17749,
+        "raw": "`準備しています`"
+      }
+    ]
+  },
+  {
+    "key": "vr-entry.t518",
+    "ja": "ファイル",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "vr-entry.js",
+        "start": 18467,
+        "end": 18473,
+        "raw": "`ファイル`"
+      }
+    ]
+  },
+  {
+    "key": "vr-entry.t527",
+    "ja": "低画質で表示します（下の「低画質」で切り替え）",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "vr-entry.js",
+        "start": 18721,
+        "end": 18746,
+        "raw": "`低画質で表示します（下の「低画質」で切り替え）`"
+      }
+    ]
+  },
+  {
+    "key": "vr-entry.t530",
+    "ja": "読み直す",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "vr-entry.js",
+        "start": 18866,
+        "end": 18872,
+        "raw": "`読み直す`"
+      }
+    ]
+  },
+  {
+    "key": "vr-entry.t567",
+    "ja": "始めます",
+    "en": "",
+    "kind": "text",
+    "sites": [
+      {
+        "file": "vr-entry.js",
+        "start": 19930,
+        "end": 19936,
+        "raw": "`始めます`"
+      }
+    ]
+  }
+]

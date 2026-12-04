@@ -1,0 +1,12 @@
+# 原站快照（168 MB）：用 tools/mirror.py 重新生成，不进版本库
+_origin/
+
+# 构建产物
+dist/
+dist/_verify.json
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+*.log
+.cache/

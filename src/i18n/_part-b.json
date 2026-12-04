@@ -1,0 +1,440 @@
+{
+ "main.feed": {
+  "key": "ui.feed",
+  "zh": "投喂鱼食"
+ },
+ "main.follow": {
+  "key": "ui.follow",
+  "zh": "跟随",
+  "en": "Follow",
+  "ja": "追従"
+ },
+ "main.t655": {
+  "key": "ui.audio.music",
+  "zh": "音乐 / Music",
+  "en": "Music",
+  "ja": "音楽 / Music"
+ },
+ "main.t664": {
+  "key": "ui.audio.volume",
+  "zh": "音量 / Volume",
+  "en": "Volume",
+  "ja": "音量 / Volume"
+ },
+ "main.t684": {
+  "key": "ui.audio.mute",
+  "zh": "静音 / Mute",
+  "en": "Mute",
+  "ja": "音を消す / Mute"
+ },
+ "main.t774": {
+  "key": "dev.view.wide",
+  "zh": "全景",
+  "en": "Whole",
+  "ja": "全体"
+ },
+ "main.t775": {
+  "key": "dev.view.follow",
+  "zh": "跟随",
+  "en": "Follow",
+  "ja": "追従"
+ },
+ "main.t776": {
+  "key": "dev.view.free",
+  "zh": "自由视角",
+  "en": "Free",
+  "ja": "自由"
+ },
+ "main.t786": {
+  "key": "ui.orbit.hint",
+  "zh": "拖动旋转 · 滚轮／双指缩放"
+ },
+ "main.t789": {
+  "key": "ui.camera.whole-tank",
+  "zh": "水槽全景 / The whole tank"
+ },
+ "main.t790": {
+  "key": "ui.press-again.next",
+  "zh": "再按一次切到下一只 / Press again for the next animal",
+  "en": "Press again for the next animal",
+  "ja": "もう一度押すと、次の生き物へ / Press again for the next animal"
+ },
+ "main.t991": {
+  "key": "dev.own-tank",
+  "zh": "自己的水槽",
+  "en": "Your tank",
+  "ja": "自分の水槽"
+ },
+ "main.t1115": {
+  "key": "dev.tank-and-sand",
+  "zh": "水槽和沙子",
+  "en": "Tank and sand",
+  "ja": "水槽と砂"
+ },
+ "main.t1208": {
+  "key": "dev.rocks-driftwood",
+  "zh": "石头・沉木",
+  "en": "Rocks and driftwood",
+  "ja": "石・流木"
+ },
+ "main.t1542": {
+  "key": "dev.read-layout",
+  "zh": "读布局和生物",
+  "en": "Read the layout and animals",
+  "ja": "置き方と生き物を読む"
+ },
+ "main.t1676": {
+  "key": "dev.school-swim",
+  "zh": "让鱼群游起来",
+  "en": "Let the school swim",
+  "ja": "群れを泳がせる"
+ },
+ "main.t183": {
+  "key": "dev.fps.title",
+  "zh": "fps（每秒画出的帧数）",
+  "en": "fps (frames per second)",
+  "ja": "fps（1 秒に描けた枚数）"
+ },
+ "main.t184": {
+  "key": "dev.fps.body",
+  "zh": "越大越顺。60 左右算顺滑，低于 30 就会卡。",
+  "en": "Higher is smoother. Around 60 is smooth; below 30 it stutters.",
+  "ja": "多いほど動きがなめらか。60 前後ならなめらか、30 を下回るとカクつきます。"
+ },
+ "main.t185": {
+  "key": "dev.fps.note",
+  "zh": "不会超过屏幕刷新率（60Hz・144Hz 等）。绿：50 以上・黄：30 以上・红：更低",
+  "en": "It cannot exceed your screen's refresh rate (60 Hz, 144 Hz, …). Green: 50+, yellow: 30+, red: below that",
+  "ja": "画面の書き換えの速さ（60Hz・144Hz など）より上にはなりません。緑：50 以上・黄：30 以上・赤：それより下"
+ },
+ "main.t195": {
+  "key": "dev.frame-time.title",
+  "zh": "一帧耗时",
+  "en": "Time per frame",
+  "ja": "1 枚にかかった時間"
+ },
+ "main.t196": {
+  "key": "dev.frame-time.body",
+  "zh": "画一帧平均花多少毫秒，越小越轻。16.7 ms 就是 60 fps。",
+  "en": "Average milliseconds per frame; smaller is lighter. 16.7 ms means 60 fps.",
+  "ja": "絵を 1 枚描くのにかかった平均の時間（ミリ秒）。小さいほど軽い。16.7 ms で 60 fps です。"
+ },
+ "main.t207": {
+  "key": "dev.draw-calls.title",
+  "zh": "绘制（画一帧的指令数）",
+  "en": "Draw calls (commands per frame)",
+  "ja": "描画（1 枚を描く命令の数）"
+ },
+ "main.t208": {
+  "key": "dev.draw-calls.body",
+  "zh": "画一帧时发给显卡的指令数。物件种类和叠加绘制越多越重。",
+  "en": "How many commands are sent to the GPU per frame. More object types and passes means heavier.",
+  "ja": "1 枚の絵を描くのに、グラフィックスへ出した命令の数。物の種類や仕上げの重ね描きが増えると増え、多いほど重くなります。"
+ },
+ "main.t218": {
+  "key": "dev.assets.title",
+  "zh": "资源（读进来的数据量）",
+  "en": "Assets (data loaded)",
+  "ja": "アセット（読み込んだデータの大きさ）"
+ },
+ "main.t219": {
+  "key": "dev.assets.body",
+  "zh": "这个页面读取的图片、造型、数据（石头・水草・生物・沙等）的总大小，也就是第一次打开的人要下载的量。不含程序（js・css）。",
+  "en": "Total size of the images, shapes and data this page loads (rocks, plants, animals, sand, …) — roughly what a first-time visitor downloads. Program files (js, css) are not counted.",
+  "ja": "このページが読み込んだ絵・形・データ（石・水草・生き物・砂など）の大きさの合計。初めて開く人が受け取る量の目安です。プログラム（js・css）は入りません。"
+ },
+ "main.t269": {
+  "key": "dev.assets",
+  "zh": "资源",
+  "en": "Assets",
+  "ja": "アセット"
+ },
+ "main.t299": {
+  "key": "dev.draw-calls",
+  "zh": "渲染",
+  "en": "Draw",
+  "ja": "描画"
+ },
+ "follow-count.light": {
+  "key": "env.light",
+  "zh": "光",
+  "en": "Light",
+  "ja": "光"
+ },
+ "follow-count.in-the-water": {
+  "key": "env.in-water",
+  "zh": "水中",
+  "en": "In the water",
+  "ja": "水の中"
+ },
+ "follow-count.glass": {
+  "key": "env.glass",
+  "zh": "玻璃",
+  "en": "Glass",
+  "ja": "ガラス"
+ },
+ "follow-count.bottom": {
+  "key": "env.bottom",
+  "zh": "底部",
+  "en": "Bottom",
+  "ja": "底"
+ },
+ "follow-count.on": {
+  "key": "env.on",
+  "zh": "开",
+  "en": "On",
+  "ja": "あり"
+ },
+ "follow-count.off": {
+  "key": "env.off",
+  "zh": "关",
+  "en": "Off",
+  "ja": "なし"
+ },
+ "follow-count.none": {
+  "key": "env.none",
+  "zh": "无",
+  "en": "None",
+  "ja": "なし"
+ },
+ "follow-count.faint": {
+  "key": "env.faint",
+  "zh": "极少量",
+  "en": "Faint",
+  "ja": "ごく少し"
+ },
+ "follow-count.some": {
+  "key": "env.some",
+  "zh": "少量",
+  "en": "Some",
+  "ja": "少し"
+ },
+ "follow-count.normal": {
+  "key": "env.normal",
+  "zh": "一般",
+  "en": "Normal",
+  "ja": "ふつう"
+ },
+ "follow-count.lots": {
+  "key": "env.lots",
+  "zh": "多",
+  "en": "Lots",
+  "ja": "多い"
+ },
+ "follow-count.t6634": {
+  "key": "env.foreground",
+  "zh": "近处",
+  "en": "Foreground",
+  "ja": "手前"
+ },
+ "follow-count.t1027": {
+  "key": "env.light-shafts.desc",
+  "zh": "从水面斜射进来的灯光光柱",
+  "en": "Light shafts from the lamp slanting in through the water surface",
+  "ja": "水面から差し込む照明の光の筋"
+ },
+ "follow-count.t1036": {
+  "key": "env.caustics.desc",
+  "zh": "水面晃动时，沙、石、沉木、水草和鱼身上映出的光网与波影",
+  "en": "The ripple light patterns and wave shadows cast on sand, rocks, driftwood, plants and fish as the surface moves",
+  "ja": "水面の揺らぎで、砂・石・流木・水草・魚に映る光の網目と波の影"
+ },
+ "follow-count.t1045": {
+  "key": "env.motes.desc",
+  "zh": "像灰尘一样的细小颗粒随水流漂浮",
+  "en": "Dust-like specks drifting with the current",
+  "ja": "ほこりのような小さな点が、流れに乗って漂う"
+ },
+ "follow-count.t1053": {
+  "key": "env.debris.desc",
+  "zh": "叶片和水藻的碎片打着转流过去",
+  "en": "Bits of leaf and algae tumbling along in the flow",
+  "ja": "葉や藻のかけらが、くるくる回りながら流れる"
+ },
+ "follow-count.t1061": {
+  "key": "env.stirred-sand.desc",
+  "zh": "底部水流和鱼尾掀起的沙粒跳起来又落下",
+  "en": "Grains of sand kicked up by the bottom current and fish tails",
+  "ja": "底の流れや魚の尾で、砂の粒が跳ねて舞う"
+ },
+ "follow-count.t1069": {
+  "key": "env.murk.desc",
+  "zh": "水里悬着的细颗粒让远处发白朦胧，光柱也更明显",
+  "en": "Fine suspended particles make the distance hazy and the light shafts stronger",
+  "ja": "水に浮いた細かい物で、遠くが白っぽくかすみ、光の筋が濃くなる"
+ },
+ "follow-count.t1077": {
+  "key": "env.bubbles.desc",
+  "zh": "右后方的气石冒泡升到水面散开；碎屑会随气泡带起的水流打转",
+  "en": "Bubbles rise from the airstone at the back right and linger at the surface; debris rides the current they make",
+  "ja": "右奥のエアストーンから泡が上がり、水面に残る。ゴミは泡で回る流れに乗る"
+ },
+ "follow-count.t1085": {
+  "key": "env.algae.desc",
+  "zh": "沙边、四角和水面下长着褐色与绿色藻类；正面中间被擦干净了",
+  "en": "Brown and green algae along the sand edge, the corners and below the surface; the front centre has been wiped clean",
+  "ja": "砂の際・四隅・水面の下に茶色と緑のコケ。正面は真ん中を拭いてある"
+ },
+ "follow-count.t1093": {
+  "key": "env.hard-water.desc",
+  "zh": "水面以上的玻璃上有白色盐渍线和流下来的痕迹",
+  "en": "White salt lines and drip marks on the glass above the water line",
+  "ja": "水面より上のガラスに、白い塩の線と垂れた跡"
+ },
+ "follow-count.t1101": {
+  "key": "env.scratches.desc",
+  "zh": "用海绵擦出的细划痕在灯光下闪光",
+  "en": "Fine sponge scratches that catch the light",
+  "ja": "スポンジで拭いた細かい傷が、照明の光で光る"
+ },
+ "follow-count.t1117": {
+  "key": "env.fog.desc",
+  "zh": "被冷水冷却的玻璃泛白起雾，底部和四角更明显",
+  "en": "The glass mists up where the cold water cools it — most on the bottom and in the corners",
+  "ja": "冷たい水に冷やされたガラスが白く曇る。底と四隅に多い"
+ },
+ "follow-count.t1125": {
+  "key": "env.mulm.desc",
+  "zh": "靠墙的边角和凹处堆着褐色碎屑与藻类",
+  "en": "Brown debris and algae collect along the walls and in hollows",
+  "ja": "壁の際やくぼみに、茶色いくずとコケがたまる"
+ },
+ "follow-count.t1133": {
+  "key": "env.droppings.desc",
+  "zh": "沙面上落着鱼的粪便和闪闪的鳞片",
+  "en": "Fish droppings and glittering scales lie on the sand",
+  "ja": "砂の上に魚のふんと、光るうろこが落ちている"
+ },
+ "shape.t1198": {
+  "key": "dev.shape.not-lite",
+  "zh": "这不是石头的轻量版外形",
+  "en": "This is not the light version of the stone shape",
+  "ja": "石の軽い版の形ではない"
+ },
+ "swim-style.t22251": {
+  "key": "dev.glb.no-shape",
+  "zh": "glb 里没有形状",
+  "en": "The glb has no geometry",
+  "ja": "glb に形が無い"
+ },
+ "swim-style.t22256": {
+  "key": "dev.glb.no-cv",
+  "zh": "glb 里缺少 _CV（拼装鱼的顶点编号），需要重新烘焙（见 GLB_PORT.md）",
+  "en": "The glb is missing _CV (part vertex indices of the assembled fish); rebake it (see GLB_PORT.md)",
+  "ja": "glb に _CV（組み立ての魚の頂点の番号）が無い。焼き直す（GLB_PORT.md）"
+ },
+ "swim-style.t22284": {
+  "key": "dev.glb.stale",
+  "zh": "拼装鱼的 glb 太旧了（部件顶点数对不上），按拼装鱼原样输出",
+  "en": "The assembled-fish glb is out of date (part vertex counts differ); showing the assembled fish as is",
+  "ja": "組み立ての魚の glb が古い（部品の頂点の数が違う）。組み立ての魚のまま出す"
+ },
+ "swim-style.t2595": {
+  "key": "dev.crafted.vert-head",
+  "zh": "crafted.ts：tetra.ts 的 VERT_HEAD 预置鳍变了（替换 VERT_HEAD_C）",
+  "en": "crafted.ts: the canned fins in tetra.ts VERT_HEAD changed (replacing VERT_HEAD_C)",
+  "ja": "crafted.ts：tetra.ts の VERT_HEAD の作り置きのひれが変わった（VERT_HEAD_C の置きかえ）"
+ },
+ "sword.t566": {
+  "key": "dev.anubias.outline",
+  "zh": "小榕的叶片轮廓（以叶长 L = 1 为单位；叶尖是 (0, 1)，叶柄处的缺口是 (0, -0.012)）。右半边从叶尖到缺口，左边把 x 取反。src/plants/anubias.ts 与 scripts/plants/anubias_template.py 用同样的点和同样的曲线（按弧长等分的闭合均匀 Catmull-Rom）。按用户提供的真株照片（refs/plants/user_anubias.png）的叶子对齐：基部是两个圆耳朵（心形），宽度约为长度的 0.66 倍，叶尖短而尖。",
+  "en": "Anubias nana leaf outline (leaf length L = 1; tip at (0, 1), notch at the base at (0, -0.012)). Right half runs from tip to notch, left is mirrored. src/plants/anubias.ts and scripts/plants/anubias_template.py use the same points and the same curve (a closed uniform Catmull-Rom sampled by arc length). Fitted to the leaves in the user's photo of a real plant (refs/plants/user_anubias.png): rounded double ears at the base (heart shape), width about 0.66 of the length, short pointed tip.",
+  "ja": "アヌビアス・ナナの葉の輪郭（葉の長さ L = 1 の単位。葉の先が (0, 1)、付け根の切れ込みが (0, -0.012)）。右半分を先から切れ込みまで。左は x を反転。src/plants/anubias.ts と scripts/plants/anubias_template.py が同じ点・同じ曲線（閉じた一様 Catmull-Rom を弧の長さで等分）を使う。ユーザーがくれた本物の株の写真（refs/plants/user_anubias.png）の葉に合わせた：付け根は丸い 2 つの耳（ハート形）、幅は長さの 0.66 倍ほど、先は短くとがる"
+ },
+ "sword.t1498": {
+  "key": "dev.sword.outline",
+  "zh": "亚马逊剑叶片的轮廓：沿主脉的位置 s（0 = 从叶柄变成叶片的地方，1 = 叶尖）对应的半宽（最宽处 = 1），左右相同。基部是细楔形并入叶柄，约四成处最宽，叶尖细而尖（参考照片 refs/plants/sword_ref_*.png）。src/plants/sword.ts 与 scripts/plants/sword_leaf.py 用同一张表、同样的均匀 Catmull-Rom 连接。",
+  "en": "Amazon sword leaf outline: half-width (1 at the widest) for each position s along the midrib (0 = where the petiole becomes the blade, 1 = tip), the same left and right. The base is a narrow wedge flowing into the petiole, widest around 40%, tapering to a fine point (see refs/plants/sword_ref_*.png). src/plants/sword.ts and scripts/plants/sword_leaf.py join the same table with the same uniform Catmull-Rom.",
+  "ja": "アマゾンソードの葉身の輪郭：主脈に沿った位置 s（0 = 葉柄から葉身に変わる所、1 = 先）ごとの半分の幅（いちばん広い所 = 1）。左右同じ。付け根は細いくさび形で葉柄へ流れ、4 割ほどの所がいちばん広く、先は細くとがる（参考写真 refs/plants/sword_ref_*.png）。src/plants/sword.ts と scripts/plants/sword_leaf.py が同じ表を、同じ一様 Catmull-Rom でつなぐ"
+ },
+ "merge.grunt-juvenile": {
+  "key": "names.isaki-young",
+  "zh": "伊佐木（幼鱼）",
+  "en": "Grunt (juvenile)",
+  "ja": "イサキ（幼魚）"
+ },
+ "merge.plush-cardinal-tetra": {
+  "key": "names.plush-cardinal-tetra",
+  "zh": "玩偶・宝莲灯",
+  "en": "Plush cardinal tetra",
+  "ja": "ぬいぐるみのカージナルテトラ"
+ },
+ "merge.plush-discus-blue-diamond": {
+  "key": "names.plush-discus-blue",
+  "zh": "玩偶・七彩神仙（蓝钻）",
+  "en": "Plush discus, blue diamond",
+  "ja": "ぬいぐるみのディスカス・青"
+ },
+ "merge.plush-discus-red-turquoise": {
+  "key": "names.plush-discus-red",
+  "zh": "玩偶・七彩神仙（红松石）",
+  "en": "Plush discus, red turquoise",
+  "ja": "ぬいぐるみのディスカス・赤"
+ },
+ "merge.t2828": {
+  "key": "motion.cruise.desc",
+  "zh": "平时的速度。慢鱼会摆几下尾、把身子拉直滑一段，如此反复",
+  "en": "Everyday cruising speed. Slow fish flick their tail a few times then glide straight, over and over",
+  "ja": "ふだんの速さ。ゆっくりの魚は尾を数回振っては体をまっすぐにして滑るのをくり返す"
+ },
+ "merge.t2836": {
+  "key": "motion.burst.desc",
+  "zh": "这条鱼最快的游法。从头到尾整个身子大幅摆动，鳍收起来",
+  "en": "The fish's top speed: the whole body undulates from head to tail, fins folded",
+  "ja": "その魚のいちばん速い泳ぎ。頭から尾まで体全体を大きくうねらせ、ひれを畳む"
+ },
+ "merge.t2844": {
+  "key": "motion.turn.desc",
+  "zh": "慢慢左右转方向。身子向转弯的一侧弓起，鳍像舵一样斜过来",
+  "en": "Turns slowly left and right. The body arcs into the turn and the fins tilt like a rudder",
+  "ja": "左右へゆっくり向きを変えながら泳ぐ。体が曲がる側へ弧になり、ひれを舵のように傾ける"
+ },
+ "merge.t2852": {
+  "key": "motion.hover.desc",
+  "zh": "停在原地呼吸。用胸鳍划水，眼睛骨碌碌转（鲈鱼会抬头，带鱼则立着游）",
+  "en": "Hovers in place breathing, sculling with the pectoral fins, eyes darting (rockfish tilt the head up; cutlassfish swim upright)",
+  "ja": "その場に止まって呼吸する。胸びれで漕ぎ、目がきょろきょろ動く（メバルは頭を上げ、タチウオは立ち泳ぎ）"
+ },
+ "merge.t2860": {
+  "key": "motion.range.desc",
+  "zh": "每 4 秒一次：把嘴和鳃盖张到最大、鳍全部张开，再贴回身上（活动范围的样本）",
+  "en": "Once every 4 seconds: mouth and gill covers open wide, fins spread fully, then fold back tight (a range-of-motion sample)",
+  "ja": "4 秒に 1 回、口とえらぶたをいっぱいに開け、ひれを大きく広げてから体にぴったり畳む（動かせる範囲の見本）"
+ },
+ "merge.t2868": {
+  "key": "motion.bite-shake.desc",
+  "zh": "咬住假饵小幅摇头。用脖子弯，身体也扭成 C 字",
+  "en": "Grips the lure and shakes its head a little; bends at the neck with the body flexed into a C",
+  "ja": "ルアーをくわえて小さく首を振る。首で曲げ、体も C 字にしなる"
+ },
+ "merge.t2876": {
+  "key": "motion.hooked.desc",
+  "zh": "中钩后大幅摆头挣扎，鳍全部张开",
+  "en": "Hooked and fighting: big head shakes, fins fully spread",
+  "ja": "針に掛かり、大きく首を振って粘る。ひれをいっぱいに広げる"
+ },
+ "merge.t2884": {
+  "key": "motion.tired.desc",
+  "zh": "脱力侧倒，尾巴慢慢地小幅摆动",
+  "en": "Strength gone, it keels over and gives small slow tail beats",
+  "ja": "力が抜けて横に倒れ、尾をゆっくり小さく振る"
+ },
+ "merge.t2892": {
+  "key": "motion.landed.desc",
+  "zh": "被提出水面挂在线上，摆尾扭动。鳃和嘴大张着喘气，眼睛盯着这边",
+  "en": "Lifted out and hanging from the line, twisting and beating its tail; gills and mouth gasp wide, an eye stares at you",
+  "ja": "抜き上げられて糸にぶら下がり、尾を振ってねじれる。えらと口を大きくあえがせ、目がこちらを見る"
+ },
+ "merge.t2900": {
+  "key": "motion.flopping.desc",
+  "zh": "躺在地板上扑腾。一开始很猛，渐渐变弱（每 2.4 秒重复一次）",
+  "en": "Flops on the floor: strong at first, then weaker and weaker (repeats every 2.4 s)",
+  "ja": "床に横たわってピチピチ跳ねる。はじめは強く、だんだん弱く（2.4 秒ごとにくり返す）"
+ },
+ "merge.t2975": {
+  "key": "dev.previous-build",
+  "zh": "（以前的拼装版）",
+  "en": "(previous assembled version)",
+  "ja": "（前の組み立て版）"
+ }
+}
