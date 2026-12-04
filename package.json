@@ -13,8 +13,8 @@
     "verify": "node tools/verify.mjs"
   },
   "devDependencies": {
-    "acorn": "^8.14.0",
-    "acorn-walk": "^8.3.4",
-    "prettier": "^3.3.3"
+    "acorn": "8.14.0",
+    "acorn-walk": "8.3.4",
+    "prettier": "3.3.3"
   }
 }

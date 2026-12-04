@@ -432,7 +432,7 @@ for (const page of pages) {
 /* ------------------------------------------------------------------ */
 /* 5. 格式化（可读性）                                                  */
 /* ------------------------------------------------------------------ */
-const npxEnv = { ...process.env, npm_config_cache: "/tmp/npmcache", HOME: process.env.HOME || "/tmp/npmhome" };
+const npxEnv = { ...process.env, npm_config_cache: process.env.npm_config_cache || "/tmp/npmcache" };
 try {
   execFileSync(
     "npx",

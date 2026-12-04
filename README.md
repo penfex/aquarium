@@ -46,7 +46,7 @@ aquarium/
 ```bash
 npm install                 # 只装 prettier / acorn（工具用）
 
-python3 tools/mirror.py _origin   # 1. 拉原站素材（需要能访问 cda-social.github.io）
+MIRROR_PROXY=http://192.168.2.251:7890 python3 tools/mirror.py _origin   # 1. 拉原站素材（走代理时设 MIRROR_PROXY；能直连就省略）
 node tools/prep-vendor.mjs        # 2. 整理 3D 运行时（改名 + 格式化）
 node tools/extract-i18n.mjs       # 3. 抽文案（改了 vendor 之后才需要）
 node tools/i18n-merge.mjs         # 4. 合并词表
@@ -106,6 +106,16 @@ node tools/verify.mjs http://127.0.0.1:8813   # 7. 逐页体检（默认按中�
 - 模型画廊「下载 zip」内嵌的 README 是原站英文/日文（属于模型包内容，未动）；
 - 部分鱼名仍是「中文正名 + 英文俗名」对照显示（这是原站设计，不是漏翻）；
 - VR(WebXR) 需要 https + Quest 3 真机验证，本地 http 只能确认入口按钮存在。
+
+## 部署
+
+仓库里**不放** `_origin/`（168 MB 素材）和 `dist/`（构建产物），所以直接把仓库推到 GitHub 并不会自带可访问的站点。三种做法：
+
+1. **GitHub Pages + Actions（已配好）**：`.github/workflows/pages.yml` 会在每次 push 到 `main` 时
+   自动「拉原站素材 → 整理运行时 → 校对词表 → 构建 → 发布」，线上地址形如 `https://<用户名>.github.io/<仓库>/`。
+   需要在仓库 Settings → Pages → Source 选择 **GitHub Actions**。
+2. **把 dist/ 一起提交**：改 `.gitignore` 去掉 `dist/`，仓库会变成 ~170 MB，但 clone 下来就能直接托管。
+3. **自己找地方托管**：`node tools/build.mjs` 之后把 `dist/` 整个丢到任意静态服务器 / 对象存储。
 
 ## 许可
 

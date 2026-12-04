@@ -10,9 +10,12 @@ import json, os, sys, urllib.request, urllib.error, urllib.parse, concurrent.fut
 
 BASE = "https://cda-social.github.io/aquarium/"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "_origin"
-PROXY = "http://192.168.2.251:7890"
-opener = urllib.request.build_opener(
-    urllib.request.ProxyHandler({"http": PROXY, "https": PROXY})
+# 需要走代理时设 MIRROR_PROXY（本机是 http://192.168.2.251:7890），默认直连
+PROXY = os.environ.get("MIRROR_PROXY", "")
+opener = (
+    urllib.request.build_opener(urllib.request.ProxyHandler({"http": PROXY, "https": PROXY}))
+    if PROXY
+    else urllib.request.build_opener()
 )
 
 want = {}  # relpath -> expected size (or None)

@@ -1,0 +1,54 @@
+# 用 GitHub Actions 拉原站素材 → 构建 → 发布到 GitHub Pages
+# 这样仓库里不用塞 170 MB 的贴图和模型，每次发布自动生成。
+name: build-and-deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 安装工具依赖（prettier / acorn）
+        run: npm install --no-audit --no-fund
+
+      - name: 拉原站素材（CC0，约 168 MB / 1114 个文件）
+        run: python3 tools/mirror.py _origin
+
+      - name: 整理 3D 运行时（去哈希改名 + 格式化）
+        run: node tools/prep-vendor.mjs
+
+      - name: 抽文案并校对（与仓库里的词表不一致会报错）
+        run: |
+          node tools/extract-i18n.mjs
+          node tools/i18n-merge.mjs
+
+      - name: 构建 dist/
+        run: node tools/build.mjs
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

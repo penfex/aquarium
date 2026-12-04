@@ -107,10 +107,7 @@ const npxEnv = {
   ...process.env,
   npm_config_cache: process.env.npm_config_cache || "/tmp/npmcache",
   HOME: process.env.HOME || "/tmp/npmhome",
-  https_proxy: process.env.https_proxy || "http://192.168.2.251:7890",
-  http_proxy: process.env.http_proxy || "http://192.168.2.251:7890",
-  npm_config_proxy: process.env.npm_config_proxy || "http://192.168.2.251:7890",
-  npm_config_https_proxy: process.env.npm_config_https_proxy || "http://192.168.2.251:7890",
+  // 代理沿用环境变量（本机需要时自己 export，CI 里不需要）
 };
 try {
   execFileSync("npx", ["--yes", "prettier@3.3.3", "--write", "--log-level", "warn", ...written], {
