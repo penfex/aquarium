@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#01020a" />
+    <meta name="robots" content="noindex" />
+    <title>404 找不到这个水槽｜水族馆</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <style>
+      :root {
+        --bg: #01020a;
+        --text: #e6ecff;
+        --muted: #93a0c8;
+        --line: #aabeff29;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        min-height: 100%;
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+      }
+      main {
+        max-width: 620px;
+        margin: 0 auto;
+        padding: 18vh 24px 96px;
+        text-align: center;
+      }
+      .code {
+        font-size: 13px;
+        letter-spacing: 0.42em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 14px 0 0;
+        font-size: clamp(26px, 5vw, 40px);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      p {
+        margin: 18px 0 0;
+        font-size: 15px;
+        line-height: 1.9;
+        color: #c3cdee;
+      }
+      p small {
+        display: block;
+        margin-top: 6px;
+        font-size: 12.5px;
+        color: var(--muted);
+        letter-spacing: 0.02em;
+      }
+      a.back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 34px;
+        padding: 11px 20px 11px 16px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--text);
+        text-decoration: none;
+        font-size: 14px;
+        background: rgba(12, 18, 40, 0.6);
+        transition: border-color 0.25s, background 0.25s;
+      }
+      a.back:hover { border-color: #bed2ff73; background: rgba(22, 32, 66, 0.85); }
+      a.back svg { width: 15px; height: 15px; flex: none; }
+      .bubbles { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+      .bubbles i {
+        position: absolute;
+        bottom: -40px;
+        border-radius: 50%;
+        background: #ffffff1f;
+        border: 1px solid #ffffff33;
+        animation: rise linear infinite;
+      }
+      @keyframes rise {
+        to { transform: translateY(-115vh); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) { .bubbles i { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div class="bubbles" aria-hidden="true">
+      <i style="left: 12%; width: 10px; height: 10px; animation-duration: 15s; animation-delay: -2s"></i>
+      <i style="left: 27%; width: 6px; height: 6px; animation-duration: 19s; animation-delay: -7s"></i>
+      <i style="left: 61%; width: 14px; height: 14px; animation-duration: 17s; animation-delay: -4s"></i>
+      <i style="left: 74%; width: 8px; height: 8px; animation-duration: 22s; animation-delay: -11s"></i>
+      <i style="left: 88%; width: 11px; height: 11px; animation-duration: 16s; animation-delay: -6s"></i>
+    </div>
+    <main>
+      <div class="code">404</div>
+      <h1>这个水槽里没有那条鱼</h1>
+      <p>
+        你要找的页面不存在，或者已经被捞走了。
+        <small>This page does not exist — it may have swum away.</small>
+      </p>
+      <a class="back" href="/">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg>
+        回到水族馆首页
+      </a>
+    </main>
+  </body>
+</html>
