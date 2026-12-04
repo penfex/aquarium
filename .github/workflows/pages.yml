@@ -32,8 +32,13 @@ jobs:
       - name: 安装工具依赖（prettier / acorn）
         run: npm install --no-audit --no-fund
 
-      - name: 拉原站素材（CC0，约 168 MB / 1114 个文件）
-        run: python3 tools/mirror.py _origin
+      - name: 素材（仓库自带 _origin/ 快照；缺了才去原站拉）
+        run: |
+          if [ -f _origin/kit/manifest.json ]; then
+            echo "使用仓库内的素材快照：$(find _origin -type f | wc -l) 个文件，$(du -sh _origin | cut -f1)"
+          else
+            python3 tools/mirror.py _origin
+          fi
 
       - name: 整理 3D 运行时（去哈希改名 + 格式化）
         run: node tools/prep-vendor.mjs

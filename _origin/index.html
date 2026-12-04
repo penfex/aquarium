@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#01020a" />
+    <title>なちゃっと水族館｜Nachat's Aquarium</title>
+    <meta name="description" content="ブラウザで見る小さな水族館。カージナルテトラとディスカスの水草水槽と、餌やり体験ができるイカの赤ちゃん水槽・親水槽。泳いでいる魚たちの 3D モデルは CC0 で無料配布しています。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="なちゃっと水族館" />
+    <meta property="og:title" content="なちゃっと水族館｜Nachat's Aquarium" />
+    <meta property="og:description" content="ブラウザで水槽を見ることができます。泳いでいる魚たちのモデルは無料で配布しています。" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" />
+    <script>
+      // 英語で見ている人に、日本語が一瞬見えないよう、言語を先に決める（src/site/site.ts と同じ決め方）
+      try {
+        var l = localStorage.getItem('nachat.lang') || localStorage.getItem('gachi-fishing.lang');
+        document.documentElement.lang = l === 'ja' || l === 'en' ? l : /^ja/i.test(navigator.language || 'ja') ? 'ja' : 'en';
+      } catch (e) {}
+    </script>
+    <style>:root{--bg:#01020a;--text:#e6ecff;--muted:#93a0c8;--faint:#5d6890;--line:#aabeff29;--glow:#8fb6ff}*{box-sizing:border-box}html,body{background:var(--bg);color:var(--text);margin:0;font-family:system-ui,Hiragino Sans,Yu Gothic UI,Noto Sans JP,sans-serif}a{color:inherit}.en-only,html[lang=en] .ja-only{display:none}html[lang=en] .en-only{display:revert}.hero{color:#17365f;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.2 0 0 0 0 0.35 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(at 50% 38%,#e4f6fd 0%,#e4f6fd00 60%),linear-gradient(#c6ecfa 0%,#a6dcf1 60%,#8ccfea 100%);justify-content:center;align-items:center;min-height:clamp(280px,36svh,350px);padding:60px 24px 66px;font-family:Zen Maru Gothic,system-ui,Hiragino Maru Gothic ProN,Hiragino Sans,sans-serif;display:flex;position:relative;overflow:hidden}.bunting{pointer-events:none;filter:drop-shadow(0 3px 2px #17365f2e);width:100%;height:96px;position:absolute;top:0;left:0;overflow:visible}.stickers img{left:var(--x);top:var(--y);height:auto;width:clamp(36px, calc(var(--w) * .62vw), calc(var(--w) * 8.5px));transform:rotate(var(--r)) scaleX(var(--f,1));transform-origin:50%;filter:drop-shadow(0 5px 4px #17365f47);animation:bob var(--t,4.6s) ease-in-out var(--d,0s) infinite alternate;position:absolute}@keyframes bob{0%{transform:translateY(0) rotate(var(--r)) scaleX(var(--f,1))}to{transform:translateY(-9px) rotate(calc(var(--r) + 4deg)) scaleX(var(--f,1))}}.bubbles i{left:var(--x);top:var(--y);width:var(--s);aspect-ratio:1;animation:rise 5s ease-in-out var(--d,0s) infinite alternate;background:#ffffff47;border:3px solid #fff;border-radius:50%;position:absolute;box-shadow:inset -3px -3px #ffffff8c,0 3px 3px #17365f26}@keyframes rise{to{transform:translateY(-12px)}}@media (prefers-reduced-motion:reduce){.stickers img,.bubbles i{animation:none}}@media (width>=761px) and (width<=1280px){.stickers .inner{display:none}.stickers .near{left:var(--nx)}}.hero-text{z-index:1;text-align:center;position:relative}.eyebrow{letter-spacing:.24em;color:#3b6ea3;margin:0 0 4px;font-size:12px;font-weight:700}h1{letter-spacing:.06em;color:#1d4f8c;-webkit-text-stroke:.2em #fff;paint-order:stroke fill;white-space:nowrap;filter:drop-shadow(0 5px 4px #17365f40);margin:0;font-size:clamp(30px,3.8vw,46px);font-weight:900;line-height:1.15}html[lang=en] h1{letter-spacing:.01em}.lead{color:#24466f;background:#ffffffb8;border-radius:14px;margin:14px 0 0;padding:8px 18px;font-size:clamp(13px,1.1vw,14px);font-weight:700;line-height:1.7;display:inline-block;transform:rotate(-1deg);box-shadow:0 3px #17365f1f}.waves{filter:drop-shadow(0 -3px 2px #17365f2e);width:100%;height:52px;position:absolute;bottom:-1px;left:0;right:0}main{max-width:1120px;margin:0 auto;padding:8px 24px 40px}h2{letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:48px 0 18px;font-size:13px;font-weight:600}main>h2:first-child{margin-top:8px}.vr-note{color:var(--muted);margin:-6px 0 18px;font-size:13px}.vr-note summary{cursor:pointer;align-items:center;gap:7px;list-style:none;display:inline-flex}.vr-note summary::-webkit-details-marker{display:none}.vr-note summary:hover,.vr-note[open] summary{color:var(--text)}.vr-note summary svg{flex:none;width:18px;height:18px}.vr-note summary .more{color:var(--faint);text-underline-offset:3px;font-size:12px;text-decoration:underline}.vr-note .chev{width:12px;height:12px;transition:transform .2s}.vr-note[open] .chev{transform:rotate(180deg)}.vr-note .body{border:1px solid var(--line);color:#c3cdee;background:#ffffff08;border-radius:12px;max-width:640px;margin-top:10px;padding:12px 18px;font-size:13px;line-height:1.75}.vr-note .body p{margin:0}.vr-note .body ol{margin:6px 0;padding-left:1.4em}.vr-note .body .tested{color:#d9b977;margin-top:6px}.tanks{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;display:grid}@media (width<=1000px){.tanks{grid-template-columns:repeat(2,minmax(0,1fr))}.tanks .card:first-child{aspect-ratio:16/7;grid-column:1/-1}}.card{border:1px solid var(--line);aspect-ratio:16/10;background:#070b1c;border-radius:18px;text-decoration:none;transition:border-color .3s,transform .3s,box-shadow .3s;display:block;position:relative;overflow:hidden}.card img{object-fit:cover;width:100%;height:100%;transition:transform .8s;position:absolute;inset:0}.card:after{content:"";background:linear-gradient(#01020a00 40%,#01020ae0 100%);position:absolute;inset:0}.card:hover{border-color:#bed2ff73;transform:translateY(-3px);box-shadow:0 18px 50px #00000080}.card:hover img{transform:scale(1.05)}.card .txt{z-index:1;padding:22px 24px;position:absolute;bottom:0;left:0;right:0}.card h3{letter-spacing:.04em;margin:0;font-size:clamp(19px,2.2vw,24px);font-weight:600}.card p{color:#c3cdee;margin:6px 0 0;font-size:14px;line-height:1.6}.card p.find{color:#ffe3a3;margin-top:2px}.card .go{z-index:1;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:#e6eeff24;border:1px solid #e6eeff4d;border-radius:50%;place-items:center;width:40px;height:40px;transition:background .3s;display:grid;position:absolute;bottom:22px;right:20px}.card:hover .go{background:#e6eeff4d}.card .go svg{width:16px;height:16px}.card .txt{padding-right:76px}.card .feed{z-index:1;letter-spacing:.06em;color:#ffe3a3;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:#281e088c;border:1px solid #ffd16680;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;position:absolute;top:14px;right:14px}.models{aspect-ratio:auto;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:300px;display:grid}.models:after{display:none}.models .pic{position:relative;overflow:hidden}.models .pic:after{content:"";background:linear-gradient(90deg,#070b1c00 60%,#070b1c 100%);position:absolute;inset:0}.models .txt{flex-direction:column;justify-content:center;padding:32px 36px;display:flex;position:relative}.models p{font-size:14.5px;line-height:1.8}.tags{flex-wrap:wrap;gap:8px;margin-top:18px;display:flex}.tags span{letter-spacing:.04em;color:#c9d4f4;border:1px solid var(--line);background:#ffffff08;border-radius:999px;padding:5px 11px;font-size:12px}.tags .cc0{color:#ffd98a;border-color:#ffd16659}.models p.caution{color:#d9b977;margin-top:12px;font-size:12.5px;line-height:1.7}.models .go{margin-top:22px;position:static}footer{border-top:1px solid var(--line);max-width:1120px;color:var(--faint);flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin:0 auto;padding:32px 24px 48px;font-size:12.5px;line-height:1.7;display:flex}footer .name{color:var(--muted);letter-spacing:.08em}.x-link{color:var(--muted);align-items:center;gap:7px;margin-top:10px;text-decoration:none;display:inline-flex}.x-link svg{fill:currentColor;width:13px;height:13px}.x-link:hover{color:var(--text);text-decoration:underline}.dev{color:#4a5478;font-size:11px;text-decoration:none}.dev:hover{color:var(--muted);text-decoration:underline}@media (width<=760px){.hero{min-height:0;padding:116px 16px 124px}h1{font-size:clamp(28px,8.8vw,36px)}.lead{font-size:13px}.stickers img{left:var(--mx);top:var(--my);width:calc(var(--mw,0) * .7vw)}.stickers img:not([style*=--mx]),.bubbles i:not(.m){display:none}.lead{padding:10px 12px}.waves{height:44px}main{padding:16px 16px 32px}footer{padding:28px 16px 40px}.tanks{grid-template-columns:1fr;gap:14px}.tanks .card:first-child{aspect-ratio:16/10}.models{grid-template-columns:1fr}.models .pic{aspect-ratio:16/9}.models .pic:after{background:linear-gradient(#070b1c00 55%,#070b1c 100%)}.models .txt{padding:4px 20px 24px}.card .txt{padding:18px 70px 18px 18px}.card .go{bottom:18px;right:16px}h2{margin-top:36px}}</style>
+    <script type="module" crossorigin src="./assets/main-pkZdBL8_.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/site-BOLqZVQX.js">
+  </head>
+  <body>
+    <header class="hero">
+      <svg class="bunting" aria-hidden="true"></svg>
+      <div class="bubbles" aria-hidden="true">
+        <i style="--x: 11%; --y: 38%; --s: 26px; --d: 0s"></i>
+        <i style="--x: 13.5%; --y: 30%; --s: 14px; --d: -1s"></i>
+        <i style="--x: 33%; --y: 62%; --s: 18px; --d: -2s"></i>
+        <i style="--x: 74%; --y: 64%; --s: 22px; --d: -0.5s"></i>
+        <i style="--x: 88%; --y: 36%; --s: 16px; --d: -1.6s"></i>
+        <i style="--x: 90.5%; --y: 29%; --s: 10px; --d: -2.4s"></i>
+        <i style="--x: 58%; --y: 12%; --s: 14px; --d: -3s"></i>
+        <i style="--x: 46%; --y: 86%; --s: 12px; --d: -1.2s"></i>
+        <i class="m" style="--x: 33%; --y: 90px; --s: 11px; --d: -0.8s"></i>
+        <i class="m" style="--x: 58%; --y: 84px; --s: 9px; --d: -2s"></i>
+        <i class="m" style="--x: 33%; --y: calc(100% - 74px); --s: 11px; --d: -1.4s"></i>
+      </div>
+      <div class="stickers" aria-hidden="true">
+        <img src="home/stickers/madai.webp" alt="" style="--x: 3%; --y: 24%; --w: 12; --r: -8deg; --d: 0s; --mx: 3%; --my: 56px; --mw: 28" />
+        <img src="home/stickers/discus_blue.webp" alt="" style="--x: 15%; --y: 50%; --w: 8.5; --r: 6deg; --d: -1.2s; --mx: 40%; --my: 56px; --mw: 17" />
+        <img class="inner" src="home/stickers/cardinal.webp" alt="" style="--x: 23%; --y: 25%; --w: 9; --r: 5deg; --f: -1; --d: -2.1s" />
+        <img src="home/stickers/kasago.webp" alt="" style="--x: 4%; --y: 60%; --w: 10; --r: -4deg; --f: -1; --d: -0.6s" />
+        <img class="near" src="home/stickers/aori.webp" alt="" style="--nx: 12%; --x: 19%; --y: 74%; --w: 10.5; --r: -3deg; --d: -3s; --mx: 6%; --my: calc(100% - 82px); --mw: 29" />
+        <img src="home/stickers/kihada.webp" alt="" style="--x: 77%; --y: 22%; --w: 14; --r: 7deg; --f: -1; --d: -1.6s; --mx: 64%; --my: 58px; --mw: 31" />
+        <img src="home/stickers/discus_red.webp" alt="" style="--x: 79%; --y: 50%; --w: 8.5; --r: -6deg; --f: -1; --d: -2.6s; --mx: 42%; --my: calc(100% - 100px); --mw: 17" />
+        <img class="inner" src="home/stickers/isaki_young.webp" alt="" style="--x: 68%; --y: 24%; --w: 9.5; --r: -5deg; --d: -0.3s" />
+        <img src="home/stickers/kouika.webp" alt="" style="--x: 87%; --y: 62%; --w: 10; --r: 5deg; --f: -1; --d: -3.4s" />
+        <img class="near" src="home/stickers/saba.webp" alt="" style="--nx: 77%; --x: 70%; --y: 74%; --w: 11; --r: 3deg; --f: -1; --d: -1.9s; --mx: 66%; --my: calc(100% - 92px); --mw: 29" />
+      </div>
+      <div class="hero-text">
+        <p class="eyebrow"><span class="ja-only">Nachat's Aquarium</span><span class="en-only">なちゃっと水族館</span></p>
+        <h1><span class="ja-only">なちゃっと水族館</span><span class="en-only">Nachat's Aquarium</span></h1>
+        <p class="lead">
+          <span class="ja-only">ブラウザで水槽を見ることができます。<br />泳いでいる魚たちのモデルは無料で配布しています。<br />今後暇な時に追加予定です。</span>
+          <span class="en-only">Watch the aquarium tanks right in your browser.<br />The models of the fish swimming here are free to download.<br />More will be added whenever I have time.</span>
+        </p>
+      </div>
+      <svg class="waves" viewBox="0 0 1440 86" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#6cbde0" d="M0 34 C 120 6 240 6 360 30 S 600 58 720 30 S 960 4 1080 28 S 1320 56 1440 26 V 86 H 0 Z" />
+        <path fill="#01020a" d="M0 60 C 140 36 260 38 380 58 S 620 82 740 60 S 980 34 1100 54 S 1320 78 1440 52 V 86 H 0 Z" />
+      </svg>
+    </header>
+
+    <main>
+      <h2><span class="ja-only">水槽</span><span class="en-only">Tanks</span></h2>
+      <details class="vr-note">
+        <summary>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h15A1.5 1.5 0 0 1 21 8.5v7a1.5 1.5 0 0 1-1.5 1.5h-4l-2-2.5h-3l-2 2.5h-4A1.5 1.5 0 0 1 3 15.5z" /><circle cx="8" cy="11.5" r="1.6" /><circle cx="16" cy="11.5" r="1.6" /></svg>
+          <span class="ja-only">どの水槽も VR 対応</span><span class="en-only">Every tank works in VR</span>
+          <span class="more"><span class="ja-only">入り方</span><span class="en-only">How to enter</span></span>
+          <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
+        </summary>
+        <div class="body">
+          <p class="ja-only">VR ゴーグルのブラウザで開くと、水槽の中に入れます。</p>
+          <p class="en-only">Open a tank in a VR headset's browser and you can step inside it.</p>
+          <ol class="ja-only">
+            <li>Quest 3 のブラウザで、このページから水槽を開く</li>
+            <li>読み込みが終わったら、ブラウザに出る VR のボタンか、画面の下の「VR で入る」を押す</li>
+          </ol>
+          <ol class="en-only">
+            <li>Open a tank from this page in the Quest 3 browser</li>
+            <li>Once it has loaded, press the browser's VR button or "Enter in VR" at the bottom of the screen</li>
+          </ol>
+          <p class="tested ja-only">※ Quest 3 でしか試していません。ほかの VR ゴーグルでは、うまく動かないことがあります。</p>
+          <p class="tested en-only">Only tested on Quest 3. It may not work well on other headsets.</p>
+        </div>
+      </details>
+      <div class="tanks">
+        <a class="card" href="tetra-tank.html">
+          <img src="home/tetra-card.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">カージナルテトラの水槽</span><span class="en-only">Cardinal Tetra Tank</span></h3>
+            <p><span class="ja-only">赤と青に光る小さな魚の群れと、ディスカスが泳ぐ水草の水槽</span><span class="en-only">A planted tank with a glowing school of cardinal tetras and discus</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="oikawa-tank.html">
+          <img src="home/oikawa-card.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">日本淡水魚の水槽</span><span class="en-only">Japanese Freshwater Fish Tank</span></h3>
+            <p><span class="ja-only">婚姻色のオイカワが泳ぐ川の水槽</span><span class="en-only">Pale chubs in breeding colors in a river tank</span></p>
+            <p class="find"><span class="ja-only">手長エビを探してみよう。</span><span class="en-only">Can you find the long-armed prawn?</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="ikesu-tank.html">
+          <img src="home/ikesu-card.webp" alt="" loading="lazy" />
+          <div class="txt">
+            <h3><span class="ja-only">寿司屋のイケス</span><span class="en-only">Sushi Shop Live Tank</span></h3>
+            <p><span class="ja-only">アジやサバ、マダイ、カサゴ、タチウオなど海の魚が泳ぐ、寿司屋のいけす</span><span class="en-only">A sushi shop's live tank with jack mackerel, mackerel, red sea bream, scorpionfish, cutlassfish and more</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="chinanago-tank.html">
+          <img src="home/chinanago-card.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">チンアナゴ水槽</span><span class="en-only">Garden Eel Tank</span></h3>
+            <p><span class="ja-only">白い砂から顔を出すチンアナゴとニシキアナゴの水槽</span><span class="en-only">Spotted and splendid garden eels peeking out of white sand</span></p>
+            <p class="find"><span class="ja-only">ゲーミングチンアナゴもいるよ。</span><span class="en-only">There's a gaming garden eel too.</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="squid-baby-tank.html">
+          <img src="home/squid.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">イカの赤ちゃん水槽</span><span class="en-only">Baby Squid Tank</span></h3>
+            <p><span class="ja-only">半透明の小さなイカの群れが、ひれを波打たせて漂う水槽</span><span class="en-only">A school of tiny see-through squid drifting on rippling fins</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="squid-adult-tank.html">
+          <img src="home/squid-adults.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">イカの親水槽</span><span class="en-only">Adult Squid Tank</span></h3>
+            <p><span class="ja-only">大きなアオリイカ 2 匹がじっと浮かぶ水槽</span><span class="en-only">Two big bigfin reef squid hovering quietly</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+        <a class="card" href="plush-tank.html">
+          <img src="home/plush-card.webp" alt="" loading="lazy" />
+          <span class="feed"><span class="ja-only">餌やり体験できます</span><span class="en-only">Try feeding</span></span>
+          <div class="txt">
+            <h3><span class="ja-only">ぬいぐるみ水槽</span><span class="en-only">Plush Tank</span></h3>
+            <p><span class="ja-only">ぬいぐるみの魚たちが泳ぐ、布でできた水槽</span><span class="en-only">Plush fish in a tank made of fabric</span></p>
+          </div>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </a>
+      </div>
+
+      <h2><span class="ja-only">素材</span><span class="en-only">Free assets</span></h2>
+      <a class="card models" href="models-gallery.html">
+        <div class="pic"><img src="home/models.webp" alt="" loading="lazy" /></div>
+        <div class="txt">
+          <h3><span class="ja-only">配布 3D モデル</span><span class="en-only">Free 3D models</span></h3>
+          <div class="tags">
+            <span class="ja-only">海水魚</span><span class="en-only">Saltwater fish</span>
+            <span class="ja-only">淡水魚</span><span class="en-only">Freshwater fish</span>
+            <span class="ja-only">イカ</span><span class="en-only">Squid</span>
+            <span class="ja-only">エビ</span><span class="en-only">Shrimp</span>
+            <span class="ja-only">その他オブジェクト</span><span class="en-only">Other objects</span>
+            <span class="cc0">CC0</span>
+          </div>
+          <p class="caution">
+            <span class="ja-only">※ 生物学的な正しさは保証しません。あくまで、その魚「風」の 3D モデルです。</span>
+            <span class="en-only">* Biological accuracy is not guaranteed. These are 3D models in the style of each species, not exact replicas.</span>
+          </p>
+          <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </div>
+      </a>
+    </main>
+
+    <footer>
+      <div>
+        <div class="name">なちゃっと水族館 · Nachat's Aquarium</div>
+        <div><span class="ja-only">3D モデルと動きのプログラムは CC0（パブリックドメイン）です。</span><span class="en-only">3D models and motion code are CC0 (public domain).</span></div>
+        <div><span class="ja-only">水槽の動画化、画像化して素材として使う。例えば配信の背景に使うなど営利であってもご自由にご利用いただけます。水槽がコンテンツのメインになってしまってもOKです。</span><span class="en-only">Feel free to record the tanks as video or images and use them as material, for example as a stream background, even commercially. It's fine even if the tank becomes the main content.</span></div>
+        <a class="x-link" href="https://x.com/nachat_dayo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>@nachat_dayo</a>
+      </div>
+      <!-- 開発中の確かめのギャラリー（check-gallery.html）への小さなリンク -->
+      <a class="dev" href="check-gallery.html">開発中</a>
+    </footer>
+
+  </body>
+</html>

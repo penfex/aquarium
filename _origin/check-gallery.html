@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja" data-check="1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e1622" />
+    <title>確かめのギャラリー（開発用）｜なちゃっと水族館</title>
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="海水魚・淡水魚・イカ（アオリイカ・コウイカ）・エビ（レッドビーシュリンプ・テナガエビ）の 3D モデルと動き。CC0 で自由に使えます。" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="なちゃっと水族館" />
+    <meta property="og:title" content="魚・イカ・エビの 3D モデル｜なちゃっと水族館" />
+    <meta property="og:description" content="海水魚・淡水魚・イカ・エビの 3D モデルと動き。CC0 で自由に使えます。" />
+    <style>:root{--bg:#0e1622;--panel:#131e2c;--line:#22324a;--chip:#1c2a3c;--chip-hover:#283a52;--text:#e8eef4;--muted:#93a8bd;--accent:#ffd166;--blue:#2f80ed}*{box-sizing:border-box}html,body{background:var(--bg);height:100%;color:var(--text);margin:0;font-family:Hiragino Sans,Noto Sans JP,Yu Gothic UI,system-ui,sans-serif}body{grid-template-columns:minmax(0,1fr) 380px;height:100dvh;display:grid;overflow:hidden}.hidden{display:none!important}.nb{white-space:nowrap}.local .web-only{display:none!important}#stage{background:radial-gradient(at 50% 40%,#2a4a63 0%,#14263a 60%,#0c1520 100%);min-width:0;min-height:0;position:relative}#stage canvas{touch-action:none;width:100%;height:100%;display:block}.over{pointer-events:none;position:absolute}#title{top:16px;left:20px}#title h1{letter-spacing:.03em;margin:0;font-size:20px}#title p{color:var(--muted);margin:4px 0 0;font-size:13px}#title a{pointer-events:auto;color:var(--muted)}#now{bottom:16px;left:20px;right:20px}#now .name{font-size:26px;font-weight:700}#now .name small{color:var(--muted);margin-left:8px;font-size:14px;font-weight:400}#stage-tools{pointer-events:auto;gap:6px;display:flex;top:14px;right:14px}#stage.air{background:radial-gradient(at 50% 40%,#d3e6f2 0%,#a9c9df 60%,#86aac4 100%)}#stage.air #title,#stage.air #now .name{color:#13202e}#stage.air #title p,#stage.air #title a,#stage.air #now .name small{color:#3d5468}body:not(.local) #title{top:62px}body:not(.local) aside{padding-top:62px}body[data-mode=objects] #slow{display:none!important}#loading{color:var(--muted);justify-content:center;align-items:center;font-size:14px;display:flex;inset:0}aside{background:var(--panel);border-left:1px solid var(--line);min-height:0;padding:16px 16px 28px;overflow-y:auto}h2{letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin:18px 0 8px;font-size:12px;font-weight:600}section:first-of-type h2{margin-top:0}.tabs{border:1px solid var(--line);background:#0f1824;border-radius:11px;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:-4px 0 16px;padding:4px;display:grid}.tabs button{text-align:center;white-space:nowrap;color:var(--muted);background:0 0;grid-column:span 3;padding:8px 2px;font-size:12.5px;font-weight:600}.tabs button:hover{background:var(--chip);color:var(--text)}.tabs button.on{background:var(--blue);color:#fff}body:not([data-mode=fish]) [data-for~=fish]:not([data-for~=other]),body:not([data-mode=other]) [data-for~=other]:not([data-for~=fish]),body[data-mode=objects] [data-for~=fish],body:not([data-mode=objects]) [data-for=objects]{display:none!important}.pager{flex-wrap:wrap;align-items:center;gap:4px;margin-top:8px;display:flex}.pager:empty{display:none}.pager button{text-align:center;min-width:32px;padding:5px 8px;font-size:13px}.pager button:disabled{opacity:.35;cursor:default}.pager button:disabled:hover{background:var(--chip)}.pager .count{color:var(--muted);margin-left:auto;font-size:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;display:grid}button,.btn{background:var(--chip);color:var(--text);font:inherit;text-align:left;cursor:pointer;border:0;border-radius:9px;padding:8px 10px;font-size:14px;text-decoration:none;display:block}button:hover,.btn:hover{background:var(--chip-hover)}button.on{background:var(--blue)}button small,.btn small{color:var(--muted);font-size:11px;display:block}button.on small{color:#dce9fb}.fish-item{position:relative}.fish-item>button{width:100%;height:100%;padding-right:30px}.fish-item.passed>button{box-shadow:inset 3px 0 #4cc38a}.fish-item .pass{accent-color:#4cc38a;cursor:pointer;width:17px;height:17px;margin:0;position:absolute;top:8px;right:8px}.row{gap:6px;display:flex}.row>*{text-align:center;flex:1 1 0}.tool{text-align:center;background:#131e2ccc;padding:6px 10px;font-size:13px}.dl{gap:6px;display:grid}.btn.main{background:var(--blue);text-align:center;padding:12px;font-weight:600}.btn.main:hover{background:#4a93f2}.btn.main small{color:#dce9fb;font-weight:400}.box{border:1px solid var(--line);color:#c6d4e1;background:#0f1824;border-radius:9px;margin-top:10px;padding:10px 12px;font-size:13px;line-height:1.65}.box b{color:var(--text)}.box code{background:var(--chip);border-radius:4px;padding:1px 5px;font-size:12px}.lic{border-color:#ffd16659}.lic b{color:var(--accent)}.model-note{color:#ecdcb6;background:#ffd1661a;border:1px solid #ffd1668c;border-left-width:4px;margin:-4px 0 14px;padding:10px 12px 10px 42px;font-size:12.5px;line-height:1.7;position:relative}.model-note:before{content:"";background:var(--accent);width:20px;height:20px;-webkit-mask:var(--warn-icon) center / contain no-repeat;-webkit-mask:var(--warn-icon) center / contain no-repeat;mask:var(--warn-icon) center / contain no-repeat;position:absolute;top:11px;left:12px}.model-note b{color:var(--accent)}.model-note:empty{display:none}:root{--warn-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 1 21h22L12 2zm-1 7h2v6h-2V9zm0 8h2v2h-2v-2z'/%3E%3C/svg%3E")}.lic .caution{color:#d9b977}.stats{color:var(--muted);margin-top:8px;font-size:12px}a{color:#8fc1ff}@media (width<=760px){body{grid-template-rows:52dvh minmax(0,1fr);grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line);flex-direction:column;padding-top:12px;display:flex}.tabs,.model-note{order:-2}.tabs{margin:0 0 12px}#secMotion{order:-1}#secMotion h2{margin-top:0}#secFish h2{margin-top:18px}#fishList{grid-template-rows:repeat(2,auto);grid-template-columns:none;grid-auto-columns:128px;grid-auto-flow:column;padding-bottom:4px;overflow-x:auto}#title{max-width:calc(100% - 200px);top:12px;left:16px}#stage-tools{top:10px;right:10px}body:not(.local) #title,body:not(.local) #stage-tools{top:60px}body:not(.local) aside{padding-top:12px}#title h1{font-size:17px}#now{bottom:10px;left:16px;right:16px}#now .name{font-size:20px}#motionList{grid-template-columns:repeat(2,minmax(0,1fr))}button,.btn{padding:7px 8px;font-size:13px}}</style>
+    <script type="module" crossorigin src="./assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
+    <script type="module" crossorigin src="./assets/three.core-CNMQb0cp.js"></script>
+    <script type="module" crossorigin src="./assets/three.module-DNR_swuI.js"></script>
+    <script type="module" crossorigin src="./assets/RoomEnvironment-DNbf0tVp.js"></script>
+    <script type="module" crossorigin src="./assets/quality-CLzVfoMz.js"></script>
+    <script type="module" crossorigin src="./assets/pect-shader-BgglQzb8.js"></script>
+    <script type="module" crossorigin src="./assets/BufferGeometryUtils-rHtXEACi.js"></script>
+    <script type="module" crossorigin src="./assets/GLTFLoader-C2LkNheZ.js"></script>
+    <script type="module" crossorigin src="./assets/tetra-D_OiR-Mk.js"></script>
+    <script type="module" crossorigin src="./assets/oikawa-Q82EjjEl.js"></script>
+    <script type="module" crossorigin src="./assets/swim-style-Ch3m3idl.js"></script>
+    <script type="module" crossorigin src="./assets/merge-B2pjIyLP.js"></script>
+    <script type="module" crossorigin src="./assets/look-BhzAG61e.js"></script>
+    <script type="module" crossorigin src="./assets/rocks-Bhf3r5GD.js"></script>
+    <script type="module" crossorigin src="./assets/shape-T1wz9PAI.js"></script>
+    <script type="module" crossorigin src="./assets/sword-B8znKexR.js"></script>
+    <script type="module" crossorigin src="./assets/site-BOLqZVQX.js"></script>
+    <script type="module" crossorigin src="./assets/preload-helper-DclECHGd.js"></script>
+    <script type="module" crossorigin src="./assets/gallery-j2rPaGHr.js"></script>
+  </head>
+  <body data-tab="sea" data-mode="fish">
+    <main id="stage">
+      <div class="over" id="title">
+        <h1 id="pageTitle">海水魚のモデル</h1>
+        <p id="from" data-i18n="from">ゲーム「<a href="https://cda-social.github.io/fish/">ガチ釣りシミュレーターVR</a>」から</p>
+      </div>
+      <div class="over" id="stage-tools">
+        <button class="tool" id="slow" data-i18n="slow">スロー</button>
+        <button class="tool" id="resetView" data-i18n="resetView">視点を戻す</button>
+      </div>
+      <div class="over" id="now">
+        <div class="name" id="nowName"></div>
+      </div>
+      <div class="over" id="loading" data-i18n="loading">読み込み中…</div>
+    </main>
+
+    <aside>
+      <nav class="tabs" id="tabs">
+        <button data-tab="sea" data-i18n="tabSea">海水魚</button>
+        <button data-tab="reef" data-i18n="tabReef">熱帯海水魚</button>
+        <button data-tab="fresh" data-i18n="tabFresh">淡水魚</button>
+        <button data-tab="tropical" data-i18n="tabTropical">熱帯淡水魚</button>
+        <button data-tab="plush" data-i18n="tabPlush">ぬいぐるみ</button>
+        <button data-tab="other" data-i18n="tabOther">その他</button>
+        <button data-tab="objects" data-i18n="tabObjects">オブジェクト</button>
+      </nav>
+
+      <!-- glb・FBX のモデルがないタブ（淡水魚・その他・オブジェクト）の注意。文は gallery.ts の KITS の noModel から。海水魚では空で隠れる -->
+      <div class="box model-note" id="modelNote"></div>
+
+      <section id="secFish" data-for="fish other">
+        <h2 id="hList">魚</h2>
+        <div class="grid" id="fishList"></div>
+        <!-- 魚のタブの一覧は 20 匹ずつ。ページの番号（gallery.ts の buildLists） -->
+        <div class="pager" id="pager"></div>
+      </section>
+
+      <section id="secMotion" data-for="fish other">
+        <h2 data-i18n="hMotion">動き</h2>
+        <div class="grid" id="motionList"></div>
+      </section>
+
+      <section data-for="fish other">
+      <h2 data-i18n="hDetail">形</h2>
+      <div class="row" id="detailList">
+        <button data-detail="high" class="on" data-i18n="detailHigh">細かい形</button>
+        <button data-detail="low" data-i18n="detailLow">軽い形（遠く用）</button>
+      </div>
+      <div class="stats" id="stats"></div>
+      </section>
+
+      <section id="secObjects" data-for="objects">
+        <div id="objList"></div>
+        <div class="stats" id="objStats"></div>
+      </section>
+
+      <section>
+      <div class="box lic" data-i18n="license">
+        <b>CC0 1.0（パブリックドメイン）</b><br />
+        モデル・テクスチャ・動きのプログラム、すべて改変・再配布・商用利用が自由です。許可もクレジット表記もいりません。<br />
+        <span class="caution">※ 生物学的な正しさは保証しません。あくまで、その魚「風」の 3D モデルです。</span><br />
+        <small>three.js は別のライブラリで、CC0 には含まれません（MIT ライセンス、© three.js authors。キットには入っておらず、使う人の three.js を読みます）。</small>
+      </div>
+
+      </section>
+    </aside>
+
+  </body>
+</html>

@@ -3,6 +3,7 @@
 浏览器里的 3D 水族馆，简体中文复刻版，支持三种语言。
 
 - 原作：[なちゃっと水族館 / Nachat's Aquarium](https://cda-social.github.io/aquarium/)（模型、贴图、动作代码都是 **CC0 1.0** 公有领域）
+- 线上：<https://penfex.github.io/aquarium/> ｜ 仓库：<https://github.com/penfex/aquarium>
 - 本站：把原站整站资源搬到本地，重做了**多语言（i18n）**与**可维护的工程结构**，代码可读、可二次修改
 
 > 授权提示：原站素材是 CC0，可自由复制、修改、再分发、商用，**不要求署名**。本站仍保留原作链接与 CC0 说明（见页脚 / 模型画廊）。
@@ -37,7 +38,10 @@ aquarium/
 │  ├─ serve.mjs              本地预览服务器
 │  └─ verify.mjs             无头浏览器逐页体检（404 / 异常 / 残留日文 / WebGL）
 ├─ docs/                     调研数据、预览截图
-├─ _origin/                  原站快照（168 MB，git 忽略，可用 tools/mirror.py 重新生成）
+├─ _origin/                  ★ 原站素材快照（1114 个文件 / 168 MB，已入库）
+│                             fish/ 349 个 glb + 贴图、aquarium/、stones/、plants/、
+│                             plush/、squid/、egi/、shrimp/、tenaga/、ikesu/、
+│                             audio/、home/、kit/（官方模型分发包）、assets/（原站编译产物）
 └─ dist/                     构建产物（git 忽略）→ 静态托管即可上线
 ```
 
@@ -46,7 +50,8 @@ aquarium/
 ```bash
 npm install                 # 只装 prettier / acorn（工具用）
 
-MIRROR_PROXY=http://192.168.2.251:7890 python3 tools/mirror.py _origin   # 1. 拉原站素材（走代理时设 MIRROR_PROXY；能直连就省略）
+# 1. 素材已经在 _origin/ 里，不用再拉。想更新到原站最新素材时：
+#    MIRROR_PROXY=http://192.168.2.251:7890 python3 tools/mirror.py _origin
 node tools/prep-vendor.mjs        # 2. 整理 3D 运行时（改名 + 格式化）
 node tools/extract-i18n.mjs       # 3. 抽文案（改了 vendor 之后才需要）
 node tools/i18n-merge.mjs         # 4. 合并词表
@@ -109,13 +114,13 @@ node tools/verify.mjs http://127.0.0.1:8813   # 7. 逐页体检（默认按中�
 
 ## 部署
 
-仓库里**不放** `_origin/`（168 MB 素材）和 `dist/`（构建产物），所以直接把仓库推到 GitHub 并不会自带可访问的站点。三种做法：
+素材（`_origin/`）已随仓库提交，`dist/`（构建产物）不入库，需要时一条命令生成。
 
-1. **GitHub Pages + Actions（已配好）**：`.github/workflows/pages.yml` 会在每次 push 到 `main` 时
-   自动「拉原站素材 → 整理运行时 → 校对词表 → 构建 → 发布」，线上地址形如 `https://<用户名>.github.io/<仓库>/`。
-   需要在仓库 Settings → Pages → Source 选择 **GitHub Actions**。
-2. **把 dist/ 一起提交**：改 `.gitignore` 去掉 `dist/`，仓库会变成 ~170 MB，但 clone 下来就能直接托管。
-3. **自己找地方托管**：`node tools/build.mjs` 之后把 `dist/` 整个丢到任意静态服务器 / 对象存储。
+1. **GitHub Pages + Actions（已配好，线上就是这套）**：`.github/workflows/pages.yml` 每次 push 到 `main`
+   都会「用仓库里的素材 → 整理运行时 → 校对词表 → 构建 → 发布」，全程不依赖外网。
+   线上地址：`https://<用户名>.github.io/<仓库>/`（Settings → Pages → Source = GitHub Actions）。
+2. **自己的服务器 / 对象存储**：`node tools/build.mjs` 之后把 `dist/` 整个丢上去。
+3. **本地存档**：`npm run build && npm run serve` → http://127.0.0.1:8813/ 。
 
 ## 许可
 
