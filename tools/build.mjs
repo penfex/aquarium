@@ -141,6 +141,18 @@ const PATCHES = [
   },
   {
     file: "entry-gallery.js",
+    find: /V === `ja`\s*\n\s*\? `<b>\$\{e\.ja\}には[\s\S]{0,400}?port the code\.`/,
+    replace: '__t("gallery.dev.no-model", { name: Q(e) })',
+    why: "「这个分类没有 glb 模型」的提示：原站 ja/en 二选一，改成词表 + 占位符",
+  },
+  {
+    file: "entry-gallery.js",
+    find: "br = () => vr[yr()]",
+    replace: "br = () => vr[yr()] ?? vr.ja",
+    why: "下载条的多语文案表只有 ja/en 两套，中文界面回退到 ja（我们已把 ja 那套换成中文词表）",
+  },
+  {
+    file: "entry-gallery.js",
     find: "yr = () => (document.documentElement.lang === `en` ? `en` : `ja`)",
     replace: "yr = () => document.documentElement.lang || `zh-CN`",
     why: "名字表按语言取键：原来是二选一，现在三语言都按 <html lang> 取",
@@ -185,7 +197,10 @@ for (const p of PATCHES) {
     problems.push(`补丁未命中 ${p.file}: ${String(p.find).slice(0, 60)}`);
     continue;
   }
-  fs.writeFileSync(file, src.replace(p.find, p.replace));
+  fs.writeFileSync(
+    file,
+    p.find instanceof RegExp ? src.replace(p.find, p.replace) : src.replaceAll(p.find, p.replace),
+  );
   patchedFiles.add(p.file);
 }
 

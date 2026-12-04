@@ -89,19 +89,23 @@ node tools/verify.mjs http://127.0.0.1:8813   # 7. 逐页体检（默认按中�
 
 ## 当前状态
 
-已完成（`node tools/verify.mjs` 逐页检查，默认中文界面）：
+已通过 `node tools/verify.mjs`（无头 Chromium，中文界面，逐页检查 404 / JS 异常 / 残留日文 / WebGL）：
 
-- 10 个页面全部可运行：首页、7 个水槽、模型画廊、开发校验页
-- 中文 / English / 日本語 三语言切换（右上角），语言记忆在 localStorage
-- 词表 650 条：鱼种等名字 326 条、水槽/画廊 UI 269 条、页面文案约 100 条
-- 页面文案、按钮、加载进度、敲玻璃提示、投喂、低画质、VR 提示全部走词表
+| 页面 | 状态 |
+|---|---|
+| index / tetra / oikawa / ikesu / chinanago / squid-baby / squid-adult / plush | ✅ WebGL 正常、无异常、假名残留 0 |
+| models-gallery / check-gallery | ✅ 分类页签、模型名（中英对照）、下载条、动作说明均为中文 |
 
-已知待办：
+- 三语言切换（右上角：中文 / English / 日本語），语言记在 localStorage，`<html lang>` 同步
+- 词表 651 条：`names.*` 326（鱼/虾/石头/水草/动作名）、`ui.*`+`tank.*` 269、页面文案约 100
+- 加载画面（进度 %、文件计数、水槽名）、敲玻璃提示、投喂、低画质、VR 提示全部走词表
 
-- 原站有一批**只用英文写死**的装载提示（`LOADING` / `Files 90 / 90` / `Starting…`），尚未抽成词条；
-- 模型画廊「下载 zip」里内嵌的 README 文案是原站的英文/日文（属于模型包内容，未动）；
-- `check-gallery.html`（原站标注「开发中」的内部校验页）部分联动数值文案仍是英文；
-- VR(WebXR) 需要 https + Quest 3 真机验证，本地 http 下只能确认入口按钮存在。
+已知待办（不影响使用）：
+
+- `check-gallery.html` 里少数联动数值文案（如 `（74 / 77 PASSED）`）仍是英文；
+- 模型画廊「下载 zip」内嵌的 README 是原站英文/日文（属于模型包内容，未动）；
+- 部分鱼名仍是「中文正名 + 英文俗名」对照显示（这是原站设计，不是漏翻）；
+- VR(WebXR) 需要 https + Quest 3 真机验证，本地 http 只能确认入口按钮存在。
 
 ## 许可
 
